@@ -1,0 +1,228 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EditorialRail from '../components/EditorialRail.astro';
+import {
+  CATEGORY_LIST,
+  formatPubDate,
+  formatReadingTime,
+} from '../lib/categories';
+
+const allArticles = (await getCollection('articles')).sort(
+  (a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime()
+);
+
+const grouped = CATEGORY_LIST.map((cat) => ({
+  ...cat,
+  articles: allArticles.filter((a) => a.data.category === cat.slug),
+}));
+
+const siteUrl = Astro.site?.toString().replace(/\/$/, '') ?? 'https://aerosigil.com';
+const deskUrl = `${siteUrl}/editorial-desk/`;
+
+const profileJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  mainEntity: {
+    '@type': 'Organization',
+    name: 'Aerosigil Editorial Desk',
+    url: deskUrl,
+    email: 'contact@aerosigil.com',
+    parentOrganization: {
+      '@type': 'Organization',
+      name: 'Aerosigil',
+      url: siteUrl,
+    },
+    knowsAbout: [
+      'Current Affairs',
+      'Artificial Intelligence',
+      'Semiconductors',
+      'India Digital Public Infrastructure',
+      'Global Geopolitics',
+      'Financial Markets',
+      'Science and Energy',
+    ],
+  },
+};
+---
+
+<BaseLayout
+  title="Aerosigil Editorial Desk — Aerosigil"
+  description="Editorial desk profile, primary-source reporting methodology, and complete categorized dispatch archive at Aerosigil."
+  keywords={['Aerosigil Editorial Desk', 'editorial methodology', 'current affairs archive', 'contact@aerosigil.com']}
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(profileJsonLd)} />
+  </Fragment>
+
+  <div class="container static-page">
+    <div class="static-layout">
+      <div class="static-main">
+        <span class="kicker">Editorial Desk</span>
+        <h1>Aerosigil Editorial Desk</h1>
+        <p class="story-deck" style="font-size: 18px; margin-bottom: 24px;">
+          Independent long-form reporting, market analysis, and technical explainers across current
+          affairs, India, world geopolitics, AI, business, climate, science, health, and culture.
+        </p>
+
+        <div class="author-profile-card">
+          <div>
+            <h2 style="margin-top: 0;">Editorial Focus &amp; Methodology</h2>
+            <p>
+              Every dispatch on Aerosigil is researched from primary technical specifications,
+              public regulatory filings, central bank releases, trade data, and peer-reviewed
+              scientific literature. Coverage focuses on how technology, industrial supply chains,
+              and public policy intersect across India, the United States, Japan, China, and Europe.
+            </p>
+            <p style="margin-bottom: 0;">
+              For corrections, source documentation, or editorial inquiries, visit the{' '}
+              <a href="/contact" style="color: var(--accent-crimson); text-decoration: underline;">
+                Contact page
+              </a>. See also our{' '}
+              <a href="/editorial-policy" style="color: var(--accent-crimson); text-decoration: underline;">
+                Editorial Policy
+              </a>{' '}
+              and{' '}
+              <a href="/about" style="color: var(--accent-crimson); text-decoration: underline;">
+                About Aerosigil
+              </a>.
+            </p>
+          </div>
+          <div class="author-stats">
+            <div class="author-stat">
+              <span class="author-stat-num tabular">{allArticles.length}</span>
+              <span class="author-stat-label">Published Dispatches</span>
+            </div>
+            <div class="author-stat">
+              <span class="author-stat-num tabular">{CATEGORY_LIST.length}</span>
+              <span class="author-stat-label">Editorial Sections</span>
+            </div>
+          </div>
+        </div>
+
+        <h2>Complete Dispatch Archive</h2>
+        <div class="author-archive">
+          {grouped.map((group) => (
+            <section class="author-section">
+              <div class="section-header" style="margin-bottom: 12px;">
+                <h3 class="section-title" style="margin: 0; font-size: 20px;">
+                  <a href={`/category/${group.slug}`}>{group.label}</a>
+                </h3>
+                <span class="meta-line">{group.articles.length} articles</span>
+              </div>
+              <ul class="author-article-list">
+                {group.articles.map((article) => (
+                  <li>
+                    <a href={`/articles/${article.slug}`} class="author-article-link">
+                      {article.data.title}
+                    </a>
+                    <span class="meta-line">
+                      <time datetime={article.data.pubDate.toISOString()}>
+                        {formatPubDate(article.data.pubDate)}
+                      </time>
+                      <span class="meta-sep" aria-hidden="true">/</span>
+                      <span>{formatReadingTime(article.data.readingTime)}</span>
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))}
+        </div>
+      </div>
+
+      <EditorialRail mode="static" />
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .author-profile-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 220px;
+    gap: 24px;
+    padding: 20px;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--rule-hairline);
+    border-top: 2px solid var(--rule-strong);
+    margin-bottom: 32px;
+  }
+
+  .author-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border-left: 1px solid var(--rule-hairline);
+    padding-left: 20px;
+    justify-content: center;
+  }
+
+  .author-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .author-stat-num {
+    font-family: var(--font-serif);
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--ink-primary);
+    line-height: 1.1;
+  }
+
+  .author-stat-label {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--ink-muted);
+  }
+
+  .author-archive {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    margin-top: 16px;
+  }
+
+  .author-article-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .author-article-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--rule-hairline);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .author-article-link {
+    font-family: var(--font-serif);
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--ink-primary);
+  }
+
+  .author-article-link:hover {
+    color: var(--accent-crimson);
+  }
+
+  @media (max-width: 760px) {
+    .author-profile-card,
+    .author-archive {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .author-stats {
+      border-left: none;
+      border-top: 1px solid var(--rule-hairline);
+      padding-left: 0;
+      padding-top: 16px;
+      flex-direction: row;
+      gap: 28px;
+    }
+  }
+</style>

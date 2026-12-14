@@ -1,0 +1,150 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EditorialRail from '../components/EditorialRail.astro';
+import { CATEGORY_LIST } from '../lib/categories';
+
+const allArticles = await getCollection('articles');
+
+const sectionItems = CATEGORY_LIST.map((cat) => ({
+  ...cat,
+  count: allArticles.filter((article) => article.data.category === cat.slug).length,
+}));
+---
+
+<BaseLayout
+  title="About | Aerosigil"
+  description={`About Aerosigil, an independent digital broadsheet with ${allArticles.length} reported dispatches across ${CATEGORY_LIST.length} sections led by current affairs.`}
+  keywords={[
+    'about Aerosigil',
+    'Aerosigil Editorial Desk',
+    'independent digital broadsheet',
+    'current affairs reporting',
+    'general interest journalism',
+  ]}
+>
+  <div class="container static-page about-page">
+    <div class="static-layout">
+      <article class="static-main">
+        <span class="kicker">Publication</span>
+    <h1>About Aerosigil</h1>
+
+    <p>
+      Aerosigil (<code>aerosigil.com</code>) is an independent broadsheet built around one habit:
+      going back to primary records before writing a sentence. Most of our pages follow current
+      affairs across world capitals, Indian public policy, markets, technology, and energy, while
+      the rest of the paper covers science, medicine, sport, work, culture, and travel.
+    </p>
+
+    <p>
+      Right now the archive holds {allArticles.length} full-length dispatches across{' '}
+      {CATEGORY_LIST.length} sections. Every piece is written to stay readable months after
+      publication, giving you the mechanism, the budget line, or the physical constraint instead
+      of recycled wire copy.
+    </p>
+
+    <h2>Who Runs the Paper</h2>
+    <p>
+      Aerosigil is published, edited, and written by{' '}
+      <a href="/editorial-desk"><strong>Aerosigil Editorial Desk</strong></a>. There is no corporate parent,
+      venture mandate, or hidden PR desk behind the masthead. Revenue comes from automated display
+      units served through Google AdSense, which are kept strictly apart from reporting decisions.
+    </p>
+
+    <h2>All {CATEGORY_LIST.length} Editorial Sections</h2>
+    <p>
+      Current affairs anchors the front page, followed by general-interest beats and step-by-step
+      explainers. Browse any desk below:
+    </p>
+
+    <div class="about-sections-grid">
+      {sectionItems.map((cat) => (
+        <section class="about-section-card">
+          <div class="about-section-head">
+            <h3>
+              <a href={`/category/${cat.slug}`}>{cat.label}</a>
+            </h3>
+            <span class="meta-line tabular">{cat.count}</span>
+          </div>
+          <p>{cat.description}</p>
+        </section>
+      ))}
+    </div>
+
+    <h2>House Rules &amp; Public Policies</h2>
+    <p>
+      How we check primary documents, fix mistakes on the record, label advertising, and handle
+      reader privacy is documented on our{' '}
+      <a href="/editorial-policy">Editorial Policy</a>,{' '}
+      <a href="/advertising-disclosure">Advertising Disclosure</a>, and{' '}
+      <a href="/privacy-policy">Privacy Policy</a> pages.
+    </p>
+
+    <h2>Reaching the Desk</h2>
+    <p>
+      Spot a bad number, a broken citation, or a story worth digging into? Write directly to{' '}
+      <a href="mailto:contact@aerosigil.com">contact@aerosigil.com</a>.
+    </p>
+      </article>
+      <EditorialRail mode="static" />
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .about-page {
+    max-width: 82ch;
+  }
+
+  .about-sections-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: 20px 0 28px;
+  }
+
+  .about-section-card {
+    padding: 16px;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--rule-hairline);
+    border-top: 2px solid var(--rule-strong);
+  }
+
+  .about-section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 8px;
+  }
+
+  .about-section-head h3 {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.25;
+  }
+
+  .about-section-head a {
+    color: var(--ink-primary);
+    text-decoration: none;
+  }
+
+  .about-section-head a:hover {
+    color: var(--accent-crimson);
+    text-decoration: underline;
+  }
+
+  .about-section-card p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.55;
+  }
+
+  @media (max-width: 640px) {
+    .about-sections-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

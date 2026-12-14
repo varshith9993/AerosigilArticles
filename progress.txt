@@ -1,0 +1,31 @@
+# Ralph Progress Log - Aerosigil
+
+## Codebase Patterns
+- Astro 5 static site (`output: 'static'`), warm newsprint `#FAF9F6`, ink `#141413`, hairline `#E3E0D8`, crimson `#B31B1B`.
+- Fonts: Newsreader (display/serif), Source Sans 3 (body), IBM Plex Mono (metadata).
+- Always run Astro commands with `ASTRO_TELEMETRY_DISABLED=1` inside sandbox.
+- Publisher identity: Varshith (`contact@aerosigil.com`).
+
+---
+## 2026-12-14 - US-001
+- Created `public/favicon.svg`, `public/images/logo.svg`, `public/images/og-default.svg`, `public/images/og-default.png` (1200x630), `public/site.webmanifest`, and `src/components/Logo.astro`.
+- Wired `Logo.astro` into `Header.astro` and `Footer.astro`, and updated `BaseLayout.astro` with icon, manifest, theme-color, default OG image, and Organization `logo`/`contactPoint`/`founder.url`.
+- Verified `ASTRO_TELEMETRY_DISABLED=1 npx astro check`: 27 files, 0 errors, 0 warnings, 0 hints.
+
+## 2026-12-14 - US-002
+- Added `keywords`, `section`, `tags`, `robots`, and `og:locale` support to `BaseLayout.astro`.
+- Updated `index.astro` (`WebSite` + `SearchAction` JSON-LD), `category/[category].astro` (`CollectionPage` JSON-LD), `articles/[slug].astro` (`keywords` + `author.url` + `publisher.logo` in `NewsArticle` JSON-LD), `search.astro` (`noindex, follow`), and all 10 info/compliance pages with unique descriptions and tailored keywords.
+- Verified `ASTRO_TELEMETRY_DISABLED=1 npx astro check`: 27 files, 0 errors, 0 warnings, 0 hints.
+
+## 2026-12-14 - US-003
+- Created `src/pages/author/varshith.astro` with `Person` + `ProfilePage` JSON-LD, editorial methodology, and full 48-article categorized archive.
+- Created `src/pages/404.astro` with `noindex, follow`, search/sitemap links, category links, and latest dispatches.
+- Linked `/author/varshith` from `articles/[slug].astro`, `about.astro`, and `sitemap.astro`.
+- Verified `ASTRO_TELEMETRY_DISABLED=1 npx astro check`: 29 files, 0 errors, 0 warnings, 0 hints.
+
+## 2026-12-14 - US-004
+- Created `scripts/audit-site-seo.mjs` and verified all 68 built HTML files (0 errors: unique titles/descriptions, non-empty keywords, canonical=og:url, icons, valid JSON-LD, 0 broken internal links/images).
+- Re-verified `scripts/audit-articles.mjs`: 48 articles passed (1,700+ words, 0 AI tells, balanced layoutStyle/videoPlacement, 48 local JPEGs, 48 HTTP-200 YouTube oEmbeds).
+- Deployed `dist/` to Cloudflare Pages (`https://aerosigil-bs5.pages.dev`, deployment `https://86c7be39.aerosigil-bs5.pages.dev`).
+- Verified HTTP 200 on all 23 live endpoints including `/favicon.svg`, `/images/logo.svg`, `/images/og-default.png`, `/site.webmanifest`, `/author/varshith/`, compliance pages, feeds, and sample articles.
+

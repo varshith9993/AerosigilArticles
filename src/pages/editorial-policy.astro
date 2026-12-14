@@ -1,0 +1,68 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EditorialRail from '../components/EditorialRail.astro';
+---
+
+<BaseLayout
+  title="Editorial Policy | Aerosigil"
+  description="How Aerosigil verifies primary sources, labels projections, separates reporting from Google AdSense ads, and corrects mistakes."
+  keywords={['Aerosigil editorial policy', 'fact checking standards', 'corrections policy', 'editorial independence']}
+>
+  <div class="container static-page">
+    <div class="static-layout">
+      <article class="static-main">
+        <span class="kicker">Standards</span>
+    <h1>Editorial Policy</h1>
+    <p class="meta-line">Effective date: December 1, 2026</p>
+
+    <p>
+      Aerosigil (<code>aerosigil.com</code>) is maintained by the Aerosigil Editorial Desk. Every dispatch
+      follows a plain set of rules before it goes live.
+    </p>
+
+    <h2>Primary Sources First</h2>
+    <p>
+      When a claim involves money, law, engineering, or public health, we trace it back to the
+      record itself: central bank bulletins, parliamentary bills, court orders, SEC or SEBI filings,
+      peer-reviewed papers, tender documents, and grid operator reports. Press releases and wire
+      summaries are starting pointers, not proof.
+    </p>
+    <p>
+      Forecasts stay labeled as forecasts. If an agency or company projects output three years out,
+      we name who made the estimate and state what assumptions sit underneath it.
+    </p>
+
+    <h2>Separation From Advertising</h2>
+    <p>
+      No advertiser, sponsor, or PR agency sees a draft before publication. Display slots on the site
+      run through Google AdSense and have zero say in what gets covered or what conclusion an
+      article reaches. We do not sell editorial links, publish paid SEO guest posts, or trade
+      coverage for commercial favors. Our <a href="/advertising-disclosure">Advertising Disclosure</a>{' '}
+      spells out the commercial boundary in full.
+    </p>
+
+    <h2>Fixing Errors on the Record</h2>
+    <p>
+      Getting the facts right beats being fast. When a reader or a later filing exposes a wrong
+      date, misread table, or broken link, we update the story directly and mark the revision date
+      near the top of the page. Send documented corrections to{' '}
+      <a href="mailto:contact@aerosigil.com">contact@aerosigil.com</a> with the article URL.
+    </p>
+
+    <h2>Photos &amp; Embedded Video</h2>
+    <p>
+      Every lead photograph carries a factual caption and credits the photographer, institution, or
+      Wikimedia Commons license. Video briefings embed via YouTube's privacy-enhanced domain and
+      load only when a reader clicks play.
+    </p>
+
+    <h2>Questions for the Desk</h2>
+    <p>
+      Readers, sources, and researchers can reach the editorial desk anytime at{' '}
+      <a href="mailto:contact@aerosigil.com">contact@aerosigil.com</a>.
+    </p>
+      </article>
+      <EditorialRail mode="static" />
+    </div>
+  </div>
+</BaseLayout>

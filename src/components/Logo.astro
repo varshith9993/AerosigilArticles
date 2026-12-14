@@ -1,0 +1,29 @@
+---
+export interface Props {
+  size?: 'sm' | 'md' | 'lg';
+}
+
+const { size = 'md' } = Astro.props;
+const px = size === 'sm' ? 24 : size === 'lg' ? 40 : 32;
+---
+
+<svg
+  class="aerosigil-mark"
+  viewBox="0 0 32 32"
+  width={px}
+  height={px}
+  fill="none"
+  aria-hidden="true"
+>
+  <rect x="1.5" y="1.5" width="29" height="29" rx="3" stroke="#141413" stroke-width="1.5" />
+  <path d="M16 5L25 25H21.2L19.1 20H12.9L10.8 25H7L16 5Z" fill="#141413" />
+  <path d="M16 10.6L14 16.5H18L16 10.6Z" fill="#FAF9F6" />
+  <rect x="6" y="26.5" width="20" height="2" fill="#B31B1B" />
+</svg>
+
+<style>
+  .aerosigil-mark {
+    display: inline-block;
+    flex-shrink: 0;
+  }
+</style>

@@ -1,0 +1,123 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import {
+  CATEGORY_LIST,
+  CATEGORY_MAP,
+  formatPubDate,
+  formatReadingTime,
+  type CategorySlug,
+} from '../../lib/categories';
+
+export function getStaticPaths() {
+  return CATEGORY_LIST.map((cat) => ({
+    params: { category: cat.slug },
+  }));
+}
+
+const { category } = Astro.params as { category: CategorySlug };
+const meta = CATEGORY_MAP[category];
+
+const articles = (await getCollection('articles'))
+  .filter((a) => a.data.category === category)
+  .sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
+
+const leadArticle = articles[0] ?? null;
+const restArticles = articles.slice(1);
+const siteUrl = Astro.site?.toString().replace(/\/$/, '') ?? 'https://aerosigil.com';
+const collectionJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: `${meta.label} — Aerosigil`,
+  description: meta.description,
+  url: `${siteUrl}/category/${category}`,
+};
+---
+
+<BaseLayout
+  title={`${meta.label} — Aerosigil`}
+  description={meta.description}
+  keywords={[meta.label, `${meta.label} analysis`, `${meta.label} news`, 'Aerosigil', 'explainers']}
+  activeCategory={category}
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(collectionJsonLd)} />
+  </Fragment>
+  <div class="container">
+    <header class="category-hero">
+      <span class="kicker">Section</span>
+      <h1 class="category-hero-title">{meta.label}</h1>
+      <p class="category-hero-desc">{meta.description}</p>
+    </header>
+
+    {articles.length === 0 ? (
+      <div class="empty-broadsheet">
+        <p class="story-deck">No articles published in {meta.label} yet.</p>
+      </div>
+    ) : (
+      <>
+        {leadArticle && (
+          <article class="category-lead">
+            <a href={`/articles/${leadArticle.slug}`} class="story-link">
+              <img
+                src={leadArticle.data.heroImage}
+                alt={leadArticle.data.heroAlt}
+                class="lead-image"
+                loading="eager"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </a>
+            <div>
+              <span class="kicker">Lead Story</span>
+              <h2 class="lead-title story-headline">
+                <a href={`/articles/${leadArticle.slug}`}>{leadArticle.data.title}</a>
+              </h2>
+              <p class="lead-deck">{leadArticle.data.description}</p>
+              <div class="meta-line">
+                <span>By Aerosigil Editorial Desk</span>
+                <span class="meta-sep" aria-hidden="true">/</span>
+                <time datetime={leadArticle.data.pubDate.toISOString()}>
+                  {formatPubDate(leadArticle.data.pubDate)}
+                </time>
+                <span class="meta-sep" aria-hidden="true">/</span>
+                <span>{formatReadingTime(leadArticle.data.readingTime)}</span>
+              </div>
+            </div>
+          </article>
+        )}
+
+        {restArticles.length > 0 && (
+          <section class="category-grid" aria-label={`More in ${meta.label}`}>
+            {restArticles.map((article) => (
+              <article>
+                <a href={`/articles/${article.slug}`} class="story-link">
+                  <img
+                    src={article.data.heroImage}
+                    alt={article.data.heroAlt}
+                    class="story-thumb"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <div style="margin-top: 12px;">
+                    <h3 class="secondary-title story-headline">{article.data.title}</h3>
+                    <p class="story-deck">{article.data.description}</p>
+                    <div class="meta-line" style="margin-top: 8px;">
+                      <span>By Aerosigil Editorial Desk</span>
+                      <span class="meta-sep" aria-hidden="true">/</span>
+                      <time datetime={article.data.pubDate.toISOString()}>
+                        {formatPubDate(article.data.pubDate)}
+                      </time>
+                      <span class="meta-sep" aria-hidden="true">/</span>
+                      <span>{formatReadingTime(article.data.readingTime)}</span>
+                    </div>
+                  </div>
+                </a>
+              </article>
+            ))}
+          </section>
+        )}
+      </>
+    )}
+  </div>
+</BaseLayout>

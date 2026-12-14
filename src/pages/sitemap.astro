@@ -1,0 +1,131 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EditorialRail from '../components/EditorialRail.astro';
+import { CATEGORY_LIST, formatPubDate } from '../lib/categories';
+
+const allArticles = (await getCollection('articles')).sort(
+  (a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime()
+);
+
+const articlesByCategory = CATEGORY_LIST.map((cat) => ({
+  ...cat,
+  articles: allArticles.filter((article) => article.data.category === cat.slug),
+}));
+---
+
+<BaseLayout
+  title="HTML Sitemap | Aerosigil"
+  description={`Directory of ${CATEGORY_LIST.length} editorial sections, ${allArticles.length} dispatches, and site policy pages published on aerosigil.com.`}
+  keywords={[
+    'Aerosigil sitemap',
+    'article directory',
+    'current affairs archive',
+    'Aerosigil sections',
+  ]}
+>
+  <div class="container static-page sitemap-page">
+    <div class="static-layout">
+      <article class="static-main">
+        <span class="kicker">Directory</span>
+    <h1>HTML Sitemap</h1>
+    <p class="meta-line">
+      <span>{CATEGORY_LIST.length} sections</span>
+      <span class="meta-sep" aria-hidden="true">/</span>
+      <span>{allArticles.length} dispatches</span>
+    </p>
+
+    <p>
+      Every section hub, published dispatch, and policy page on Aerosigil is linked below in
+      reverse chronological order inside each desk.
+    </p>
+
+    <h2>Sections</h2>
+    <ul class="sitemap-list">
+      {CATEGORY_LIST.map((cat) => (
+        <li>
+          <a href={`/category/${cat.slug}`}>{cat.label}</a>
+          <span class="sitemap-meta"> ({cat.description})</span>
+        </li>
+      ))}
+    </ul>
+
+    <h2>Dispatches by Category</h2>
+    {articlesByCategory.map((group) => (
+      <section class="sitemap-group" id={`sitemap-${group.slug}`}>
+        <h3>
+          <a href={`/category/${group.slug}`}>{group.label}</a>
+          <span class="sitemap-count"> ({group.articles.length})</span>
+        </h3>
+        <ul class="sitemap-list">
+          {group.articles.map((article) => (
+            <li>
+              <a href={`/articles/${article.slug}`}>{article.data.title}</a>
+              <span class="sitemap-date"> ({formatPubDate(article.data.pubDate)})</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+
+    <h2>Site &amp; Policy Pages</h2>
+    <ul class="sitemap-list">
+      <li><a href="/">Home</a></li>
+      <li><a href="/search">Search Archive</a></li>
+      <li><a href="/about">About Aerosigil</a></li>
+      <li><a href="/editorial-desk">Aerosigil Editorial Desk</a></li>
+      <li><a href="/contact">Contact</a></li>
+      <li><a href="/editorial-policy">Editorial Policy</a></li>
+      <li><a href="/privacy-policy">Privacy Policy</a></li>
+      <li><a href="/cookie-policy">Cookie Policy</a></li>
+      <li><a href="/terms">Terms &amp; Conditions</a></li>
+      <li><a href="/advertising-disclosure">Advertising Disclosure</a></li>
+      <li><a href="/disclaimer">Disclaimer</a></li>
+      <li><a href="/dmca">DMCA &amp; Copyright Policy</a></li>
+      <li><a href="/rss.xml">RSS Feed</a></li>
+      <li><a href="/ads.txt">ads.txt</a></li>
+    </ul>
+      </article>
+      <EditorialRail mode="static" />
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .sitemap-page {
+    max-width: 82ch;
+  }
+
+  .sitemap-group {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--rule-hairline);
+    content-visibility: auto;
+    contain-intrinsic-size: auto 320px;
+  }
+
+  .sitemap-group h3 {
+    margin: 0 0 10px;
+    font-family: var(--font-serif);
+    font-size: 20px;
+    font-weight: 600;
+  }
+
+  .sitemap-count,
+  .sitemap-date,
+  .sitemap-meta {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--ink-muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .sitemap-list {
+    padding-left: 20px;
+    margin: 0 0 16px;
+  }
+
+  .sitemap-list li {
+    margin-bottom: 6px;
+  }
+</style>

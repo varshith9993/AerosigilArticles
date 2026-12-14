@@ -1,0 +1,30 @@
+{
+  "project": "Aerosigil",
+  "branchName": "main",
+  "userStories": [
+    {
+      "id": "US-001",
+      "title": "Custom Broadsheet Brand Logo, Favicon Suite, Manifest & Default OG Card",
+      "priority": 1,
+      "passes": true
+    },
+    {
+      "id": "US-002",
+      "title": "Complete SEO Metadata, Unique Descriptions, Keywords & Tags on Every Single Page",
+      "priority": 2,
+      "passes": true
+    },
+    {
+      "id": "US-003",
+      "title": "Author E-E-A-T Profile Page (/author/varshith) & Custom Broadsheet 404 Page",
+      "priority": 3,
+      "passes": true
+    },
+    {
+      "id": "US-004",
+      "title": "Automated Full-Site SEO & AdSense HTML Auditor, Redeploy & Live Verification",
+      "priority": 4,
+      "passes": true
+    }
+  ]
+}

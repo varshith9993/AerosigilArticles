@@ -1,0 +1,17 @@
+{
+  "name": "Aerosigil",
+  "short_name": "Aerosigil",
+  "description": "Independent digital broadsheet led by current affairs alongside India, world politics, markets, AI, climate, science, health, and culture.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF9F6",
+  "theme_color": "#FAF9F6",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

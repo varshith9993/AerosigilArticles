@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EditorialRail from '../components/EditorialRail.astro';
+---
+
+<BaseLayout
+  title="Advertising Disclosure | Aerosigil"
+  description="How Aerosigil funds reporting with Google AdSense display units, enforces editorial separation, bans paid links, and maintains ads.txt."
+  keywords={['Aerosigil advertising disclosure', 'Google AdSense disclosure', 'editorial independence', 'monetization policy']}
+>
+  <div class="container static-page">
+    <div class="static-layout">
+      <article class="static-main">
+        <span class="kicker">Legal &amp; Compliance</span>
+    <h1>Advertising Disclosure</h1>
+    <p class="meta-line">Effective date: December 1, 2026</p>
+
+    <p>
+      Display advertising pays the hosting and production bills for this independent broadsheet
+      without paywalls or reader subscriptions. Operating on{' '}
+      <code>aerosigil.com</code>, the site enforces a strict firewall between revenue and reporting.
+    </p>
+
+    <h2>How Display Units Work</h2>
+    <p>
+      Ad slots on Aerosigil are filled programmatically through Google AdSense. Google and its
+      participating ad networks choose which creative renders for a given visit. Neither Aerosigil
+      nor its editors pick individual ads per pageview, and seeing an advertisement next to a story
+      never means we recommend or endorse that product, service, or broker.
+    </p>
+
+    <h2>Firewall Between Ads and Reporting</h2>
+    <p>
+      Every story idea, headline, and conclusion comes from the editorial desk alone. Companies that
+      appear in Google ad auctions have no advance look at upcoming dispatches, no veto over
+      criticism, and no channel to trade ad spend for coverage.
+    </p>
+
+    <h2>Zero Paid Links or Undisclosed Sponsors</h2>
+    <p>
+      We do not sell backlinks, take money for SEO guest articles, or charge fees to cite a company
+      or report. Links inside an article point to public records, filings, technical papers, and
+      data tables chosen solely because they back up the text.
+    </p>
+    <p>
+      If Aerosigil ever enters a direct sponsorship or commercial partnership later on, that unit
+      will carry an explicit "Sponsored" or "Paid Partner Content" label right at the top and sit
+      completely apart from news and analysis.
+    </p>
+
+    <h2>Visual Labeling</h2>
+    <p>
+      Google AdSense units stay visually boxed off from article prose and headlines, carrying clear
+      "Advertisement" or AdChoices badges so readers can spot paid placements immediately.
+    </p>
+
+    <h2>Authorized Sellers</h2>
+    <p>
+      Aerosigil publishes an IAB Tech Lab compliant <a href="/ads.txt">ads.txt</a> file at the root
+      of the domain listing authorized digital sellers for our inventory.
+    </p>
+
+    <h2>Compliance Questions</h2>
+    <p>
+      For advertising or compliance inquiries, email{' '}
+      <a href="mailto:contact@aerosigil.com">contact@aerosigil.com</a>.
+    </p>
+      </article>
+      <EditorialRail mode="static" />
+    </div>
+  </div>
+</BaseLayout>

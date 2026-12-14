@@ -1,0 +1,3086 @@
+[
+  {
+    "slug": "frontier-ai-reasoning-models-2026",
+    "category": "ai-tech",
+    "title": "Why Reasoning Models Replaced Raw Parameter Scaling in 2026",
+    "description": "AI labs shifted budgets from ever-larger pretraining runs to test-time compute, reinforcement learning, and multi-step verification.",
+    "pubDate": "2026-12-13",
+    "tags": [
+      "AI Models",
+      "Reasoning",
+      "Compute",
+      "Machine Learning"
+    ],
+    "heroImage": "/images/articles/frontier-ai-reasoning-models-2026.jpg",
+    "heroAlt": "Rows of high-density server racks inside a modern AI computing facility",
+    "heroCaption": "High-density GPU clusters now allocate more cycles to test-time reasoning than static inference.",
+    "heroCredit": "Oak Ridge National Laboratory / Wikimedia Commons (CC BY 2.0)",
+    "youtubeId": "DAlC8mL5ZlI",
+    "youtubeTitle": "Why AI Models Pause to Think: Test Time Compute Explained"
+  },
+  {
+    "slug": "semiconductor-packaging-bottleneck-cowos",
+    "category": "ai-tech",
+    "title": "Inside the Advanced Chip Packaging Bottleneck Slowing AI Clusters",
+    "description": "Wafer-level packaging capacity, not just silicon lithography, determines how many flagship AI accelerators ship each quarter.",
+    "pubDate": "2026-12-10",
+    "tags": [
+      "Semiconductors",
+      "CoWoS",
+      "AI Hardware",
+      "Supply Chain"
+    ],
+    "heroImage": "/images/articles/semiconductor-packaging-bottleneck-cowos.jpg",
+    "heroAlt": "A processed silicon wafer inspected inside a semiconductor cleanroom",
+    "heroCaption": "Advanced 2.5D packaging joins logic dies and memory stacks onto a single interposer.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "nNpuiJitKwk",
+    "youtubeTitle": "A Brief History of Semiconductor Packaging"
+  },
+  {
+    "slug": "open-weights-ai-enterprise-adoption",
+    "category": "ai-tech",
+    "title": "How Open-Weights Models Captured Enterprise AI Workloads",
+    "description": "Banks, hospitals, and defense contractors increasingly self-host open-weights models to control data residency and inference costs.",
+    "pubDate": "2026-12-06",
+    "tags": [
+      "Open Source AI",
+      "Enterprise",
+      "LLM",
+      "Privacy"
+    ],
+    "heroImage": "/images/articles/open-weights-ai-enterprise-adoption.jpg",
+    "heroAlt": "Engineers configuring on-premise servers for enterprise AI deployment",
+    "heroCaption": "Private cloud deployments let regulated firms fine-tune open-weights models behind corporate firewalls.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "Y5rSSvXfL4g",
+    "youtubeTitle": "5 open source tools that replaced my $320/mo AI stack..."
+  },
+  {
+    "slug": "edge-ai-npu-hardware-shift",
+    "category": "ai-tech",
+    "title": "The Push to Run Capable AI Models Locally on Laptops and Phones",
+    "description": "Dedicated neural processing units and quantized small models are moving transcription, vision, and coding assistants off cloud servers.",
+    "pubDate": "2026-12-02",
+    "tags": [
+      "Edge AI",
+      "NPU",
+      "Hardware",
+      "Mobile"
+    ],
+    "heroImage": "/images/articles/edge-ai-npu-hardware-shift.jpg",
+    "heroAlt": "Close-up of a modern mobile system-on-chip and circuit board",
+    "heroCaption": "Dedicated neural processing silicon handles quantized inference without draining battery life.",
+    "heroCredit": "Zephyris / Wikimedia Commons (CC BY-SA 3.0)",
+    "youtubeId": "8A9Qiq2IRBU",
+    "youtubeTitle": "CPU, GPU, TPU, NPU Fully Explained ‼️"
+  },
+  {
+    "slug": "global-ai-safety-regulation-patchwork",
+    "category": "ai-tech",
+    "title": "How Governments Are Enforcing Frontier AI Rules Without Stalling Labs",
+    "description": "Regulators in Washington, Brussels, London, and New Delhi are testing compute thresholds, incident reporting, and watermarking audits.",
+    "pubDate": "2026-11-28",
+    "tags": [
+      "AI Regulation",
+      "Policy",
+      "Safety",
+      "Governance"
+    ],
+    "heroImage": "/images/articles/global-ai-safety-regulation-patchwork.jpg",
+    "heroAlt": "Legislative chamber where lawmakers debate technology and AI governance rules",
+    "heroCaption": "Lawmakers are converging on mandatory safety evaluations for frontier compute clusters.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "jioneXpT0ew",
+    "youtubeTitle": "Microsoft AI CEO Voices Safety Concerns, Calls for Tighter Controls"
+  },
+  {
+    "slug": "humanoid-robotics-factory-deployment",
+    "category": "ai-tech",
+    "title": "Where Humanoid Robots Actually Work on Factory Floors Today",
+    "description": "Automakers and logistics depots are running pilot shifts with bipedal robots while battery life and dexterity remain hard constraints.",
+    "pubDate": "2026-11-24",
+    "tags": [
+      "Robotics",
+      "Manufacturing",
+      "Automation",
+      "AI"
+    ],
+    "heroImage": "/images/articles/humanoid-robotics-factory-deployment.jpg",
+    "heroAlt": "Robotic assembly arms operating along a modern automotive production line",
+    "heroCaption": "General-purpose humanoid pilots are starting in repetitive material-handling bays.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "UQZooauU-FQ",
+    "youtubeTitle": "Humanoid Robots and the Gap Between Hype and Reality | Bloomberg Primer"
+  },
+  {
+    "slug": "ai-driven-cybersecurity-defense",
+    "category": "ai-tech",
+    "title": "Automated Vulnerability Hunting Meets AI-Generated Exploits",
+    "description": "Security teams now deploy autonomous patching agents to counter faster phishing campaigns and automated zero-day discovery.",
+    "pubDate": "2026-11-19",
+    "tags": [
+      "Cybersecurity",
+      "Zero Day",
+      "Defense",
+      "AI"
+    ],
+    "heroImage": "/images/articles/ai-driven-cybersecurity-defense.jpg",
+    "heroAlt": "Network operations center displaying real-time security telemetry across multiple monitors",
+    "heroCaption": "Automated triage tools scan millions of telemetry events to isolate anomalous lateral movement.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "-oMyssIU3Bo",
+    "youtubeTitle": "Microsoft unveils its first cybersecurity AI model"
+  },
+  {
+    "slug": "hyperscale-data-center-power-crunch",
+    "category": "ai-tech",
+    "title": "Why Hyperscale AI Data Centers Are Buying Dedicated Power Plants",
+    "description": "Multi-gigawatt training campuses have outgrown local utility queues, pushing cloud giants toward nuclear restarting and gas turbines.",
+    "pubDate": "2026-11-14",
+    "tags": [
+      "Data Centers",
+      "Energy",
+      "Nuclear",
+      "Cloud"
+    ],
+    "heroImage": "/images/articles/hyperscale-data-center-power-crunch.jpg",
+    "heroAlt": "Electrical substation and cooling infrastructure beside a hyperscale data center",
+    "heroCaption": "Training campuses now require dedicated high-voltage substations and firm baseload power.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "Tx0uoiuLAZg",
+    "youtubeTitle": "The Real Cost of Your AI Use: Inside a Power-Hungry Data Center"
+  },
+  {
+    "slug": "india-semiconductor-fab-dholera-sanand",
+    "category": "india",
+    "title": "Inside India's Semiconductor Push From Dholera Fabs to Assam Assembly",
+    "description": "State subsidies and global joint ventures are building India's first commercial wafer fab and OSAT packaging plants.",
+    "pubDate": "2026-12-12",
+    "tags": [
+      "India",
+      "Semiconductors",
+      "Dholera",
+      "Manufacturing"
+    ],
+    "heroImage": "/images/articles/india-semiconductor-fab-dholera-sanand.jpg",
+    "heroAlt": "Engineers inspecting semiconductor manufacturing equipment inside a cleanroom facility",
+    "heroCaption": "New Indian OSAT and fab projects target automotive, power, and telecom chips.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "qsEEZ34Rd-4",
+    "youtubeTitle": "India's Semiconductor Mission: Dholera Fab & Micron Sanand Progress | Day 13"
+  },
+  {
+    "slug": "upi-global-cross-border-payments",
+    "category": "india",
+    "title": "How India's UPI Network Is Linking With Foreign Payment Systems",
+    "description": "Bilateral fast-payment corridors with Singapore, the UAE, and ASEAN neighbors are turning domestic QR rails into remittance infrastructure.",
+    "pubDate": "2026-12-08",
+    "tags": [
+      "UPI",
+      "Fintech",
+      "India",
+      "Digital Payments"
+    ],
+    "heroImage": "/images/articles/upi-global-cross-border-payments.jpg",
+    "heroAlt": "Customer scanning a QR payment code with a smartphone at a retail counter",
+    "heroCaption": "Unified Payments Interface QR codes have become standard across Indian retail and cross-border corridors.",
+    "heroCredit": "European Commission / Wikimedia Commons (CC BY 4.0)",
+    "youtubeId": "s0hdiDyBOTg",
+    "youtubeTitle": "UPI's Global Expansion: NRIs Can Soon Use UPI With International Mobile Number | Newscentre"
+  },
+  {
+    "slug": "mumbai-ahmedabad-bullet-train-progress",
+    "category": "india",
+    "title": "Tracking the Mumbai-Ahmedabad High-Speed Rail Corridor Milestones",
+    "description": "Elevated viaducts, undersea tunneling near Thane Creek, and station shells mark steady progress on India's first bullet train line.",
+    "pubDate": "2026-12-04",
+    "tags": [
+      "High Speed Rail",
+      "Infrastructure",
+      "India",
+      "Transport"
+    ],
+    "heroImage": "/images/articles/mumbai-ahmedabad-bullet-train-progress.jpg",
+    "heroAlt": "High-speed Shinkansen train running on an elevated concrete viaduct",
+    "heroCaption": "India's 508-kilometer high-speed corridor adapts Japanese Shinkansen track and signaling technology.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "BpHfZAznxjM",
+    "youtubeTitle": "Mumbai-Ahmedabad Bullet Train To Be Completed By 2028: Maharashtra CM Devendra Fadnavis | N18S"
+  },
+  {
+    "slug": "isro-commercial-space-launch-economy",
+    "category": "india",
+    "title": "How ISRO and Private Indian Startups Are Splitting Orbit Launch Work",
+    "description": "With IN-SPACe opening launchpads and testing facilities, private Indian rocket builders are chasing small-satellite commercial contracts.",
+    "pubDate": "2026-11-30",
+    "tags": [
+      "ISRO",
+      "Space",
+      "India",
+      "Satellites"
+    ],
+    "heroImage": "/images/articles/isro-commercial-space-launch-economy.jpg",
+    "heroAlt": "Indian space launch vehicle lifting off from the Satish Dhawan Space Centre",
+    "heroCaption": "Sriharikota's launch complexes now support both ISRO missions and private orbital startups.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "QZ49y3v2OHY",
+    "youtubeTitle": "India’s First Private Rocket Vikram-1 Launches Successfully |Skyroot Aerospace Creates Space History"
+  },
+  {
+    "slug": "india-solar-grid-storage-transition",
+    "category": "india",
+    "title": "Why India's Renewable Grid Now Hinges on Battery and Pumped Storage",
+    "description": "Record solar installations in Rajasthan and Gujarat have shifted the grid bottleneck from panel generation to evening peak storage.",
+    "pubDate": "2026-11-25",
+    "tags": [
+      "Renewable Energy",
+      "Solar",
+      "India",
+      "Power Grid"
+    ],
+    "heroImage": "/images/articles/india-solar-grid-storage-transition.jpg",
+    "heroAlt": "Rows of photovoltaic solar panels stretching across an arid Indian solar park",
+    "heroCaption": "Utility-scale solar parks in western India now pair panels with battery and pumped-hydro storage.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "AwRkMMtTt2U",
+    "youtubeTitle": "CEA Proposes Energy Storage: Can It Power India's Infra Growth Story?"
+  },
+  {
+    "slug": "india-electronics-manufacturing-exports",
+    "category": "india",
+    "title": "How Smartphone Assembly Turned Electronics Into a Top Indian Export",
+    "description": "Production-linked incentives drew global contract assemblers to Tamil Nadu and Uttar Pradesh, lifting component localization.",
+    "pubDate": "2026-11-20",
+    "tags": [
+      "Electronics",
+      "Exports",
+      "India",
+      "Make in India"
+    ],
+    "heroImage": "/images/articles/india-electronics-manufacturing-exports.jpg",
+    "heroAlt": "Automated surface-mount assembly line producing smartphone circuit boards",
+    "heroCaption": "High-volume smartphone assembly lines in southern India now feed both domestic and export markets.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "hwEq8yPm9fA",
+    "youtubeTitle": "India’s $2.5BN Apple Shock To China: iPhone Components Now Exported To Chinese Factories | Explained"
+  },
+  {
+    "slug": "india-two-wheeler-ev-adoption",
+    "category": "india",
+    "title": "Why Electric Two-Wheelers Are Leading India's Transport Shift",
+    "description": "Lower per-kilometer running costs and home charging have pushed electric scooters past early-adopter cities into tier-two towns.",
+    "pubDate": "2026-11-15",
+    "tags": [
+      "EV",
+      "Electric Scooters",
+      "India",
+      "Mobility"
+    ],
+    "heroImage": "/images/articles/india-two-wheeler-ev-adoption.jpg",
+    "heroAlt": "Electric scooter parked at an urban charging point",
+    "heroCaption": "Two-wheelers account for the largest share of India's passenger electric vehicle registrations.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "-drkP-oMmAg",
+    "youtubeTitle": "India's EV Transition: India Registered Nearly 29-Lakh EVs Between Jan-Oct 2026 Period | WION News"
+  },
+  {
+    "slug": "indian-cities-metro-water-transit",
+    "category": "india",
+    "title": "How Indian Metros Are Expanding Rail Transit While Fixing Urban Water",
+    "description": "Rapid metro rail extensions across twenty cities run alongside urgent investments in wastewater recycling and piped supply.",
+    "pubDate": "2026-11-10",
+    "tags": [
+      "Urban Transit",
+      "Metro Rail",
+      "Water",
+      "India"
+    ],
+    "heroImage": "/images/articles/indian-cities-metro-water-transit.jpg",
+    "heroAlt": "Modern metro train arriving at an elevated urban transit station in India",
+    "heroCaption": "Expanding urban metro networks aim to cut road congestion across major Indian metropolitan corridors.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "KqK9nWKj5YU",
+    "youtubeTitle": "248 Kms In 2014 To 1,000 Kms Metro Rail Network In 2025 | India Is Now Third-Largest Metro Network"
+  },
+  {
+    "slug": "us-china-chip-export-controls-2026",
+    "category": "world",
+    "title": "How US-China Semiconductor Export Controls Reshaped Global Supply Chains",
+    "description": "Tighter restrictions on advanced lithography and memory tools accelerated parallel supply chains across Asia, Europe, and North America.",
+    "pubDate": "2026-12-11",
+    "tags": [
+      "Geopolitics",
+      "US-China",
+      "Semiconductors",
+      "Trade"
+    ],
+    "heroImage": "/images/articles/us-china-chip-export-controls-2026.jpg",
+    "heroAlt": "Cargo cranes loading containers at a major Pacific shipping terminal",
+    "heroCaption": "Export licensing rules have redrawn where advanced chips are designed, fabricated, and packaged.",
+    "heroCredit": "Bertrand SOUBEYRAND / Wikimedia Commons (CC BY-SA 4.0)",
+    "youtubeId": "b88mOUwxyJk",
+    "youtubeTitle": "SMIC: China’s Main Bet Against TSMC and Samsung | WSJ"
+  },
+  {
+    "slug": "japan-rapidus-semiconductor-robotics-revival",
+    "category": "world",
+    "title": "Inside Japan's Bet on Rapidus Fabs and Industrial Robotics",
+    "description": "Tokyo is pouring billions into Hokkaido's 2-nanometer fab project while Japanese robotics makers automate aging factories.",
+    "pubDate": "2026-12-07",
+    "tags": [
+      "Japan",
+      "Rapidus",
+      "Robotics",
+      "Semiconductors"
+    ],
+    "heroImage": "/images/articles/japan-rapidus-semiconductor-robotics-revival.jpg",
+    "heroAlt": "Precision industrial machinery operating inside a Japanese manufacturing plant",
+    "heroCaption": "Japan is pairing state-backed fab subsidies with its longstanding lead in wafer materials and robotics.",
+    "heroCredit": "Ermell / Wikimedia Commons (CC BY-SA 4.0)",
+    "youtubeId": "ceEvd0yCnfg",
+    "youtubeTitle": "Japan Goes All-In on Semiconductors"
+  },
+  {
+    "slug": "china-ev-solar-export-overcapacity",
+    "category": "world",
+    "title": "How China's EV and Solar Manufacturing Surge Triggered Global Tariffs",
+    "description": "Massive domestic factory scale drove down green-tech prices worldwide while prompting defensive duties in the US and Europe.",
+    "pubDate": "2026-12-03",
+    "tags": [
+      "China",
+      "EV",
+      "Solar",
+      "Tariffs"
+    ],
+    "heroImage": "/images/articles/china-ev-solar-export-overcapacity.jpg",
+    "heroAlt": "Hundreds of newly manufactured electric vehicles lined up for maritime export",
+    "heroCaption": "Export-bound electric vehicles wait at port terminals amid shifting tariff regimes.",
+    "heroCredit": "Alexander-93 / Wikimedia Commons (CC BY-SA 4.0)",
+    "youtubeId": "MOreJAyfUUU",
+    "youtubeTitle": "Why EV Tariffs Won't Stop Chinese Cars"
+  },
+  {
+    "slug": "eu-ai-act-enforcement-energy-costs",
+    "category": "world",
+    "title": "Europe Balances Strict AI Act Enforcement Against Industrial Power Costs",
+    "description": "European manufacturers face high electricity prices and compliance rules as the bloc tries to keep industrial competitiveness intact.",
+    "pubDate": "2026-11-29",
+    "tags": [
+      "Europe",
+      "EU AI Act",
+      "Energy",
+      "Industry"
+    ],
+    "heroImage": "/images/articles/eu-ai-act-enforcement-energy-costs.jpg",
+    "heroAlt": "The Berlaymont headquarters of the European Commission in Brussels",
+    "heroCaption": "EU regulators are phasing in risk-based AI compliance alongside industrial energy reforms.",
+    "heroCredit": "EmDee / Wikimedia Commons (CC BY-SA 4.0)",
+    "youtubeId": "txrU1LnqVkk",
+    "youtubeTitle": "Why energy prices are delaying German turnaround | DW News"
+  },
+  {
+    "slug": "red-sea-shipping-rerouting-trade",
+    "category": "world",
+    "title": "The Long-Term Cost of Rerouting Global Container Trade Around Africa",
+    "description": "Extended voyages around the Cape of Good Hope have absorbed global vessel capacity, raised insurance premiums, and altered port schedules.",
+    "pubDate": "2026-11-23",
+    "tags": [
+      "Shipping",
+      "Red Sea",
+      "Supply Chain",
+      "Trade"
+    ],
+    "heroImage": "/images/articles/red-sea-shipping-rerouting-trade.jpg",
+    "heroAlt": "Large container vessel transiting a narrow maritime shipping lane",
+    "heroCaption": "Longer Asia-to-Europe maritime routes add up to two weeks per voyage and tighten fleet capacity.",
+    "heroCredit": "European Union, Copernicus Sentinel-2 imagery / Wikimedia Commons (Attribution)",
+    "youtubeId": "UIbba-hf-rM",
+    "youtubeTitle": "How Red Sea attacks impact global supply chain"
+  },
+  {
+    "slug": "us-electric-grid-ai-power-demand",
+    "category": "world",
+    "title": "Why US Grid Operators Are Scrambling to Connect New AI Load",
+    "description": "Transmission permitting backlogs and transformer shortages have turned grid interconnection queues into a multi-year bottleneck.",
+    "pubDate": "2026-11-18",
+    "tags": [
+      "US Grid",
+      "Electricity",
+      "AI Power",
+      "Infrastructure"
+    ],
+    "heroImage": "/images/articles/us-electric-grid-ai-power-demand.jpg",
+    "heroAlt": "High-voltage overhead transmission towers carrying electricity across the United States",
+    "heroCaption": "Regional transmission operators face surging load requests from data centers and new factories.",
+    "heroCredit": "Peka / Wikimedia Commons (CC BY-SA 4.0)",
+    "youtubeId": "Wh1zlJXKy1M",
+    "youtubeTitle": "The Race To Power AI Is Reshaping America's Electric Grid"
+  },
+  {
+    "slug": "asean-manufacturing-supply-chain-shift",
+    "category": "world",
+    "title": "How Vietnam, Malaysia, and Indonesia Absorb Shifting Factory Orders",
+    "description": "Southeast Asian industrial corridors are capturing electronics assembly, chip testing, and nickel processing under China-plus-one strategies.",
+    "pubDate": "2026-11-12",
+    "tags": [
+      "ASEAN",
+      "Vietnam",
+      "Malaysia",
+      "Manufacturing"
+    ],
+    "heroImage": "/images/articles/asean-manufacturing-supply-chain-shift.jpg",
+    "heroAlt": "Port cranes and shipping containers at a busy Southeast Asian maritime hub",
+    "heroCaption": "Southeast Asian ports and industrial parks have expanded rapidly to handle diversified export orders.",
+    "heroCredit": "Diego Delso / Wikimedia Commons (CC BY-SA 3.0)",
+    "youtubeId": "vp7jfSDHQ6U",
+    "youtubeTitle": "Where Should You Manufacture Your Products? Thailand vs Vietnam | Sourcing & Contract Manufacturing"
+  },
+  {
+    "slug": "arctic-shipping-rare-earth-geopolitics",
+    "category": "world",
+    "title": "Why Melting Arctic Routes and Rare-Earth Deposits Draw Major Powers",
+    "description": "Longer ice-free shipping windows and untapped critical mineral reserves have turned the high north into a strategic frontier.",
+    "pubDate": "2026-11-06",
+    "tags": [
+      "Arctic",
+      "Rare Earths",
+      "Geopolitics",
+      "Shipping"
+    ],
+    "heroImage": "/images/articles/arctic-shipping-rare-earth-geopolitics.jpg",
+    "heroAlt": "Icebreaker vessel navigating through fractured Arctic sea ice",
+    "heroCaption": "Reduced seasonal sea ice is extending maritime transit windows along northern shipping lanes.",
+    "heroCredit": "Petty Officer 3rd Class Patrick Kelley / Wikimedia Commons (Public domain)",
+    "youtubeId": "qcl5eAQnyIk",
+    "youtubeTitle": "Russia Holds the Arctic Key to Europe"
+  },
+  {
+    "slug": "global-central-banks-rate-path-2026",
+    "category": "business",
+    "title": "How Major Central Banks Are Navigating Sticky Services Inflation",
+    "description": "Diverging growth between the US, Eurozone, and Asia has forced central bankers to abandon synchronized rate moves.",
+    "pubDate": "2026-12-11",
+    "tags": [
+      "Central Banks",
+      "Interest Rates",
+      "Inflation",
+      "Macro"
+    ],
+    "heroImage": "/images/articles/global-central-banks-rate-path-2026.jpg",
+    "heroAlt": "Exterior of the Eccles Federal Reserve Board Building in Washington, D.C.",
+    "heroCaption": "Monetary policymakers weigh cooling goods prices against persistent services inflation.",
+    "heroCredit": "G. Edward Johnson / Wikimedia Commons (CC BY 4.0)",
+    "youtubeId": "S_rOGbw_C50",
+    "youtubeTitle": "Fed Rejects Trump and Raises Interest Rates by 25 Bps"
+  },
+  {
+    "slug": "nvidia-ai-capex-return-on-investment",
+    "category": "business",
+    "title": "The Math Behind Big Tech's Hundred-Billion-Dollar AI Capex Bill",
+    "description": "Investors are scrutinizing whether cloud software revenue can justify massive annual spending on GPUs and server depreciation.",
+    "pubDate": "2026-12-09",
+    "tags": [
+      "NVIDIA",
+      "Capex",
+      "Big Tech",
+      "Markets"
+    ],
+    "heroImage": "/images/articles/nvidia-ai-capex-return-on-investment.jpg",
+    "heroAlt": "High-performance GPU hardware used in enterprise AI training clusters",
+    "heroCaption": "Hyperscalers face growing pressure to convert GPU capital expenditure into recurring software margin.",
+    "heroCredit": "Tobias Deml / Wikimedia Commons (CC BY-SA 4.0)",
+    "youtubeId": "Fxb8-BY_qug",
+    "youtubeTitle": "AI Capex, Gamble or Jackpot?: Market Snapshot"
+  },
+  {
+    "slug": "sovereign-wealth-funds-infrastructure-bet",
+    "category": "business",
+    "title": "Why Sovereign Wealth Funds Are Buying Grids, Ports, and Data Centers",
+    "description": "Long-horizon state funds from the Gulf, Singapore, and Norway are shifting capital into physical power and digital infrastructure.",
+    "pubDate": "2026-12-05",
+    "tags": [
+      "Sovereign Wealth",
+      "Infrastructure",
+      "Private Capital",
+      "Finance"
+    ],
+    "heroImage": "/images/articles/sovereign-wealth-funds-infrastructure-bet.jpg",
+    "heroAlt": "Aerial view of a deepwater container port and logistics terminal",
+    "heroCaption": "Long-term institutional investors favor inflation-linked infrastructure assets such as ports and grids.",
+    "heroCredit": "Quintin Soloviev / Wikimedia Commons (CC BY 4.0)",
+    "youtubeId": "r2ZD-JlZ0rg",
+    "youtubeTitle": "Norway Sovereign Wealth Fund's Investment Philosophy"
+  },
+  {
+    "slug": "boeing-airbus-aircraft-delivery-backlog",
+    "category": "business",
+    "title": "Inside the Multi-Year Commercial Jet Backlog Facing Airlines",
+    "description": "Engine maintenance delays and supply-chain bottlenecks have kept narrowbody delivery queues stretched past the end of the decade.",
+    "pubDate": "2026-12-01",
+    "tags": [
+      "Aviation",
+      "Boeing",
+      "Airbus",
+      "Supply Chain"
+    ],
+    "heroImage": "/images/articles/boeing-airbus-aircraft-delivery-backlog.jpg",
+    "heroAlt": "Commercial passenger jet inside an aerospace final assembly hangar",
+    "heroCaption": "Airlines are extending leases on older aircraft as new narrowbody delivery slots remain scarce.",
+    "heroCredit": "Airy, Anna / Wikimedia Commons (Public domain)",
+    "youtubeId": "Cx1lTUx9GC0",
+    "youtubeTitle": "How Airbus Surpassed Boeing To Become The World’s Top Plane Maker"
+  },
+  {
+    "slug": "india-retail-equity-sip-investing-boom",
+    "category": "business",
+    "title": "How Domestic Retail SIPs Changed the Balance of Indian Stock Markets",
+    "description": "Monthly systematic mutual fund inflows from Indian households now regularly cushion foreign institutional outflows.",
+    "pubDate": "2026-11-26",
+    "tags": [
+      "Indian Markets",
+      "Mutual Funds",
+      "SIP",
+      "Investing"
+    ],
+    "heroImage": "/images/articles/india-retail-equity-sip-investing-boom.jpg",
+    "heroAlt": "The Bombay Stock Exchange tower in Mumbai's financial district",
+    "heroCaption": "Steady domestic mutual fund inflows have deepened liquidity across Indian equities.",
+    "heroCredit": "Niyantha Shekhar / Wikimedia Commons (CC BY 2.0)",
+    "youtubeId": "ydiADdAamGk",
+    "youtubeTitle": "Retail Investors May Book Profits, But SIP Investing Is Here To Stay: A Balasubramanian Explains Why"
+  },
+  {
+    "slug": "tsmc-intel-samsung-foundry-competition",
+    "category": "business",
+    "title": "Can Intel and Samsung Catch TSMC in Leading-Edge Chip Manufacturing?",
+    "description": "Yield rates, gate-all-around transistors, and customer trust determine who wins the next generation of 2-nanometer foundry orders.",
+    "pubDate": "2026-11-21",
+    "tags": [
+      "TSMC",
+      "Intel",
+      "Samsung",
+      "Foundries"
+    ],
+    "heroImage": "/images/articles/tsmc-intel-samsung-foundry-competition.jpg",
+    "heroAlt": "Modern semiconductor foundry campus and fabrication facility",
+    "heroCaption": "Leading-edge foundry competition hinges on defect yields and packaging integration.",
+    "heroCredit": "Peellden / Wikimedia Commons (CC BY-SA 3.0)",
+    "youtubeId": "2kJDTzFtUr4",
+    "youtubeTitle": "How ASML, TSMC And Intel Dominate The Chip Market | CNBC Marathon"
+  },
+  {
+    "slug": "commercial-real-estate-office-conversions",
+    "category": "business",
+    "title": "Why Half-Empty Office Towers Are Struggling to Become Apartments",
+    "description": "Deep floor plates, rigid plumbing cores, and refinancing rates make converting legacy glass office towers financially difficult.",
+    "pubDate": "2026-11-16",
+    "tags": [
+      "Real Estate",
+      "Office",
+      "Cities",
+      "Finance"
+    ],
+    "heroImage": "/images/articles/commercial-real-estate-office-conversions.jpg",
+    "heroAlt": "Glass-clad commercial office towers in a major central business district",
+    "heroCaption": "Deep structural floor plates complicate residential conversions for older downtown office buildings.",
+    "heroCredit": "TheMue / Wikimedia Commons (CC0)",
+    "youtubeId": "nTKjwWlhcLM",
+    "youtubeTitle": "How to Convert Empty Offices Into Luxury Apartments | WSJ"
+  },
+  {
+    "slug": "india-quick-commerce-dark-store-economics",
+    "category": "business",
+    "title": "Testing the Unit Economics of Ten-Minute Quick Commerce Warehouses",
+    "description": "Higher average order values, private-label groceries, and ad revenue are deciding which rapid-delivery operators turn profitable.",
+    "pubDate": "2026-11-11",
+    "tags": [
+      "Quick Commerce",
+      "Logistics",
+      "India",
+      "Retail"
+    ],
+    "heroImage": "/images/articles/india-quick-commerce-dark-store-economics.jpg",
+    "heroAlt": "Workers picking and packing orders inside a compact urban fulfillment dark store",
+    "heroCaption": "High order density within two-kilometer radii is essential for dark-store profitability.",
+    "heroCredit": "PattayaPatrol / Wikimedia Commons (CC BY-SA 4.0)",
+    "youtubeId": "3wPvqS-ZPoE",
+    "youtubeTitle": "How to Sell on Blinkit | Open a Dark Store for Blinkit & Zepto | Complete Step-by-Step Guide"
+  },
+  {
+    "slug": "nuclear-fusion-tokamak-laser-milestones",
+    "category": "science",
+    "title": "Where Net-Energy Fusion Experiments Stand After Recent Tokamak Runs",
+    "description": "High-temperature superconducting magnets and inertial laser shots have pushed plasma confinement records forward, though engineering hurdles remain.",
+    "pubDate": "2026-12-12",
+    "tags": [
+      "Fusion Energy",
+      "Physics",
+      "Tokamak",
+      "Clean Energy"
+    ],
+    "heroImage": "/images/articles/nuclear-fusion-tokamak-laser-milestones.jpg",
+    "heroAlt": "Interior vacuum vessel of an experimental tokamak fusion reactor",
+    "heroCaption": "Magnetic confinement reactors use superconducting coils to hold superheated deuterium-tritium plasma.",
+    "heroCredit": "OpenStax / Wikimedia Commons (CC BY 4.0)",
+    "youtubeId": "_wpj-7r_Exs",
+    "youtubeTitle": "A New Way to Achieve Nuclear Fusion: Pacific Fusion"
+  },
+  {
+    "slug": "crispr-gene-editing-approved-therapies",
+    "category": "science",
+    "title": "From Sickle Cell Trials to Broader CRISPR Clinical Therapies",
+    "description": "Base editing and prime editing techniques are moving beyond blood disorders toward liver, cardiovascular, and rare genetic targets.",
+    "pubDate": "2026-12-08",
+    "tags": [
+      "CRISPR",
+      "Genetics",
+      "Biotech",
+      "Medicine"
+    ],
+    "heroImage": "/images/articles/crispr-gene-editing-approved-therapies.jpg",
+    "heroAlt": "Researcher working with genetic samples in a molecular biology laboratory",
+    "heroCaption": "Next-generation base editors aim to correct single-letter mutations without cutting both DNA strands.",
+    "heroCredit": "Linda Bartlett (Photographer) / Wikimedia Commons (Public domain)",
+    "youtubeId": "kslY8zZS4Xc",
+    "youtubeTitle": "First CRISPR Gene-Editing Medicine Approved!"
+  },
+  {
+    "slug": "solid-state-ev-battery-commercialization",
+    "category": "science",
+    "title": "What Is Still Holding Back Mass-Market Solid-State Batteries",
+    "description": "Ceramic and sulfide electrolytes promise higher energy density and lower fire risk, yet manufacturing pressure and cost remain tough.",
+    "pubDate": "2026-12-04",
+    "tags": [
+      "Batteries",
+      "Solid State",
+      "EV",
+      "Materials Science"
+    ],
+    "heroImage": "/images/articles/solid-state-ev-battery-commercialization.jpg",
+    "heroAlt": "Battery cells undergoing electrochemical testing in a materials research lab",
+    "heroCaption": "Solid electrolytes must maintain uniform contact across thousands of charge-discharge cycles.",
+    "heroCredit": "Chingo K / Wikimedia Commons (CC BY 4.0)",
+    "youtubeId": "VW4QXYqV7Jg",
+    "youtubeTitle": "What Is a Solid-State Battery? The Future of EV Batteries Explained"
+  },
+  {
+    "slug": "ocean-carbon-capture-marine-cdr",
+    "category": "science",
+    "title": "Testing Whether Ocean Alkalinity and Kelp Farming Can Scale Carbon Removal",
+    "description": "Marine scientists are running controlled field trials to measure whether ocean-based carbon removal can be verified safely.",
+    "pubDate": "2026-11-29",
+    "tags": [
+      "Climate Science",
+      "Carbon Capture",
+      "Oceans",
+      "Environment"
+    ],
+    "heroImage": "/images/articles/ocean-carbon-capture-marine-cdr.jpg",
+    "heroAlt": "Oceanographic research vessel conducting water chemistry measurements at sea",
+    "heroCaption": "Field trials track seawater pH and marine ecosystems before scaling ocean carbon removal.",
+    "heroCredit": "US Coast Guard SCPO NyxoLyno Cangemi / Wikimedia Commons (Public domain)",
+    "youtubeId": "lKUe-web7hg",
+    "youtubeTitle": "OCB2021 Negative Emissions Overview: A few good reasons to consider ocean-based CDR"
+  },
+  {
+    "slug": "james-webb-telescope-early-galaxies",
+    "category": "science",
+    "title": "What James Webb's Deep-Field Spectra Reveal About Early Galaxies",
+    "description": "Infrared spectroscopy has found unexpectedly massive, bright galaxies forming just a few hundred million years after the Big Bang.",
+    "pubDate": "2026-11-22",
+    "tags": [
+      "JWST",
+      "Astronomy",
+      "Space",
+      "Cosmology"
+    ],
+    "heroImage": "/images/articles/james-webb-telescope-early-galaxies.jpg",
+    "heroAlt": "Gold-coated hexagonal beryllium mirror segments of the James Webb Space Telescope",
+    "heroCaption": "Infrared instruments peer through cosmic dust to measure redshifts of the earliest star-forming galaxies.",
+    "heroCredit": "NASA/MSFC/David Higginbotham/Emmett Given / Wikimedia Commons (Public domain)",
+    "youtubeId": "1C_zuHf6lP4",
+    "youtubeTitle": "Highlights: First Images from the James Webb Space Telescope (Official NASA Video)"
+  },
+  {
+    "slug": "perovskite-silicon-tandem-solar-cells",
+    "category": "science",
+    "title": "How Perovskite-Silicon Tandem Cells Push Past Commercial Efficiency Limits",
+    "description": "Stacking a perovskite top layer onto conventional silicon captures blue and red wavelengths separately, lifting panel output.",
+    "pubDate": "2026-11-17",
+    "tags": [
+      "Solar Energy",
+      "Perovskite",
+      "Materials",
+      "Clean Tech"
+    ],
+    "heroImage": "/images/articles/perovskite-silicon-tandem-solar-cells.jpg",
+    "heroAlt": "Photovoltaic solar cell sample inspected under controlled laboratory lighting",
+    "heroCaption": "Tandem architectures pair perovskite absorbers with standard silicon wafers to exceed 30 percent efficiency.",
+    "heroCredit": "NASA / Wikimedia Commons (Public domain)",
+    "youtubeId": "Fft4UT7kGxg",
+    "youtubeTitle": "Are perovskite cells a game-changer for solar energy?"
+  },
+  {
+    "slug": "phage-therapy-antimicrobial-resistance",
+    "category": "science",
+    "title": "Why Bacteriophage Therapy Is Returning to Fight Drug-Resistant Infections",
+    "description": "Hospitals are pairing targeted viruses with antibiotics to treat stubborn bacterial infections that no longer respond to standard drugs.",
+    "pubDate": "2026-11-12",
+    "tags": [
+      "Medicine",
+      "Phage Therapy",
+      "AMR",
+      "Microbiology"
+    ],
+    "heroImage": "/images/articles/phage-therapy-antimicrobial-resistance.jpg",
+    "heroAlt": "Bacterial colonies cultured on agar plates inside a clinical microbiology laboratory",
+    "heroCaption": "Bacteriophages selectively infect antibiotic-resistant bacteria without harming human cells.",
+    "heroCredit": "Mostafa Fatehi / Wikimedia Commons (CC BY 3.0)",
+    "youtubeId": "xZbcwi7SfZE",
+    "youtubeTitle": "The Antibiotic Apocalypse Explained"
+  },
+  {
+    "slug": "quantum-error-correction-logical-qubits",
+    "category": "science",
+    "title": "How Error-Corrected Logical Qubits Are Changing Quantum Hardware Roadmaps",
+    "description": "Recent demonstrations show that adding physical qubits can suppress error rates below threshold, shifting focus from qubit count to fault tolerance.",
+    "pubDate": "2026-11-07",
+    "tags": [
+      "Quantum Computing",
+      "Physics",
+      "Error Correction",
+      "Hardware"
+    ],
+    "heroImage": "/images/articles/quantum-error-correction-logical-qubits.jpg",
+    "heroAlt": "Gold-plated dilution refrigerator wiring inside a quantum computing laboratory",
+    "heroCaption": "Cryogenic dilution refrigerators cool superconducting processors to millikelvin temperatures.",
+    "heroCredit": "OJB Quantum / Wikimedia Commons (CC BY 4.0)",
+    "youtubeId": "ZyhCjlMX-gc",
+    "youtubeTitle": "How Do Quantum Computers Fix Errors? ⚛️ | Logical Qubits Explained #Shorts"
+  },
+  {
+    "slug": "how-asml-euv-lithography-works",
+    "category": "explainers",
+    "title": "Explained: How ASML's EUV Machines Etch Circuits With Vaporized Tin",
+    "description": "A step-by-step look at how high-power lasers blast tin droplets 50,000 times a second to print nanometer-scale chip features.",
+    "pubDate": "2026-12-13",
+    "tags": [
+      "Explained",
+      "ASML",
+      "EUV",
+      "Semiconductors"
+    ],
+    "heroImage": "/images/articles/how-asml-euv-lithography-works.jpg",
+    "heroAlt": "Extreme ultraviolet lithography equipment inside a semiconductor cleanroom",
+    "heroCaption": "EUV light at 13.5 nanometers must travel through vacuum chambers and Bragg-reflector mirrors.",
+    "heroCredit": "Wikimedia Commons contributor / Wikimedia Commons (CC BY-SA 3.0)",
+    "youtubeId": "MiUHjLxm3V0",
+    "youtubeTitle": "The Closest Thing We Have to Alien Technology"
+  },
+  {
+    "slug": "how-upi-settles-payments-in-seconds",
+    "category": "explainers",
+    "title": "Explained: What Happens in the Two Seconds a UPI Payment Clears",
+    "description": "From QR scan and MPIN encryption to NPCI switching and bank ledger settlement, here is the messaging flow behind an instant transfer.",
+    "pubDate": "2026-12-09",
+    "tags": [
+      "Explained",
+      "UPI",
+      "NPCI",
+      "Payments"
+    ],
+    "heroImage": "/images/articles/how-upi-settles-payments-in-seconds.jpg",
+    "heroAlt": "Person completing an instant digital payment on a smartphone",
+    "heroCaption": "NPCI's central switch routes encrypted debit and credit messages between payer and payee banks.",
+    "heroCredit": "HLundgaard / Wikimedia Commons (CC BY-SA 3.0)",
+    "youtubeId": "iI2NaN_QVTI",
+    "youtubeTitle": "How UPI Works: Real-Time Payments in India | Paypal | Zelle"
+  },
+  {
+    "slug": "why-japan-yen-carry-trade-moves-markets",
+    "category": "explainers",
+    "title": "Explained: Why Borrowed Japanese Yen Can Shake Global Stock Markets",
+    "description": "When Japanese interest rates rise or the yen strengthens suddenly, debt-funded funds unwind global bets across tech stocks and bonds.",
+    "pubDate": "2026-12-05",
+    "tags": [
+      "Explained",
+      "Yen Carry Trade",
+      "Japan",
+      "Markets"
+    ],
+    "heroImage": "/images/articles/why-japan-yen-carry-trade-moves-markets.jpg",
+    "heroAlt": "Headquarters of the Bank of Japan in central Tokyo",
+    "heroCaption": "Ultra-low Japanese borrowing costs turned the yen into a primary funding currency for global trades.",
+    "heroCredit": "Asanagi / Wikimedia Commons (CC0)",
+    "youtubeId": "AZDm-dUmM28",
+    "youtubeTitle": "Yen strength won’t unravel the carry trade: JPMorgan"
+  },
+  {
+    "slug": "how-subsea-cables-carry-global-internet",
+    "category": "explainers",
+    "title": "Explained: How Undersea Fiber Cables Carry Almost All Intercontinental Data",
+    "description": "Hose-sized fiber-optic cables laid by specialized ships across ocean trenches move trillions of bits per second between continents.",
+    "pubDate": "2026-11-30",
+    "tags": [
+      "Explained",
+      "Subsea Cables",
+      "Internet",
+      "Infrastructure"
+    ],
+    "heroImage": "/images/articles/how-subsea-cables-carry-global-internet.jpg",
+    "heroAlt": "Specialized cable-laying ship deploying armored fiber-optic lines at sea",
+    "heroCaption": "Optical repeaters spaced every 60 to 80 kilometers amplify light signals across ocean basins.",
+    "heroCredit": "Stephane Lesbats (IFREMER, Pôle Ifremer par le mot et l'image, Centre Bretagn... / Wikimedia Commons (CC BY 4.0)",
+    "youtubeId": "Ve810FHZ1CQ",
+    "youtubeTitle": "Thin underwater cables hold the internet. See a map of them all."
+  },
+  {
+    "slug": "why-rare-earth-refining-concentrated-china",
+    "category": "explainers",
+    "title": "Explained: Why China Controls Rare-Earth Refining Even When Others Mine It",
+    "description": "Separating chemically similar lanthanide elements requires hundreds of solvent-extraction stages, environmental permits, and decades of scale.",
+    "pubDate": "2026-11-25",
+    "tags": [
+      "Explained",
+      "Rare Earths",
+      "China",
+      "Minerals"
+    ],
+    "heroImage": "/images/articles/why-rare-earth-refining-concentrated-china.jpg",
+    "heroAlt": "Open-pit mineral extraction terraces at a rare-earth mining site",
+    "heroCaption": "Separation and refining, rather than raw ore mining, form the hardest bottleneck in rare-earth supply.",
+    "heroCredit": "Ken Lund from Reno, Nevada, USA / Wikimedia Commons (CC BY-SA 2.0)",
+    "youtubeId": "gyH_PvLZoD0",
+    "youtubeTitle": "Why China's control of rare earths matters | FT"
+  },
+  {
+    "slug": "how-eu-carbon-border-tax-cbam-works",
+    "category": "explainers",
+    "title": "Explained: How Europe's Carbon Border Tax Prices Imported Steel and Cement",
+    "description": "The Carbon Border Adjustment Mechanism charges importers for embedded emissions so domestic climate rules do not simply push factories abroad.",
+    "pubDate": "2026-11-20",
+    "tags": [
+      "Explained",
+      "CBAM",
+      "Climate Policy",
+      "Trade"
+    ],
+    "heroImage": "/images/articles/how-eu-carbon-border-tax-cbam-works.jpg",
+    "heroAlt": "Steelmaking facility operating high-temperature furnaces",
+    "heroCaption": "Importers of steel, aluminum, cement, and fertilizer must report embedded emissions under CBAM.",
+    "heroCredit": "Roy Luck / Wikimedia Commons (CC BY 2.0)",
+    "youtubeId": "tIi7HEwaDBI",
+    "youtubeTitle": "CBAM Explained: Why the EU’s Carbon Border Tax Could Hit India’s Exports Hard"
+  },
+  {
+    "slug": "how-hbm-memory-bottlenecks-ai-chips",
+    "category": "explainers",
+    "title": "Explained: Why High Bandwidth Memory Limits How Fast AI Chips Can Run",
+    "description": "Modern AI accelerators spend most of their energy and wait time moving model weights from memory stacks into compute cores.",
+    "pubDate": "2026-11-15",
+    "tags": [
+      "Explained",
+      "HBM",
+      "AI Chips",
+      "Memory"
+    ],
+    "heroImage": "/images/articles/how-hbm-memory-bottlenecks-ai-chips.jpg",
+    "heroAlt": "Close-up of high-density semiconductor memory dies on a circuit substrate",
+    "heroCaption": "Vertical DRAM stacks connected by through-silicon vias deliver terabytes per second of bandwidth.",
+    "heroCredit": "Mister rf / Wikimedia Commons (CC BY-SA 4.0)",
+    "youtubeId": "yAw63F1W_Us",
+    "youtubeTitle": "The Special Memory Powering the AI Revolution"
+  },
+  {
+    "slug": "how-satellite-direct-to-cell-works",
+    "category": "explainers",
+    "title": "Explained: How Low-Earth Orbit Satellites Connect Directly to Standard Phones",
+    "description": "Phased-array antennas in low-Earth orbit act like flying cell towers, compensating for Doppler shift and weak smartphone transmitters.",
+    "pubDate": "2026-11-09",
+    "tags": [
+      "Explained",
+      "Satellites",
+      "Telecom",
+      "LEO"
+    ],
+    "heroImage": "/images/articles/how-satellite-direct-to-cell-works.jpg",
+    "heroAlt": "Low-Earth orbit communications satellite deployed above Earth's atmosphere",
+    "heroCaption": "Large phased-array antennas allow unmodified LTE and 5G phones to reach orbital relays.",
+    "heroCredit": "European Space Agency / Wikimedia Commons (CC BY-SA 3.0 igo)",
+    "youtubeId": "4mQX16GowEY",
+    "youtubeTitle": "How Satellites Talk Directly to Your Phone (No Tower Needed) | Direct-to-Cell Explained"
+  },
+  {
+    "slug": "ai-custom-inference-asics-vs-gpus",
+    "category": "ai-tech",
+    "title": "Custom Inference ASICs Take Aim at Nvidia's Data Center Margins",
+    "description": "Hyperscalers and specialized chipmakers are deploying fixed-function inference silicon to cut cost per million tokens across high-volume workloads.",
+    "pubDate": "2026-11-15",
+    "tags": [
+      "AI Hardware",
+      "ASICs",
+      "GPUs",
+      "Inference"
+    ],
+    "heroImage": "/images/articles/ai-custom-inference-asics-vs-gpus.jpg",
+    "heroAlt": "A blue accelerator board with four copper liquid-cooling cold plates connected by gray coolant hoses",
+    "heroCaption": "Liquid-cooled custom accelerator boards strip out general-purpose graphics logic to pack more matrix units and memory channels per watt.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "RBmOgQi4Fr0",
+    "youtubeTitle": "How Nvidia GPUs Compare To Google’s And Amazon’s AI Chips"
+  },
+  {
+    "slug": "ai-edge-npus-consumer-devices",
+    "category": "ai-tech",
+    "title": "Why Mobile NPUs Still Struggle to Displace GPU Shaders in Everyday Apps",
+    "description": "Consumer chips boast high neural TOPS ratings, yet fragmented drivers, quantized accuracy drift, and memory contention push developers back to GPUs.",
+    "pubDate": "2026-10-28",
+    "tags": [
+      "NPUs",
+      "Edge Silicon",
+      "Compilers",
+      "Consumer Hardware"
+    ],
+    "heroImage": "/images/articles/ai-edge-npus-consumer-devices.jpg",
+    "heroAlt": "An Intel motherboard resting on a silver anti-static bag with memory module, aluminum heatsinks, and rear display and network ports",
+    "heroCaption": "Consumer boards pack tighter memory channels and power budgets than data center racks, exposing driver and bandwidth bottlenecks on edge AI silicon.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "d0gTthacB5c",
+    "youtubeTitle": "Gemma 4 on the iPhone (local AI, no internet required)"
+  },
+  {
+    "slug": "ai-formal-verification-code-sandboxes",
+    "category": "ai-tech",
+    "title": "Formal Verification and MicroVM Sandboxes Redefine Trust in AI Coding Agents",
+    "description": "Engineering teams are pairing ephemeral hardware-isolated sandboxes with machine-checked proofs to contain autonomous coding agents.",
+    "pubDate": "2026-10-09",
+    "tags": [
+      "AI Agents",
+      "Sandboxing",
+      "Formal Verification",
+      "Security"
+    ],
+    "heroImage": "/images/articles/ai-formal-verification-code-sandboxes.jpg",
+    "heroAlt": "Dense bundles of blue, white, and red network patch cables connected to switches inside a server rack",
+    "heroCaption": "Isolated agent sandboxes enforce strict network egress rules and ephemeral execution boundaries over shared compute racks.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "ouPAtBL9EcM",
+    "youtubeTitle": "Docker Sandboxes for Coding Agents: microVM vs Claude Code /sandbox"
+  },
+  {
+    "slug": "ai-robotics-foundation-models-warehouses",
+    "category": "ai-tech",
+    "title": "Warehouse Robotics Moves Beyond Barcode Paths With Foundation Models",
+    "description": "Fulfillment operators are pairing vision-language-action policies with wheeled pickers and mobile manipulators to handle messy bin picking.",
+    "pubDate": "2026-09-18",
+    "tags": [
+      "Warehouse Robotics",
+      "Logistics",
+      "Foundation Models",
+      "Supply Chain"
+    ],
+    "heroImage": "/images/articles/ai-robotics-foundation-models-warehouses.jpg",
+    "heroAlt": "A long white fulfillment warehouse across an open field with utility poles and fencing in the foreground",
+    "heroCaption": "Modern fulfillment centers house tens of thousands of diverse stock-keeping units that resist rigid pre-programmed picking rules.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "2zCh_6GO49c",
+    "youtubeTitle": "Meet Agility Robotics' Digit! A robot made for logistics work | ProMat 2023 | TechCrunch"
+  },
+  {
+    "slug": "ai-sovereign-ai-cloud-clusters-procurement",
+    "category": "ai-tech",
+    "title": "Sovereign AI Cloud Clusters Run Into Procurement and Utilization Reality",
+    "description": "National GPU procurement programs across Europe, India, and the Gulf face steep chip lead times, power delays, and thorny cloud economics.",
+    "pubDate": "2026-08-24",
+    "tags": [
+      "Sovereign AI",
+      "Compute",
+      "Procurement",
+      "Geopolitics"
+    ],
+    "heroImage": "/images/articles/ai-sovereign-ai-cloud-clusters-procurement.jpg",
+    "heroAlt": "Top-down view of the Barcelona Supercomputing Center racks packed with thick bundles of orange interconnect cables",
+    "heroCaption": "Publicly backed supercomputing centers like Barcelona's MareNostrum illustrate how national compute facilities anchor regional AI research.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "BFJOxcgSmKY",
+    "youtubeTitle": "Sovereign AI Cloud: Why Europe's AI Gigafactories Need Control, Not Silos"
+  },
+  {
+    "slug": "ai-synthetic-data-eval-saturation",
+    "category": "ai-tech",
+    "title": "Why Synthetic Training Data Saved Scaling While Breaking Public AI Benchmarks",
+    "description": "Labs bypassed the depletion of clean web text with verifier-filtered synthetic data, even as leaked test questions hollowed out standard leaderboards.",
+    "pubDate": "2026-07-19",
+    "tags": [
+      "Synthetic Data",
+      "Benchmarks",
+      "AI Training",
+      "Evaluation"
+    ],
+    "heroImage": "/images/articles/ai-synthetic-data-eval-saturation.jpg",
+    "heroAlt": "Rows of black Frontier supercomputer cabinets at Oak Ridge National Laboratory showing red and blue liquid cooling hoses and yellow overhead trays",
+    "heroCaption": "Exascale clusters generate and verify trillions of synthetic reasoning traces when raw human web text runs thin.",
+    "heroCredit": "Oak Ridge National Laboratory / Wikimedia Commons (CC BY 2.0)",
+    "youtubeId": "lDmPEGr4OMw",
+    "youtubeTitle": "Model Collapse Explained: What Happens When AI Trains on AI-Generated Data?"
+  },
+  {
+    "slug": "biz-container-shipping-alliances-port-automation",
+    "category": "business",
+    "title": "Shipping Alliances Bet on Hub-and-Spoke Schedules and Automated Quays",
+    "description": "Following the 2025 alliance shakeup, ocean carriers are pairing hub terminal ownership with driverless yard vehicles while fighting union pushback over crane automation.",
+    "pubDate": "2026-12-05",
+    "tags": [
+      "Container Shipping",
+      "Port Automation",
+      "Maritime Logistics",
+      "Supply Chain",
+      "Labor Unions"
+    ],
+    "heroImage": "/images/articles/biz-container-shipping-alliances-port-automation.jpg",
+    "heroAlt": "Automated orange guided vehicles carrying a shipping container beneath a white gantry crane with dockworkers nearby",
+    "heroCaption": "Driverless automated guided vehicles ferry forty-foot boxes between ship-to-shore cranes and stacking yards at automated European container terminals.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "5Sm_N_uO6A4",
+    "youtubeTitle": "Singapore Is Building the World's Biggest Automated Port"
+  },
+  {
+    "slug": "biz-corporate-treasury-fx-hedging-dollar",
+    "category": "business",
+    "title": "How Corporate Treasurers Hedge Currency Risk in a Strong-Dollar World",
+    "description": "Wide interest-rate gaps, volatile yen and euro swings, and trapped emerging-market cash have turned FX forward carry costs into a boardroom earnings threat.",
+    "pubDate": "2026-11-29",
+    "tags": [
+      "Corporate Treasury",
+      "Currency Hedging",
+      "US Dollar",
+      "FX Risk",
+      "Interest Rates"
+    ],
+    "heroImage": "/images/articles/biz-corporate-treasury-fx-hedging-dollar.jpg",
+    "heroAlt": "Curved metallic-clad circular Bank for International Settlements tower with green terraced balconies against a clear blue sky",
+    "heroCaption": "Global central bank policy divergences monitored from Basel shape the forward interest-rate differentials that corporate treasurers pay to lock in foreign-exchange hedges.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "vyww8C6tj9o",
+    "youtubeTitle": "Barclays Creates Currency Hedge Strategy for Global Risk: Video"
+  },
+  {
+    "slug": "biz-european-rail-freight-logistics-consolidation",
+    "category": "business",
+    "title": "Why Europe's Rail Freight Consolidation Keeps Running Into Track Bottlenecks",
+    "description": "With DB Cargo restructuring under EU state-aid orders and SNCF Fret split apart, private operators and shipping giants are fighting for European freight paths.",
+    "pubDate": "2026-10-24",
+    "tags": [
+      "European Rail",
+      "Freight Logistics",
+      "DB Cargo",
+      "Supply Chain",
+      "EU Transport"
+    ],
+    "heroImage": "/images/articles/biz-european-rail-freight-logistics-consolidation.jpg",
+    "heroAlt": "Red and yellow DB Cargo Class 66 diesel freight locomotive parked on ballasted railway tracks under overhead wires",
+    "heroCaption": "Heavy diesel and multi-system electric locomotives haul industrial steel, autos, and intermodal boxes across Europe's fragmented cross-border freight corridors.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "sj8tNPM-bFM",
+    "youtubeTitle": "Germany is breaking ... and European Supply Chain is Next."
+  },
+  {
+    "slug": "biz-global-reinsurance-repricing-climate-risk",
+    "category": "business",
+    "title": "How Reinsurers Repriced Extreme Weather and Left Primary Insurers Holding the Bag",
+    "description": "Higher attachment points, stricter exclusions on secondary perils, and record catastrophe bond issuance have shifted billion-dollar storm bills back onto retail insurers and homeowners.",
+    "pubDate": "2026-10-12",
+    "tags": [
+      "Reinsurance",
+      "Climate Risk",
+      "Catastrophe Bonds",
+      "Insurance",
+      "Property Risk"
+    ],
+    "heroImage": "/images/articles/biz-global-reinsurance-repricing-climate-risk.jpg",
+    "heroAlt": "Exterior stainless-steel service shafts and glass elevator towers of the Lloyd's building in London beside a curved glass skyscraper",
+    "heroCaption": "Syndicates at Lloyd's of London and global reinsurers in Zurich and Munich sharply raised retention thresholds on property catastrophe treaties after years of severe storm payouts.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "NQF-SeuxeGA",
+    "youtubeTitle": "The Rich Are Making an Unusual Bet on Disaster"
+  },
+  {
+    "slug": "biz-pharma-patent-cliffs-contract-manufacturing",
+    "category": "business",
+    "title": "Pharma's Patent Cliff Hands Manufacturing Power to Contract Biologics Giants",
+    "description": "As 200 billion dollars in blockbuster drug exclusivity expires through 2030, drugmakers are outsourcing complex biologics, ADCs, and sterile fill-finish to CDMOs.",
+    "pubDate": "2026-09-24",
+    "tags": [
+      "Pharmaceuticals",
+      "CDMO",
+      "Biologics",
+      "Patent Cliff",
+      "Supply Chain"
+    ],
+    "heroImage": "/images/articles/biz-pharma-patent-cliffs-contract-manufacturing.jpg",
+    "heroAlt": "Gowned technician recording batch data next to stainless-steel bioprocess tanks and a control monitor inside a pharmaceutical cleanroom",
+    "heroCaption": "Contract biologics plants rely on validated stainless-steel vessels, automated process monitors, and strict cleanroom batch logs to satisfy FDA and European quality inspections.",
+    "heroCredit": "KAMADA Ltd. / Wikimedia Commons (CC BY-SA 4.0)",
+    "youtubeId": "tszHSj_FBW4",
+    "youtubeTitle": "CDMO vs Big Pharma: Who Leads Innovation? | Ft. Sigma Mostafa #gameofpharma"
+  },
+  {
+    "slug": "biz-private-credit-liquidity-covenants",
+    "category": "business",
+    "title": "Private Credit's 1.7-Trillion-Dollar Bet Meets Weak Covenants and PIK Loans",
+    "description": "Direct lenders took market share from Wall Street banks, yet rising payment-in-kind interest, retail fund liquidity mismatches, and aggressive debt restructurings are testing the asset class.",
+    "pubDate": "2026-12-11",
+    "tags": [
+      "Private Credit",
+      "Direct Lending",
+      "Leveraged Finance",
+      "Corporate Debt",
+      "Financial Regulation"
+    ],
+    "heroImage": "/images/articles/biz-private-credit-liquidity-covenants.jpg",
+    "heroAlt": "Twilight skyline of London's Canary Wharf financial district towers rising behind a tree-lined park and lit walking path",
+    "heroCaption": "Global institutional credit desks in London and New York have poured over 1.7 trillion dollars into direct corporate lending as banks stepped back from leveraged buyout financing.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "W6ZJj5v4zh0",
+    "youtubeTitle": "Finance Leaders on Systemic Risks in Private Credit"
+  },
+  {
+    "slug": "ca-africa-continental-free-trade-customs-2026",
+    "category": "current-affairs",
+    "title": "Why Africa's Continental Free Trade Pact Still Crawls at Border Customs Posts",
+    "description": "Nearly all African nations signed the AfCFTA treaty, yet missing rail links, currency friction, and paper border manifests keep intra-African trade low.",
+    "pubDate": "2026-07-19",
+    "tags": [
+      "AfCFTA",
+      "African Trade",
+      "Customs",
+      "Infrastructure",
+      "Logistics"
+    ],
+    "heroImage": "/images/articles/ca-africa-continental-free-trade-customs-2026.jpg",
+    "heroAlt": "African Union Conference Center and headquarters complex in Addis Ababa, Ethiopia",
+    "heroCaption": "Ministers gather in Addis Ababa to negotiate AfCFTA rules of origin, even as customs bottlenecks slow real trucks at border towns.",
+    "heroCredit": "Elmschrat  Coaching-Blog / Wikimedia Commons (CC BY-SA 3.0)",
+    "youtubeId": "eMXu7KTxmVs",
+    "youtubeTitle": "Will Africa's historic Free Trade Agreement succeed? | Inside Story"
+  },
+  {
+    "slug": "ca-baltic-red-sea-subsea-cable-security-2026",
+    "category": "current-affairs",
+    "title": "Anchor-Dragging Incidents Force NATO and Coastal States to Guard Undersea Cables",
+    "description": "Repeated seabed fiber cuts across the Baltic and Red Sea pushed navies to deploy drone ships, acoustic sensors, and joint maritime patrols.",
+    "pubDate": "2026-09-29",
+    "tags": [
+      "Subsea Cables",
+      "NATO",
+      "Baltic Sea",
+      "Critical Infrastructure",
+      "Maritime Security"
+    ],
+    "heroImage": "/images/articles/ca-baltic-red-sea-subsea-cable-security-2026.jpg",
+    "heroAlt": "NATO allied naval warships sailing in formation across northern European waters",
+    "heroCaption": "Allied navies now treat shallow seabed data and power interconnectors as active patrol corridors across the Baltic and North Seas.",
+    "heroCredit": "U.S. Navy photo by Mass Communications Specialist 3rd Class Timothy M. Ahearn / Wikimedia Commons (Public domain)",
+    "youtubeId": "cuPhY6QOvFI",
+    "youtubeTitle": "Are Europe's undersea cables under attack? | Mapped Out"
+  },
+  {
+    "slug": "ca-black-sea-grain-corridor-insurance-2026",
+    "category": "current-affairs",
+    "title": "How Ukraine's Black Sea Grain Corridor Survived Without Russia Through War-Risk Insurance",
+    "description": "Hugged close to NATO coastlines and backed by London-coordinated war-risk pools, bulk grain carriers out of Odesa matched pre-war export volumes.",
+    "pubDate": "2026-11-04",
+    "tags": [
+      "Black Sea",
+      "Food Security",
+      "Shipping",
+      "Ukraine",
+      "Marine Insurance"
+    ],
+    "heroImage": "/images/articles/ca-black-sea-grain-corridor-insurance-2026.jpg",
+    "heroAlt": "Port facilities and bulk cargo terminal infrastructure at Odesa along Ukraine's Black Sea coast",
+    "heroCaption": "Greater Odesa terminals ship tens of millions of tons of grain and oilseeds along a narrow coastal shipping lane hugging Romania and Bulgaria.",
+    "heroCredit": "President Of Ukraine from Україна / Wikimedia Commons (CC0)",
+    "youtubeId": "NiPE7vnLEPc",
+    "youtubeTitle": "Grain shipments leave Ukraine, but will they find any takers? | DW News"
+  },
+  {
+    "slug": "ca-critical-minerals-congo-indonesia-corridors-2026",
+    "category": "current-affairs",
+    "title": "Railways, Export Quotas, and the Battle Over Congo Cobalt and Indonesian Nickel",
+    "description": "Mineral-rich producers in Africa and Southeast Asia are using export restrictions and rail corridors to pull battery refining jobs away from China.",
+    "pubDate": "2026-11-11",
+    "tags": [
+      "Critical Minerals",
+      "Congo",
+      "Indonesia",
+      "Supply Chains",
+      "Geopolitics"
+    ],
+    "heroImage": "/images/articles/ca-critical-minerals-congo-indonesia-corridors-2026.jpg",
+    "heroAlt": "Coastal civic skyline of Lobito in Angola, the Atlantic terminus of the central African minerals rail corridor",
+    "heroCaption": "Lobito's port and upgraded Benguela rail line aim to cut Congolese copper and cobalt transit times to Atlantic ships to roughly a week.",
+    "heroCredit": "David Stanley from Nanaimo, Canada / Wikimedia Commons (CC BY 2.0)",
+    "youtubeId": "MSQhWPl2KLY",
+    "youtubeTitle": "Chinese Firms Own Most of Congo's Cobalt. So Who Really Controls It?"
+  },
+  {
+    "slug": "ca-election-deepfakes-digital-platform-rules-2026",
+    "category": "current-affairs",
+    "title": "Watermarking, Deepfakes, and the Patchwork Rules Governing 2026 Elections",
+    "description": "Election commissions from Brussels to New Delhi are testing synthetic media takedown clocks, C2PA provenance tags, and platform audit powers.",
+    "pubDate": "2026-10-09",
+    "tags": [
+      "Elections",
+      "Deepfakes",
+      "Digital Regulation",
+      "AI Governance",
+      "Media Integrity"
+    ],
+    "heroImage": "/images/articles/ca-election-deepfakes-digital-platform-rules-2026.jpg",
+    "heroAlt": "Voters casting paper ballots at an official polling station monitored by election observers",
+    "heroCaption": "Paper ballots and local polling clerks remain the resilient core of vote counting even as synthetic audio and video swirl online.",
+    "heroCredit": "White Cat / Wikimedia Commons (CC BY-SA 3.0)",
+    "youtubeId": "wxEpPin8MWw",
+    "youtubeTitle": "How AI and deepfakes are changing politics | BBC News"
+  },
+  {
+    "slug": "ca-europe-defense-procurement-rearm-2026",
+    "category": "current-affairs",
+    "title": "Why Europe's Defense Factories Still Struggle to Turn Budgets Into Shells",
+    "description": "European governments raised defense spending past 2 percent of GDP, yet fragmented national orders and slow gunpowder plants still bottleneck rearmament.",
+    "pubDate": "2026-12-12",
+    "tags": [
+      "European Defense",
+      "NATO",
+      "Procurement",
+      "Munitions",
+      "Security"
+    ],
+    "heroImage": "/images/articles/ca-europe-defense-procurement-rearm-2026.jpg",
+    "heroAlt": "Armored military convoy moving along a rural road during a European allied training exercise",
+    "heroCaption": "Allied ground formations in central Europe rely on standardized logistics, yet national fleets still split across incompatible chassis and munitions.",
+    "heroCredit": "Spc. Joshua Edwards / Wikimedia Commons (Public domain)",
+    "youtubeId": "qSO00L2fj-s",
+    "youtubeTitle": "Can Europe afford to defend itself without America? | The Dip"
+  },
+  {
+    "slug": "ca-europe-migration-external-asylum-hubs-2026",
+    "category": "current-affairs",
+    "title": "How Europe's New Asylum Pact Collides With External Border Processing Hubs",
+    "description": "Mandatory border screening and Eurodac biometric checks took effect in 2026 even as European capitals pursued offshore return hubs outside the bloc.",
+    "pubDate": "2026-11-17",
+    "tags": [
+      "European Union",
+      "Migration",
+      "Asylum Policy",
+      "Border Security",
+      "Human Rights"
+    ],
+    "heroImage": "/images/articles/ca-europe-migration-external-asylum-hubs-2026.jpg",
+    "heroAlt": "Italian Coast Guard patrol vessel operating near Sicily in the central Mediterranean",
+    "heroCaption": "Mediterranean coast guard crews manage daily search-and-rescue landings while EU member states overhaul border screening rules.",
+    "heroCredit": "Intersofia / Wikimedia Commons (Public domain)",
+    "youtubeId": "rHG_mEtAk_I",
+    "youtubeTitle": "New EU migration pact: What's in it? | DW News"
+  },
+  {
+    "slug": "ca-gaza-lebanon-reconstruction-logistics-2026",
+    "category": "current-affairs",
+    "title": "The Engineering and Donor Bottlenecks Blocking Middle East Reconstruction",
+    "description": "Clearing tens of millions of tons of rubble, unexploded ordnance, and dual-use border controls slows recovery across Gaza and southern Lebanon.",
+    "pubDate": "2026-11-27",
+    "tags": [
+      "Middle East",
+      "Reconstruction",
+      "Humanitarian Logistics",
+      "Gaza",
+      "Lebanon"
+    ],
+    "heroImage": "/images/articles/ca-gaza-lebanon-reconstruction-logistics-2026.jpg",
+    "heroAlt": "Temporary maritime logistics pier installed along the Mediterranean coast near Gaza",
+    "heroCaption": "Aid agencies and engineering teams face overlapping customs, security, and port-capacity hurdles when moving heavy recovery gear.",
+    "heroCredit": "Staff Sgt. Mikayla Fritz / Wikimedia Commons (Public domain)",
+    "youtubeId": "sCut8lAi7TY",
+    "youtubeTitle": "Al Jazeera Special Coverage | Gaza: Promises and Reality – Reconstruction and future"
+  },
+  {
+    "slug": "ca-global-urban-housing-rent-controls-2026",
+    "category": "current-affairs",
+    "title": "Why Rent Caps and Zoning Overhauls Keep Clashing Across Major World Cities",
+    "description": "Berlin, Madrid, Toronto, and Sydney are testing rent freezes, short-term rental bans, and upzoning laws as housing costs outpace urban wages.",
+    "pubDate": "2026-10-18",
+    "tags": [
+      "Urban Housing",
+      "Rent Control",
+      "Zoning",
+      "Cities",
+      "Cost of Living"
+    ],
+    "heroImage": "/images/articles/ca-global-urban-housing-rent-controls-2026.jpg",
+    "heroAlt": "Multi-story residential apartment blocks lining an urban street in Berlin",
+    "heroCaption": "Municipal housing debates in Berlin and other European capitals pit strict rent ceilings against calls for faster apartment construction.",
+    "heroCredit": "Leonhard Lenz / Wikimedia Commons (CC0)",
+    "youtubeId": "I_A8AP61UrE",
+    "youtubeTitle": "Berlin’s housing crisis is real | DW News"
+  },
+  {
+    "slug": "ca-low-earth-orbit-traffic-rules-2026",
+    "category": "current-affairs",
+    "title": "Mega-Constellations and Debris Rules Push Low-Earth Orbit Toward Traffic Control",
+    "description": "Tens of thousands of commercial satellites and new five-year deorbit mandates are forcing space agencies and telecom regulators to rewrite orbital rules.",
+    "pubDate": "2026-09-18",
+    "tags": [
+      "Space Governance",
+      "Satellites",
+      "Space Debris",
+      "Telecom",
+      "ITU"
+    ],
+    "heroImage": "/images/articles/ca-low-earth-orbit-traffic-rules-2026.jpg",
+    "heroAlt": "Bright satellite constellation streaks crossing the night sky above the LOFAR radio telescope",
+    "heroCaption": "Expanding low-Earth orbit satellite fleets crowd narrow altitude shells and complicate radio-astronomy and collision avoidance.",
+    "heroCredit": "Daniëlle Futselaar / Wikimedia Commons (CC BY 4.0)",
+    "youtubeId": "3jnWU4rTMYk",
+    "youtubeTitle": "Dead Satellites And Space Junk Plague Low-Earth Orbit"
+  },
+  {
+    "slug": "ca-mercosur-eu-trade-deforestation-rules-2026",
+    "category": "current-affairs",
+    "title": "Beef Quotas, Forest Maps, and the Brawl Over EU-Mercosur Trade",
+    "description": "South American exporters and European farmers remain locked in conflict over the EU-Mercosur trade deal and Brussels' deforestation tracking rules.",
+    "pubDate": "2026-08-22",
+    "tags": [
+      "Mercosur",
+      "European Union",
+      "Trade",
+      "Deforestation",
+      "Agriculture"
+    ],
+    "heroImage": "/images/articles/ca-mercosur-eu-trade-deforestation-rules-2026.jpg",
+    "heroAlt": "Bulk cargo freighter berthed alongside loading cranes at the Port of Santos in Brazil",
+    "heroCaption": "Brazilian soy, beef, coffee, and sugar exports through the Port of Santos sit at the center of Europe's trade and deforestation negotiations.",
+    "heroCredit": "Marinha do Brasil / Wikimedia Commons (CC BY-SA 2.0)",
+    "youtubeId": "6scv4H66wog",
+    "youtubeTitle": "EU-Mercosur trade deal: Who profits — and whose livelihoods could be undercut? | DW News"
+  },
+  {
+    "slug": "ca-nordic-nato-arctic-rail-logistics-2026",
+    "category": "current-affairs",
+    "title": "Iron Ore Tracks, Ice-Free Ports, and NATO's New Nordic Arctic Logistics Grid",
+    "description": "With Finland and Sweden inside NATO, military planners are widening rail links, Nordic ports, and winter stockpiles across the High North.",
+    "pubDate": "2026-06-24",
+    "tags": [
+      "NATO",
+      "Arctic",
+      "Nordic Security",
+      "Logistics",
+      "Rail Infrastructure"
+    ],
+    "heroImage": "/images/articles/ca-nordic-nato-arctic-rail-logistics-2026.jpg",
+    "heroAlt": "Allied military personnel conducting winter logistics operations in snowy Norwegian terrain",
+    "heroCaption": "Sub-zero field operations across northern Norway, Sweden, and Finland test winter rail, road, and port supply lines inside NATO's northern flank.",
+    "heroCredit": "U.S. Department of Defense Current Photos / Wikimedia Commons (Public domain)",
+    "youtubeId": "Ww3Eposy5jA",
+    "youtubeTitle": "Sweden and Finland in NATO: a strategic defeat for Russia? | To The Point"
+  },
+  {
+    "slug": "ca-panama-canal-drought-reservoir-upgrades-2026",
+    "category": "current-affairs",
+    "title": "Why the Panama Canal's Water Problem Survived the End of El Nino",
+    "description": "After drought slashed daily ship transits, the Panama Canal Authority is backing a $1.6 billion reservoir project while raising slot fees and rationing draft.",
+    "pubDate": "2026-08-06",
+    "tags": [
+      "Panama Canal",
+      "Shipping",
+      "Water Security",
+      "Global Trade",
+      "Infrastructure"
+    ],
+    "heroImage": "/images/articles/ca-panama-canal-drought-reservoir-upgrades-2026.jpg",
+    "heroAlt": "Cargo vessels transiting through the Miraflores Locks on the Panama Canal",
+    "heroCaption": "Each ship passing through Panama Canal locks consumes tens of millions of gallons of fresh water drawn from Gatun Lake.",
+    "heroCredit": "User:Stan Shebs / Wikimedia Commons (CC BY-SA 3.0)",
+    "youtubeId": "-ZDa2u6Zq5A",
+    "youtubeTitle": "El Niño Causes Panama Canal to Restrict Traffic"
+  },
+  {
+    "slug": "ca-sahel-security-realignment-aid-cuts-2026",
+    "category": "current-affairs",
+    "title": "After Western Troops Left the Sahel, Insurgent Corridors Opened and Aid Shrank",
+    "description": "Military juntas in Mali, Niger, and Burkina Faso forged a new alliance and turned to Russian mercenaries while rural security and donor relief worsened.",
+    "pubDate": "2026-09-05",
+    "tags": [
+      "Sahel",
+      "West Africa",
+      "Security",
+      "Humanitarian Aid",
+      "Geopolitics"
+    ],
+    "heroImage": "/images/articles/ca-sahel-security-realignment-aid-cuts-2026.jpg",
+    "heroAlt": "Bridge spanning the Niger River in Bamako, capital of Mali",
+    "heroCaption": "Urban river crossings in Bamako remain busy while rural highways across central Mali, northern Burkina Faso, and western Niger face insurgent blockades.",
+    "heroCredit": "upyernoz / Wikimedia Commons (CC BY 2.0)",
+    "youtubeId": "vma04qNAbW4",
+    "youtubeTitle": "How the Sahel became the global terrorism hotspot | DW News"
+  },
+  {
+    "slug": "ca-south-china-sea-maritime-patrols-2026",
+    "category": "current-affairs",
+    "title": "Water Cannons, Reef Garrisons, and the Grinding Patrol War in the South China Sea",
+    "description": "Confrontations around Second Thomas Shoal, Sabina Shoal, and Scarborough Shoal rely on reinforced coast guard hulls rather than navy destroyers.",
+    "pubDate": "2026-11-22",
+    "tags": [
+      "South China Sea",
+      "Maritime Security",
+      "Philippines",
+      "Coast Guard",
+      "Indo-Pacific"
+    ],
+    "heroImage": "/images/articles/ca-south-china-sea-maritime-patrols-2026.jpg",
+    "heroAlt": "Philippine Coast Guard patrol vessel BRP Suluan cruising across open coastal waters",
+    "heroCaption": "Medium-endurance coast guard cutters now form Manila's frontline presence during contested reef resupply missions.",
+    "heroCredit": "Rhk111 / Wikimedia Commons (CC BY-SA 4.0)",
+    "youtubeId": "yYEEymUfRy8",
+    "youtubeTitle": "Explained: The South China Sea dispute"
+  },
+  {
+    "slug": "ca-sovereign-debt-restructuring-imf-2026",
+    "category": "current-affairs",
+    "title": "Why Sovereign Debt Restructuring Remains Stuck Between Beijing, Paris, and Wall Street",
+    "description": "Low-income borrowers face painful bondholder standoffs and slow official relief under the G20 Common Framework as high refinancing costs persist.",
+    "pubDate": "2026-12-07",
+    "tags": [
+      "Sovereign Debt",
+      "IMF",
+      "Emerging Markets",
+      "G20",
+      "Bondholders"
+    ],
+    "heroImage": "/images/articles/ca-sovereign-debt-restructuring-imf-2026.jpg",
+    "heroAlt": "Exterior of the International Monetary Fund headquarters building in Washington, D.C.",
+    "heroCaption": "IMF staff and finance ministers meet regularly in Washington to mediate creditor standoffs that can stretch for years.",
+    "heroCredit": "Marek Ślusarczyk (Tupungato) Photo portfolio / Wikimedia Commons (CC BY 3.0)",
+    "youtubeId": "BFNcyvRdrXw",
+    "youtubeTitle": "IMF: Economies resilient but inflation, energy hitting the poor hardest | DW News"
+  },
+  {
+    "slug": "ca-un-security-council-financing-reform-2026",
+    "category": "current-affairs",
+    "title": "Why UN Security Council Reform Deadlocks While Peacekeeping Budgets Run Dry",
+    "description": "Unpaid dues from major powers and rival permanent-seat blocs keep United Nations reform stalled even as peacekeeping missions shrink or exit.",
+    "pubDate": "2026-10-26",
+    "tags": [
+      "United Nations",
+      "Security Council",
+      "Peacekeeping",
+      "Multilateralism",
+      "Diplomacy"
+    ],
+    "heroImage": "/images/articles/ca-un-security-council-financing-reform-2026.jpg",
+    "heroAlt": "Main horseshoe table inside the United Nations Security Council chamber in New York",
+    "heroCaption": "Veto powers held by five permanent members continue to freeze resolutions on major wars while member states argue over expanding the chamber.",
+    "heroCredit": "Patrick Gruban / Wikimedia Commons (CC BY-SA 3.0)",
+    "youtubeId": "5q6zySNNenY",
+    "youtubeTitle": "UN Security Council reform: Members call for changes to veto powers"
+  },
+  {
+    "slug": "ca-wto-tariff-disputes-bilateral-deals-2026",
+    "category": "current-affairs",
+    "title": "The Quiet Death of WTO Dispute Enforcement and the Rise of Bilateral Tariff Deals",
+    "description": "With the WTO Appellate Body still sidelined, major trading blocs rely on unilateral duties, bilateral quotas, and selective arbitration pacts.",
+    "pubDate": "2026-12-03",
+    "tags": [
+      "WTO",
+      "Tariffs",
+      "Trade Policy",
+      "Geopolitics",
+      "Supply Chains"
+    ],
+    "heroImage": "/images/articles/ca-wto-tariff-disputes-bilateral-deals-2026.jpg",
+    "heroAlt": "Interior atrium of Centre William Rappard, headquarters of the World Trade Organization in Geneva",
+    "heroCaption": "Inside Geneva's WTO headquarters, routine technical committees still meet even as binding appellate dispute enforcement remains frozen.",
+    "heroCredit": "Jérémy Toma / Wikimedia Commons (CC BY-SA 4.0)",
+    "youtubeId": "snX2W8jjjTI",
+    "youtubeTitle": "WTO seals global trade deals at last minute"
+  },
+  {
+    "slug": "clm-green-ammonia-maritime-fuel-contracts",
+    "category": "climate-energy",
+    "title": "Why Green Ammonia Maritime Contracts Hinge on Toxic Port Rules and Dual-Fuel Engines",
+    "description": "Shipowners ordering ammonia-ready bulk carriers and tankers must align green hydrogen supply, engine certification, and strict port bunkering safety protocols.",
+    "pubDate": "2026-08-29",
+    "tags": [
+      "Green Ammonia",
+      "Maritime Shipping",
+      "Decarbonization",
+      "Hydrogen"
+    ],
+    "heroImage": "/images/articles/clm-green-ammonia-maritime-fuel-contracts.jpg",
+    "heroAlt": "Liquefied gas and chemical carrier vessel maneuvering at a commercial port terminal",
+    "heroCaption": "Dual-fuel ocean vessels and port bunkering terminals are adapting to handle toxic, low-carbon green ammonia.",
+    "heroCredit": "Calistemon / Wikimedia Commons (CC BY-SA 4.0)",
+    "youtubeId": "p-79z8nffkM",
+    "youtubeTitle": "Can this magic fuel clean up the shipping industry?"
+  },
+  {
+    "slug": "clm-hvdc-interconnector-grid-bottlenecks",
+    "category": "climate-energy",
+    "title": "Why HVDC Interconnectors Stall Long Before the Cables Touch Water",
+    "description": "Converter station backlogs, cable-laying vessel scarcity, and cross-border cost splits are slowing Europe and Asia's high-voltage power links.",
+    "pubDate": "2026-11-27",
+    "tags": [
+      "HVDC",
+      "Grid Transmission",
+      "Interconnectors",
+      "Energy Policy"
+    ],
+    "heroImage": "/images/articles/clm-hvdc-interconnector-grid-bottlenecks.jpg",
+    "heroAlt": "High-voltage direct current converter station hall and electrical yard under construction",
+    "heroCaption": "HVDC converter stations rectify alternating grid power into direct current for long-distance subsea and overland links.",
+    "heroCredit": "Ken Heaton / Wikimedia Commons (CC BY-SA 4.0)",
+    "youtubeId": "JH9-0AbR_1U",
+    "youtubeTitle": "Electricity Across Oceans: Is HVDC the Future?"
+  },
+  {
+    "slug": "clm-industrial-heat-electric-boilers",
+    "category": "climate-energy",
+    "title": "Why Factories Are Buying Thermal Bricks and Electrode Boilers for Process Heat",
+    "description": "Industrial plants are turning cheap midday wind and solar power into steam and stored heat to cut natural gas bills without halting round-the-clock production.",
+    "pubDate": "2026-10-24",
+    "tags": [
+      "Industrial Heat",
+      "Electrification",
+      "Thermal Storage",
+      "Manufacturing"
+    ],
+    "heroImage": "/images/articles/clm-industrial-heat-electric-boilers.jpg",
+    "heroAlt": "Industrial electric arc furnace melting metal inside a heavy manufacturing plant",
+    "heroCaption": "High-power electric furnaces and electrode boilers are replacing fossil combustion in industrial process heat.",
+    "heroCredit": "Powerfox / Wikimedia Commons (CC BY-SA 4.0)",
+    "youtubeId": "kecq7R7dwhM",
+    "youtubeTitle": "This Giant Tank Stores Heat for Electricity at Night!"
+  },
+  {
+    "slug": "clm-methane-satellite-oil-gas-compliance",
+    "category": "climate-energy",
+    "title": "Methane Satellites Turn Invisible Gas Leaks Into Regulatory Evidence",
+    "description": "High-resolution orbital spectrometers are closing the gap between self-reported oil and gas inventories and actual atmospheric methane plumes.",
+    "pubDate": "2026-11-11",
+    "tags": [
+      "Methane",
+      "Satellites",
+      "Oil and Gas",
+      "Climate Policy"
+    ],
+    "heroImage": "/images/articles/clm-methane-satellite-oil-gas-compliance.jpg",
+    "heroAlt": "Gas processing terminal and flare stack burning hydrocarbons against an overcast sky",
+    "heroCaption": "Gas processing plants and flare stacks are primary targets of orbital methane spectrometers.",
+    "heroCredit": "CEphoto, Uwe Aranas / Wikimedia Commons (CC BY-SA 3.0)",
+    "youtubeId": "Nq4UDNDf4_U",
+    "youtubeTitle": "MethaneSAT and MethaneAIR: tracking and disaggregating regional methane emissions"
+  },
+  {
+    "slug": "clm-offshore-wind-installation-vessel-shortage",
+    "category": "climate-energy",
+    "title": "The Giant Crane Ships Slowing Down Global Offshore Wind Farms",
+    "description": "Turbine blades and nacelles grew faster than the specialized jack-up vessels needed to lift them, forcing developers into years-long marine bottlenecks.",
+    "pubDate": "2026-10-08",
+    "tags": [
+      "Offshore Wind",
+      "Maritime",
+      "Supply Chain",
+      "Renewables"
+    ],
+    "heroImage": "/images/articles/clm-offshore-wind-installation-vessel-shortage.jpg",
+    "heroAlt": "Self-elevating jack-up crane vessel built for offshore wind turbine installation",
+    "heroCaption": "Heavy-lift jack-up vessels with towering lattice legs remain the scarcest bottleneck in offshore wind construction.",
+    "heroCredit": "kees torn / Wikimedia Commons (CC BY-SA 2.0)",
+    "youtubeId": "vZlOHM-ywCg",
+    "youtubeTitle": "Uncovering The Challenges of Offshore Wind Turbine Installation Super Lift Vessels"
+  },
+  {
+    "slug": "clm-pumped-hydro-long-duration-permitting",
+    "category": "climate-energy",
+    "title": "Why Pumped Hydro Storage Still Takes a Decade to Permit Despite Grid Demand",
+    "description": "Closed-loop pumped hydropower beats lithium batteries on eight-to-twelve-hour duration, yet rock tunneling, reservoir siting, and multi-agency reviews keep timelines slow.",
+    "pubDate": "2026-08-05",
+    "tags": [
+      "Pumped Hydro",
+      "Long Duration Storage",
+      "Hydropower",
+      "Permitting"
+    ],
+    "heroImage": "/images/articles/clm-pumped-hydro-long-duration-permitting.jpg",
+    "heroAlt": "Castaic pumped-storage hydroelectric powerhouse seated beside a forebay reservoir",
+    "heroCaption": "Pumped-storage hydroelectric stations cycle water between upper and lower reservoirs for multi-hour grid balancing.",
+    "heroCredit": "Sirbatch / Wikimedia Commons (CC BY-SA 3.0)",
+    "youtubeId": "2rfMKD43k0M",
+    "youtubeTitle": "How Pumped-Storage Power Plants Store Electricity"
+  },
+  {
+    "slug": "clm-urban-heat-island-district-cooling",
+    "category": "climate-energy",
+    "title": "How District Cooling and Reflective Streets Fight Urban Heat Islands",
+    "description": "Cities facing extreme summer nights are moving beyond tree-planting pledges toward chilled-water pipe loops, high-albedo pavements, and nocturnal cooling targets.",
+    "pubDate": "2026-09-19",
+    "tags": [
+      "Urban Heat",
+      "District Cooling",
+      "Cities",
+      "Adaptation"
+    ],
+    "heroImage": "/images/articles/clm-urban-heat-island-district-cooling.jpg",
+    "heroAlt": "Centralized district cooling plant serving commercial and civic buildings",
+    "heroCaption": "District cooling stations pump chilled water through insulated underground pipes to replace individual rooftop chillers.",
+    "heroCredit": "CEphoto, Uwe Aranas / Wikimedia Commons (CC BY-SA 3.0)",
+    "youtubeId": "PM101DvvG4Q",
+    "youtubeTitle": "How Singapore Uses Science to Stay Cool"
+  },
+  {
+    "slug": "clm-utility-lfp-battery-storage-economics",
+    "category": "climate-energy",
+    "title": "Why Utility LFP Battery Economics Broke Through Grid Peaker Math",
+    "description": "Falling lithium iron phosphate cell prices and four-hour container blocks have turned grid batteries from niche frequency tools into peak power plants.",
+    "pubDate": "2026-12-12",
+    "tags": [
+      "Battery Storage",
+      "LFP",
+      "Power Grid",
+      "Clean Energy"
+    ],
+    "heroImage": "/images/articles/clm-utility-lfp-battery-storage-economics.jpg",
+    "heroAlt": "Utility-scale lithium-ion battery storage containers arranged beside a desert substation",
+    "heroCaption": "Containerized lithium iron phosphate battery banks now anchor multi-hour grid dispatch in high-solar regions.",
+    "heroCredit": "Sig. Chiocciola / Wikimedia Commons (CC0)",
+    "youtubeId": "AtMNJWhrmXE",
+    "youtubeTitle": "The Economics of Grid-Scale Batteries Explained"
+  },
+  {
+    "slug": "cul-creator-economy-unions-residuals",
+    "category": "culture-society",
+    "title": "Creator Economy Workers Push for Collective Bargaining and Streaming Residuals",
+    "description": "Podcast producers, YouTube editors, and digital performers are testing new guild contracts and revenue-share frameworks as platform ad payouts shift.",
+    "pubDate": "2026-11-29",
+    "tags": [
+      "Creator Economy",
+      "Labor Unions",
+      "Residuals",
+      "Media"
+    ],
+    "heroImage": "/images/articles/cul-creator-economy-unions-residuals.jpg",
+    "heroAlt": "Two podcast hosts wearing headphones behind broadcast microphones in a foam-lined recording studio",
+    "heroCaption": "Independent audio and video studios employ thousands of editors, researchers, and hosts outside legacy entertainment guild contracts.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "C9bfsIicFXc",
+    "youtubeTitle": "How SAG-AFTRA re-negotiated Digital Residuals Outside of Contracts"
+  },
+  {
+    "slug": "cul-independent-cinema-distribution-windows",
+    "category": "culture-society",
+    "title": "Independent Cinemas Rebuild Box Office Economics Around Shorter Streaming Windows",
+    "description": "Arthouse exhibitors and boutique distributors are renegotiating theatrical exclusivity, event programming, and repertory calendars to keep neighborhood screens profitable.",
+    "pubDate": "2026-11-04",
+    "tags": [
+      "Independent Cinema",
+      "Film Distribution",
+      "Streaming",
+      "Exhibitors"
+    ],
+    "heroImage": "/images/articles/cul-independent-cinema-distribution-windows.jpg",
+    "heroAlt": "Nighttime exterior of the SIFF Cinema Uptown theater with illuminated blue neon marquee listing indie films",
+    "heroCaption": "Neighborhood arthouse theaters like Seattle's SIFF Cinema Uptown rely on curated festival hits and repertory crowds alongside first-run features.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "k3IZ7Z7Db-U",
+    "youtubeTitle": "How An Independent Movie Theater Works, From Booking Films To Sweeping Popcorn"
+  },
+  {
+    "slug": "cul-live-music-ticketing-venue-economics",
+    "category": "culture-society",
+    "title": "Why Live Music Venues Struggle Even While Arena Ticket Prices Soar",
+    "description": "Independent clubs face rising insurance, rent, and production costs while stadium tours and secondary ticketing capture the lion's share of fan spending.",
+    "pubDate": "2026-10-14",
+    "tags": [
+      "Live Music",
+      "Ticketing",
+      "Venues",
+      "Economics"
+    ],
+    "heroImage": "/images/articles/cul-live-music-ticketing-venue-economics.jpg",
+    "heroAlt": "Crowded multi-tier auditorium with warm wood-paneled side balconies and seated spectators filling the main floor",
+    "heroCaption": "Historic mid-sized concert halls and independent rooms face steep fixed operating overhead despite steady audience demand.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "FLWi5oetjOM",
+    "youtubeTitle": "Jay's $100 Concert Ticket: The Artist Might Keep $8"
+  },
+  {
+    "slug": "cul-magnetic-digital-media-archival-decay",
+    "category": "culture-society",
+    "title": "Magnetic Tape Decay and Format Rot Threaten Decades of Digital History",
+    "description": "Archivists race to migrate aging videotapes, early hard drives, and obsolete optical discs before binder breakdown and missing hardware erase cultural records.",
+    "pubDate": "2026-09-26",
+    "tags": [
+      "Archival Preservation",
+      "Magnetic Media",
+      "Digital History",
+      "Museums"
+    ],
+    "heroImage": "/images/articles/cul-magnetic-digital-media-archival-decay.jpg",
+    "heroAlt": "Close-up of a black Memorex MRX V magnetic tape reel inside a white plastic protective canister",
+    "heroCaption": "Open-reel magnetic tapes and legacy cassette formats deteriorate chemically over decades unless transferred onto managed digital storage.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "NsKjUd9U0RU",
+    "youtubeTitle": "The Oldest Storage Is Still Used By Banks (Magnetic Tape)"
+  },
+  {
+    "slug": "cul-museum-restitution-provenance-databases",
+    "category": "culture-society",
+    "title": "Provenance Databases Reshape Global Museum Restitution Battles",
+    "description": "Shared digital registries, colonial archive digitization, and new legal frameworks are speeding up artifact returns while exposing glaring holes in museum records.",
+    "pubDate": "2026-09-03",
+    "tags": [
+      "Museums",
+      "Restitution",
+      "Provenance",
+      "Cultural Heritage"
+    ],
+    "heroImage": "/images/articles/cul-museum-restitution-provenance-databases.jpg",
+    "heroAlt": "Museum visitors walking past tall glass display cases holding wooden sculptures and cultural artifacts",
+    "heroCaption": "Ethnographic and archaeological collections across Europe and North America are publishing provenance histories online as restitution claims accelerate.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "53r8Df9magg",
+    "youtubeTitle": "Stolen Pages in Bronze: The Benin Plaques That Recorded a Kingdom's History"
+  },
+  {
+    "slug": "cul-public-library-funding-digital-lending",
+    "category": "culture-society",
+    "title": "Expensive Self-Destructing E-Book Licenses Squeeze Public Library Budgets",
+    "description": "Municipal libraries pay several times retail cover price for digital titles that expire after fixed checkouts or two-year calendars.",
+    "pubDate": "2026-08-11",
+    "tags": [
+      "Public Libraries",
+      "E-Books",
+      "Publishing",
+      "Civic Policy"
+    ],
+    "heroImage": "/images/articles/cul-public-library-funding-digital-lending.jpg",
+    "heroAlt": "Rose Main Reading Room at the New York Public Library with high arched windows, coffered ceilings, chandeliers, and patrons reading at long oak tables",
+    "heroCaption": "Grand civic reading rooms and neighborhood branches face rising digital licensing bills alongside flat municipal tax allocations.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "fI3v2mZdEqw",
+    "youtubeTitle": "NJ public libraries counting on bill to combat huge cost of e-books"
+  },
+  {
+    "slug": "cul-regional-language-publishing-translation",
+    "category": "culture-society",
+    "title": "Independent Translators and Small Presses Fuel a Boom in Regional Literature",
+    "description": "Boutique publishers across South Asia, Europe, and North America are building profitable cross-border audiences for translated regional fiction beyond English bestsellers.",
+    "pubDate": "2026-07-05",
+    "tags": [
+      "Publishing",
+      "Translation",
+      "Literature",
+      "Bookstores"
+    ],
+    "heroImage": "/images/articles/cul-regional-language-publishing-translation.jpg",
+    "heroAlt": "Two bookstore staff standing behind a wooden counter with a vintage cash register in front of tall bookshelves",
+    "heroCaption": "Independent bookshops and small literary presses champion translated novels and regional titles often overlooked by major conglomerate chains.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "C9SRQgAUWEA",
+    "youtubeTitle": "Market for illustrated books, translations growing again: Trisha De Niyogi"
+  },
+  {
+    "slug": "cul-urban-third-places-civic-architecture",
+    "category": "culture-society",
+    "title": "Cities Redesign Public Libraries, Plazas, and Transit Hubs as Free Third Places",
+    "description": "As commercial cafes tighten seating and remote work isolates residents, municipal architects are building non-commercial civic spaces meant for lingering.",
+    "pubDate": "2026-06-16",
+    "tags": [
+      "Urban Design",
+      "Architecture",
+      "Third Places",
+      "Civic Life"
+    ],
+    "heroImage": "/images/articles/cul-urban-third-places-civic-architecture.jpg",
+    "heroAlt": "Elevated panoramic view of St. Peter's Square in Rome showing the curved stone colonnade, cobblestone plaza, and central obelisk filled with pedestrians",
+    "heroCaption": "Grand historic civic plazas demonstrate how generous pedestrian architecture invites unhurried gathering without requiring commercial purchases.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "-fTlT4qra48",
+    "youtubeTitle": "How Can Urban Design Bring Us Together? Lessons from Singapore's Third Places | Metropolis - Part 1"
+  },
+  {
+    "slug": "edu-ai-grading-tutoring-schools",
+    "category": "education-careers",
+    "title": "When Algorithms Grade the Essay: Inside Schools Testing AI Tutors and Auto-Scorers",
+    "description": "School districts adopting automated essay graders and adaptive math tutors report faster turnaround, yet rubric drift, false plagiarism flags, and oral verification are forcing classrooms to rethink assessment.",
+    "pubDate": "2026-12-04",
+    "tags": [
+      "AI in Education",
+      "Grading",
+      "EdTech",
+      "K-12 Policy"
+    ],
+    "heroImage": "/images/articles/edu-ai-grading-tutoring-schools.jpg",
+    "heroAlt": "A high school teacher sitting on a stool in front of a whiteboard while students read printed handouts and textbooks at desks and on the classroom floor",
+    "heroCaption": "Classroom teachers face pressure to cut grading backlogs without handing judgment over to opaque automated rubrics.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "wpQY6tW425Y",
+    "youtubeTitle": "How I Cut My Grading Time in Half | AI Essay Grader Walkthrough"
+  },
+  {
+    "slug": "edu-engineering-curriculum-hardware-shift",
+    "category": "education-careers",
+    "title": "Back to the Solder Bench: Why Engineering Schools Are Rebuilding Hardware Labs",
+    "description": "After two decades dominated by pure software tracks, engineering departments are expanding PCB fabrication, power electronics, and physical robotics capstones to meet industrial demand.",
+    "pubDate": "2026-09-17",
+    "tags": [
+      "Engineering Education",
+      "Robotics",
+      "Power Electronics",
+      "Curriculum"
+    ],
+    "heroImage": "/images/articles/edu-engineering-curriculum-hardware-shift.jpg",
+    "heroAlt": "Engineering students working around an autonomous electric shuttle prototype and electronics test benches inside a university robotics laboratory",
+    "heroCaption": "Hands-on vehicle and robotics labs force students to debug wiring harnesses, thermal loads, and sensor noise that clean simulations hide.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "Zuh9HjVc6IY",
+    "youtubeTitle": "Electronic Design Lab (EDL) 2025 Highlights"
+  },
+  {
+    "slug": "edu-hybrid-work-junior-mentorship-gap",
+    "category": "education-careers",
+    "title": "The Missing Desk Next Door: How Hybrid Schedules Hollowed Out Junior Mentorship",
+    "description": "Senior staff protect quiet focus days at home while entry-level hires sit alone on video calls, forcing companies to redesign onboarding, office anchor days, and paired work.",
+    "pubDate": "2026-07-19",
+    "tags": [
+      "Hybrid Work",
+      "Mentorship",
+      "Early Career",
+      "Management"
+    ],
+    "heroImage": "/images/articles/edu-hybrid-work-junior-mentorship-gap.jpg",
+    "heroAlt": "Two colleagues leaning over hand-drawn wireframes and notes on a wooden desk between two open laptops",
+    "heroCaption": "Informal deskside reviews over rough sketches used to teach junior hires judgment before a client ever saw the work.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "UOTU_67_9LQ",
+    "youtubeTitle": "Remote Work and Employee Performance | All Things Work"
+  },
+  {
+    "slug": "edu-mid-career-reskilling-credential-inflation",
+    "category": "education-careers",
+    "title": "Credential Inflation Meets Mid-Career Reskilling: Why Certificates Rarely Beat the Filter",
+    "description": "Millions of experienced workers pursue bootcamps and micro-credentials to pivot careers, yet automated hiring screens and degree inflation still lock doors unless employers test actual skills.",
+    "pubDate": "2026-06-14",
+    "tags": [
+      "Reskilling",
+      "Credential Inflation",
+      "Bootcamps",
+      "Labor Market"
+    ],
+    "heroImage": "/images/articles/edu-mid-career-reskilling-credential-inflation.jpg",
+    "heroAlt": "A white office board displaying a printed notice for an Android Wearables Bootcamp with colored magnets above a small potted jade plant",
+    "heroCaption": "Short technical bootcamps and evening workshops promise rapid career pivots, though hiring filters often still default to four-year degrees.",
+    "heroCredit": "Oliver Propst / Wikimedia Commons",
+    "youtubeId": "kOXcKoOVl3M",
+    "youtubeTitle": "Credentialing Theory: What is Credential Inflation?"
+  },
+  {
+    "slug": "edu-skilled-trades-grid-hvac-shortage",
+    "category": "education-careers",
+    "title": "The Grid Needs Hands: Inside the Electrician and HVAC Technician Shortage",
+    "description": "Data centers, heat-pump mandates, and substation upgrades are colliding with retiring master tradespeople, exposing why licensing bottlenecks and rushed short courses cannot fill the gap.",
+    "pubDate": "2026-11-18",
+    "tags": [
+      "Skilled Trades",
+      "HVAC",
+      "Electricians",
+      "Power Grid"
+    ],
+    "heroImage": "/images/articles/edu-skilled-trades-grid-hvac-shortage.jpg",
+    "heroAlt": "A technician in camouflage uniform leaning over an outdoor HVAC unit while reading an electrical schematic diagram on the access panel",
+    "heroCaption": "Modern HVAC and electrical maintenance increasingly depends on reading complex wiring schematics, variable-speed controls, and refrigerant diagnostics.",
+    "heroCredit": "U.S. Air Force / Wikimedia Commons",
+    "youtubeId": "OH1LCWSCdrY",
+    "youtubeTitle": "Using Technology to Hire HVAC Technicians in the Skilled Trades Shortage | XOi"
+  },
+  {
+    "slug": "edu-student-visas-transnational-campuses",
+    "category": "education-careers",
+    "title": "Borders Shut, Branch Campuses Open: How Visa Caps Redrew Global Higher Education",
+    "description": "Tighter student visa quotas in Canada, Australia, and Britain have blown holes in university tuition budgets, accelerating a pivot toward overseas branch campuses and new Asian study hubs.",
+    "pubDate": "2026-10-08",
+    "tags": [
+      "International Students",
+      "Student Visas",
+      "Higher Education",
+      "Global Mobility"
+    ],
+    "heroImage": "/images/articles/edu-student-visas-transnational-campuses.jpg",
+    "heroAlt": "A red directional campus sign outside brick residence halls listing international student houses including Maison Heinrich Heine, Fondation Avicenne, and Maison du Liban",
+    "heroCaption": "Historic international student quarters reflect decades of cross-border university mobility now squeezed by stricter visa quotas and work-permit limits.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "5XTnJ7nwaWE",
+    "youtubeTitle": "UK Visa Delays Disrupt International Student Intake at Universities | Spotlight | N18G"
+  },
+  {
+    "slug": "edu-university-research-overhead-staffing",
+    "category": "education-careers",
+    "title": "Who Pays to Keep the Lab Lights On? Inside the Fight Over Research Overhead and Postdocs",
+    "description": "Proposals to cap indirect-cost reimbursements on university grants collided with postdoc stipends, compliance staffing, and the hidden cost of keeping modern research buildings running.",
+    "pubDate": "2026-10-29",
+    "tags": [
+      "University Research",
+      "Indirect Costs",
+      "Postdocs",
+      "Science Policy"
+    ],
+    "heroImage": "/images/articles/edu-university-research-overhead-staffing.jpg",
+    "heroAlt": "A senior researcher standing with crossed arms in a chemistry laboratory while two junior researchers in white lab coats work behind him near fume hoods",
+    "heroCaption": "Shared laboratory ventilation, biosafety monitoring, and technical support rely on indirect-cost pools tied to federal research grants.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "5D-QvK0zBXo",
+    "youtubeTitle": "Is the NIH 15% Indirect Cost Cap in Effect? NSF Training and NIH Application Limit Explained"
+  },
+  {
+    "slug": "edu-vocational-apprenticeships-vs-debt",
+    "category": "education-careers",
+    "title": "No Tuition Loan Required: When Paid Apprenticeships Outperform a Four-Year Degree",
+    "description": "Rising college tuition and white-collar entry-level freezes have turned registered apprenticeships into serious wealth builders, though limited slots and physical wear still complicate the math.",
+    "pubDate": "2026-08-24",
+    "tags": [
+      "Apprenticeships",
+      "Student Debt",
+      "Vocational Training",
+      "Career ROI"
+    ],
+    "heroImage": "/images/articles/edu-vocational-apprenticeships-vs-debt.jpg",
+    "heroAlt": "Apprentices in blue reflective coveralls wiring and testing rows of industrial control panels under an instructor's supervision in a technical workshop",
+    "heroCaption": "Registered electrical and industrial apprenticeships combine paid shop-floor hours with structured classroom theory, leaving finishers debt-free.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "V3Y6krwmwT4",
+    "youtubeTitle": "Is Trade School Worth It? Cost vs Apprenticeship"
+  },
+  {
+    "slug": "exp-how-electricity-locational-marginal-pricing-works",
+    "category": "explainers",
+    "title": "Explained: How Locational Marginal Pricing Sets Electricity Prices Every Five Minutes",
+    "description": "Grid operators price power separately at thousands of substations so congested transmission lines do not overload while generators stay balanced.",
+    "pubDate": "2026-12-03",
+    "tags": [
+      "Explained",
+      "Electricity Markets",
+      "Power Grid",
+      "LMP",
+      "Energy Economics"
+    ],
+    "heroImage": "/images/articles/exp-how-electricity-locational-marginal-pricing-works.jpg",
+    "heroAlt": "Curved industrial electrical grid control console with analog mimic boards, monitors, and overhead gantry",
+    "heroCaption": "Regional system operators clear wholesale bids and check thermal line limits continuously from central dispatch rooms.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "N46L2c84PEw",
+    "youtubeTitle": "What is Locational Marginal Pricing?"
+  },
+  {
+    "slug": "exp-how-satellite-sar-radar-maps-ground",
+    "category": "explainers",
+    "title": "Explained: How Synthetic Aperture Radar Satellites Map the Ground Through Clouds",
+    "description": "By timing returning microwave echoes along a moving orbit, SAR satellites turn a small dish into a virtual kilometer-wide antenna that spots millimeter ground shifts.",
+    "pubDate": "2026-10-28",
+    "tags": [
+      "Explained",
+      "SAR",
+      "Satellites",
+      "Remote Sensing",
+      "Earth Observation"
+    ],
+    "heroImage": "/images/articles/exp-how-satellite-sar-radar-maps-ground.jpg",
+    "heroAlt": "Satellite radar interferogram showing colorful phase fringes along fault lines near Caracas and La Guaira",
+    "heroCaption": "Interferometric phase fringes generated from paired Sentinel-1 radar passes reveal tiny surface deformations along coastal geological faults.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "zMsCyEAOrh0",
+    "youtubeTitle": "How Radar Satellites See through Clouds (Synthetic Aperture Radar Explained)"
+  },
+  {
+    "slug": "exp-how-sovereign-bond-auctions-work",
+    "category": "explainers",
+    "title": "Explained: How Sovereign Bond Auctions Set the Price of Government Debt",
+    "description": "Primary dealers, competitive yield bids, and stop-out clearing rules turn a treasury borrowing calendar into the benchmark interest rate for global finance.",
+    "pubDate": "2026-09-02",
+    "tags": [
+      "Explained",
+      "Bonds",
+      "Treasury Auctions",
+      "Finance",
+      "Macroeconomics"
+    ],
+    "heroImage": "/images/articles/exp-how-sovereign-bond-auctions-work.jpg",
+    "heroAlt": "Neoclassical facade of the US Treasury Department building with Ionic columns and statue of Albert Gallatin",
+    "heroCaption": "Sovereign debt management offices run regular primary auctions to fund public budgets and refinance maturing bonds.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "FwW65XHp7zw",
+    "youtubeTitle": "How Do U.S. Treasury Auctions Actually Work? (Explained Simply)"
+  },
+  {
+    "slug": "exp-how-submarine-cable-repair-ships-work",
+    "category": "explainers",
+    "title": "Explained: How Cable Repair Ships Hook, Haul, and Splice Broken Undersea Lines",
+    "description": "Equipped with station-keeping thrusters, specialized grapnels, and shipboard cleanrooms, maintenance vessels rebuild severed ocean-floor trunks mid-swell.",
+    "pubDate": "2026-06-25",
+    "tags": [
+      "Explained",
+      "Maritime Engineering",
+      "Cable Ships",
+      "Telecom",
+      "Infrastructure"
+    ],
+    "heroImage": "/images/articles/exp-how-submarine-cable-repair-ships-work.jpg",
+    "heroAlt": "Red and white cable vessel Cable Innovator anchored in calm coastal waters with forested hills behind",
+    "heroCaption": "Purpose-built cable repair ships keep spare optical stock coiled in circular hull tanks ready for rapid maritime mobilization.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "tEYyVobngHM",
+    "youtubeTitle": "How They Fix a Broken Undersea Cable"
+  },
+  {
+    "slug": "hlt-ai-radiology-triage-clinical-trials",
+    "category": "health-medicine",
+    "title": "Explained: What Clinical Trials Reveal About AI Radiology Triage",
+    "description": "Prospective trials in European breast screening and hospital ERs show AI cuts radiologist reading loads, though generalization across scanners stays tricky.",
+    "pubDate": "2026-06-14",
+    "tags": [
+      "AI Radiology",
+      "Clinical Trials",
+      "Medical Imaging",
+      "Screening"
+    ],
+    "heroImage": "/images/articles/hlt-ai-radiology-triage-clinical-trials.jpg",
+    "heroAlt": "Radiologist dictating scan interpretations at a multi-monitor clinical PACS workstation",
+    "heroCaption": "Radiology AI tools aim to flag urgent bleeds or replace one human reader in double-read screening, not sign final reports alone.",
+    "heroCredit": "Zackstarr / Wikimedia Commons (CC BY-SA 3.0)",
+    "youtubeId": "8gimS7dBREg",
+    "youtubeTitle": "The NHS has just started the world's biggest trial of AI reading mammograms"
+  },
+  {
+    "slug": "hlt-antibiotic-stewardship-rapid-diagnostics",
+    "category": "health-medicine",
+    "title": "Why Rapid Diagnostics Are Deciding Hospital Antibiotic Stewardship",
+    "description": "Hospitals are pairing rapid blood-culture panels and biomarker tests with stewardship pharmacists to cut broad-spectrum antibiotic overuse within hours.",
+    "pubDate": "2026-11-27",
+    "tags": [
+      "Antibiotics",
+      "Diagnostics",
+      "AMR",
+      "Hospitals"
+    ],
+    "heroImage": "/images/articles/hlt-antibiotic-stewardship-rapid-diagnostics.jpg",
+    "heroAlt": "Disk diffusion agar plates and broth microdilution panel measuring antibiotic susceptibility",
+    "heroCaption": "Traditional agar diffusion and microdilution panels take days, pushing clinicians to prescribe broad-spectrum drugs first.",
+    "heroCredit": "HansN. / Wikimedia Commons (CC BY-SA 4.0)",
+    "youtubeId": "5SuBXZwgkWY",
+    "youtubeTitle": "Integration of Rapid Molecular Diagnostics and Antimicrobial Stewardship"
+  },
+  {
+    "slug": "hlt-dengue-surveillance-south-asia",
+    "category": "health-medicine",
+    "title": "How South Asia Is Upgrading Dengue Surveillance Before Monsoon Surges",
+    "description": "Health agencies in India, Bangladesh, and Sri Lanka are pairing wastewater and genomic tracking with Wolbachia pilots to blunt seasonal dengue spikes.",
+    "pubDate": "2026-11-13",
+    "tags": [
+      "Dengue",
+      "Public Health",
+      "South Asia",
+      "Epidemiology"
+    ],
+    "heroImage": "/images/articles/hlt-dengue-surveillance-south-asia.jpg",
+    "heroAlt": "Close-up of an Aedes mosquito vector feeding on human skin",
+    "heroCaption": "Aedes aegypti thrives in urban water storage containers, turning monsoon drainage gaps into rapid outbreak clusters.",
+    "heroCredit": "US Department of Agriculture / Wikimedia Commons (Public domain)",
+    "youtubeId": "LfhjDz-sUl0",
+    "youtubeTitle": "Bangladesh battles dengue outbreak | Inside South Asia"
+  },
+  {
+    "slug": "hlt-ehr-interoperability-clinician-burnout",
+    "category": "health-medicine",
+    "title": "Why Hospital EHR Interoperability Still Drives Clinician Burnout",
+    "description": "Even after federal interoperability mandates, fragmented medical records, inbox overload, and billing-heavy workflows keep clinicians charting after hours.",
+    "pubDate": "2026-10-22",
+    "tags": [
+      "EHR",
+      "Healthcare IT",
+      "Clinician Burnout",
+      "Interoperability"
+    ],
+    "heroImage": "/images/articles/hlt-ehr-interoperability-clinician-burnout.jpg",
+    "heroAlt": "Nurses reviewing patient records together at a hospital clinical computer terminal",
+    "heroCaption": "Clinical workstations pulled charting off paper clipboards, yet fragmented screens and inbox alerts multiplied clerical hours.",
+    "heroCredit": "Bill Branson, National Cancer Institute / Wikimedia Commons (Public domain)",
+    "youtubeId": "f6KSpGtJRfY",
+    "youtubeTitle": "How Can We Reduce Clinician Burnout? HIMSS Members Weigh In"
+  },
+  {
+    "slug": "hlt-glp1-oral-supply-chain-competition",
+    "category": "health-medicine",
+    "title": "How Oral GLP-1 Pills Are Rewriting Obesity Drug Supply Chains",
+    "description": "Small-molecule and oral peptide GLP-1 candidates are forcing Novo Nordisk, Eli Lilly, and contract manufacturers to rebuild fill-finish and API lines.",
+    "pubDate": "2026-12-10",
+    "tags": [
+      "GLP-1",
+      "Pharmaceuticals",
+      "Supply Chain",
+      "Obesity Medicine"
+    ],
+    "heroImage": "/images/articles/hlt-glp1-oral-supply-chain-competition.jpg",
+    "heroAlt": "Automated pharmaceutical tablet blister-packaging line processing white oral doses",
+    "heroCaption": "High-speed oral tablet packaging removes cold-chain constraints that slowed injectable GLP-1 rollouts.",
+    "heroCredit": "Samarra Pharmaceutical Media / Wikimedia Commons (CC BY 3.0)",
+    "youtubeId": "Aq-R9jQOImI",
+    "youtubeTitle": "What Happens When You Stop Taking GLP-1 Medications?"
+  },
+  {
+    "slug": "hlt-maternal-care-deserts-midwifery-staffing",
+    "category": "health-medicine",
+    "title": "Maternal Care Deserts Force a Rethink on Midwifery Staffing",
+    "description": "Hospital labor-ward closures across rural counties have left millions far from obstetric care, prompting states to expand midwifery and regional birth hubs.",
+    "pubDate": "2026-07-18",
+    "tags": [
+      "Maternal Health",
+      "Midwifery",
+      "Rural Hospitals",
+      "Healthcare Workforce"
+    ],
+    "heroImage": "/images/articles/hlt-maternal-care-deserts-midwifery-staffing.jpg",
+    "heroAlt": "Hospital maternity recovery room equipped with patient bed and newborn bassinet",
+    "heroCaption": "Maintaining 24-hour obstetric wards requires continuous anesthesia, nursing, and surgical coverage that low-volume rural hospitals struggle to fund.",
+    "heroCredit": "Vyacheslav Argenberg / Wikimedia Commons (CC BY 4.0)",
+    "youtubeId": "EjIpvnaKOWQ",
+    "youtubeTitle": "Why the problem of maternity care deserts is getting worse"
+  },
+  {
+    "slug": "hlt-rural-telemedicine-primary-care-triage",
+    "category": "health-medicine",
+    "title": "Explained: How Rural Telemedicine Triage Connects Clinics to Specialists",
+    "description": "Hub-and-spoke tele-clinics pair local community health workers with remote doctors, point-of-care diagnostics, and clear escalation rules.",
+    "pubDate": "2026-09-29",
+    "tags": [
+      "Telemedicine",
+      "Rural Health",
+      "Primary Care",
+      "Triage"
+    ],
+    "heroImage": "/images/articles/hlt-rural-telemedicine-primary-care-triage.jpg",
+    "heroAlt": "Physician conducting a clinical telecare video consultation on a hospital workstation",
+    "heroCaption": "Hub-and-spoke telecare links remote clinics to urban specialists, though physical exams and lab turnarounds still depend on local staff.",
+    "heroCredit": "Jackhsiao / Wikimedia Commons (Public domain)",
+    "youtubeId": "rgw0cPD-l6w",
+    "youtubeTitle": "AI and Telehealth for Rural Care | Vic Domen"
+  },
+  {
+    "slug": "hlt-ultra-processed-food-labeling-rules",
+    "category": "health-medicine",
+    "title": "The Global Fight Over Ultra-Processed Food Warning Labels",
+    "description": "Regulators from Latin America to Europe and India are clashing with food giants over black octagon warnings, Nutri-Score grades, and UPF definitions.",
+    "pubDate": "2026-08-26",
+    "tags": [
+      "Nutrition Policy",
+      "Ultra-Processed Food",
+      "Food Labeling",
+      "Public Health"
+    ],
+    "heroImage": "/images/articles/hlt-ultra-processed-food-labeling-rules.jpg",
+    "heroAlt": "Close-up of a packaged food nutrition label listing energy, fat, sugar, and salt",
+    "heroCaption": "Regulators argue dense back-of-pack tables hide excess sugar, sodium, and industrial additives from hurried grocery shoppers.",
+    "heroCredit": "O'Dea / Wikimedia Commons (CC BY-SA 4.0)",
+    "youtubeId": "DCvQUpg-LQ4",
+    "youtubeTitle": "The Warning Label India Can't Agree On"
+  },
+  {
+    "slug": "in-agricultural-cold-chain-msp-procurement",
+    "category": "india",
+    "title": "Why India's Minimum Support Price Favors Grain Over Perishable Cold Chains",
+    "description": "Open-ended wheat and rice procurement locks public budgets into dry godowns while horticulture farmers absorb steep post-harvest price swings.",
+    "pubDate": "2026-12-07",
+    "tags": [
+      "Indian Agriculture",
+      "Cold Chain",
+      "MSP",
+      "Food Inflation",
+      "Supply Chain"
+    ],
+    "heroImage": "/images/articles/in-agricultural-cold-chain-msp-procurement.jpg",
+    "heroAlt": "Tractor pulling a red mechanical seeder across a harvested golden paddy field under hazy skies",
+    "heroCaption": "Mechanized post-harvest field work across northern India's grain belt relies on predictable public procurement cycles.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "Db0xBpi8M9c",
+    "youtubeTitle": "10 Crore Subsidy | Cold Chain Infrastructure | Ministry of Food Industries Government of India"
+  },
+  {
+    "slug": "in-dedicated-freight-corridors-port-rail",
+    "category": "india",
+    "title": "How India's Dedicated Freight Corridors Rewired Port-to-Rail Cargo",
+    "description": "Separating heavy double-stack container trains from crowded passenger lines halved transit times between northern factories and western deepwater ports.",
+    "pubDate": "2026-11-27",
+    "tags": [
+      "DFCCIL",
+      "Indian Railways",
+      "Logistics",
+      "Ports",
+      "Infrastructure"
+    ],
+    "heroImage": "/images/articles/in-dedicated-freight-corridors-port-rail.jpg",
+    "heroAlt": "Blue Indian Railways WAG-12 electric freight locomotive coupled to wagons beside a railway platform",
+    "heroCaption": "Twin-section 12,000-horsepower WAG-12 electric locomotives haul heavy freight trains across electrified Indian corridors.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "5AFGUO2gIwU",
+    "youtubeTitle": "A global standard. An Indian identity. The DFC."
+  },
+  {
+    "slug": "in-domestic-defense-shipbuilding-indigenization",
+    "category": "india",
+    "title": "How Indian Shipyards Turned Naval Orders Into Domestic Industrial Muscle",
+    "description": "Decades of steady warship orders built indigenous hull steel, propulsion integration, and modular assembly at Cochin Shipyard and Mazagon Dock.",
+    "pubDate": "2026-10-19",
+    "tags": [
+      "Indian Navy",
+      "Defense Manufacturing",
+      "Shipbuilding",
+      "INS Vikrant",
+      "India"
+    ],
+    "heroImage": "/images/articles/in-domestic-defense-shipbuilding-indigenization.jpg",
+    "heroAlt": "Indian Navy aircraft carrier INS Vikrant steaming alongside a guided-missile frigate across open ocean",
+    "heroCaption": "Indigenous warships like INS Vikrant reflect multi-decade collaboration between naval designers, domestic steel mills, and public shipyards.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "1FtYH7v4x4Y",
+    "youtubeTitle": "How Did India Build INS Vikrant? The Journey to India's Indigenous Aircraft Carrier"
+  },
+  {
+    "slug": "in-india-pharmaceutical-api-fermentation-parks",
+    "category": "india",
+    "title": "Can India's Bulk Drug Parks Break Its Dependence on Chinese Fermentation APIs?",
+    "description": "India ships generic pills worldwide, yet imports most antibiotic fermentation intermediates from China because power, steam, and scale favor massive chemical parks.",
+    "pubDate": "2026-09-14",
+    "tags": [
+      "Pharmaceuticals",
+      "API",
+      "India",
+      "Supply Chain",
+      "PLI Scheme"
+    ],
+    "heroImage": "/images/articles/in-india-pharmaceutical-api-fermentation-parks.jpg",
+    "heroAlt": "Stainless steel pharmaceutical bioreactors, piping, and automated control panels inside a sterile production hall",
+    "heroCaption": "Modern fermentation plants depend on continuous sterile air, chilled water, and tight pH control across multi-story stainless bioreactors.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "w-tUphZb3HU",
+    "youtubeTitle": "The Hidden Weakness of India’s Pharma Industry (China’s 90% Control)"
+  },
+  {
+    "slug": "in-ondc-small-retail-open-logistics",
+    "category": "india",
+    "title": "Can ONDC Unbundle Small Retail Without Burning Venture Subsidies?",
+    "description": "India's open commerce protocol lets neighborhood stores plug into multiple apps and third-party delivery riders, though catalog hygiene and returns remain messy.",
+    "pubDate": "2026-08-22",
+    "tags": [
+      "ONDC",
+      "Digital Commerce",
+      "Retail",
+      "Logistics",
+      "India"
+    ],
+    "heroImage": "/images/articles/in-ondc-small-retail-open-logistics.jpg",
+    "heroAlt": "Monochrome overhead view of a crowded covered Indian produce market with vendors, baskets, and shoppers",
+    "heroCaption": "Neighborhood merchants and wholesale stallholders handle millions of daily physical transactions outside closed digital marketplaces.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "ugykOPSXskQ",
+    "youtubeTitle": "ONDC Explained: Understanding The 'UPI Of E-Commerce'"
+  },
+  {
+    "slug": "in-regional-rapid-transit-suburban-rail",
+    "category": "india",
+    "title": "Why India Is Betting on High-Speed Regional Rail to Ease Mega-City Sprawl",
+    "description": "The Delhi-Meerut Namo Bharat corridor tests whether 160-km/h commuter trains can pull housing growth out of congested capital cores into satellite towns.",
+    "pubDate": "2026-07-30",
+    "tags": [
+      "RRTS",
+      "Namo Bharat",
+      "Urban Transit",
+      "Suburban Rail",
+      "India"
+    ],
+    "heroImage": "/images/articles/in-regional-rapid-transit-suburban-rail.jpg",
+    "heroAlt": "Silver and red Namo Bharat regional rapid transit train traveling along an elevated concrete viaduct",
+    "heroCaption": "Aerodynamic Namo Bharat trainsets on the Delhi-Meerut corridor operate at up to 160 km/h between elevated suburban stations.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "1soyT3zS8sE",
+    "youtubeTitle": "Namo Bharat: Delhi to Meerut in Under an Hour"
+  },
+  {
+    "slug": "in-river-basin-water-governance-monsoon",
+    "category": "india",
+    "title": "Why India's Monsoon Paradox Defies Simple River-Linking Plans",
+    "description": "Four months of intense downpours dump most of India's annual water while inter-state disputes, siltation, and groundwater pumping strain river basins.",
+    "pubDate": "2026-07-08",
+    "tags": [
+      "Water Governance",
+      "Monsoon",
+      "River Basins",
+      "Dams",
+      "India"
+    ],
+    "heroImage": "/images/articles/in-river-basin-water-governance-monsoon.jpg",
+    "heroAlt": "Large concrete dam with radial spillway gates holding back a green reservoir against forested hills",
+    "heroCaption": "Major Indian storage dams capture brief monsoon surges to supply dry-season irrigation canals and hydroelectric turbines.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "GAdvBejw3qw",
+    "youtubeTitle": "Can River Linking Solve India's Flood Problem? | Flood Management & River Diversion | NEXT IAS"
+  },
+  {
+    "slug": "in-state-power-discom-debt-smart-meters",
+    "category": "india",
+    "title": "Why Smart Meters Alone Cannot Wipe Out India's State Power Discom Debt",
+    "description": "Prepaid digital meters stop urban billing leaks, yet unpaid state subsidies, cross-subsidy distortions, and rural theft keep distribution utilities buried in red ink.",
+    "pubDate": "2026-06-14",
+    "tags": [
+      "Power Grid",
+      "DISCOM",
+      "Smart Meters",
+      "Energy Policy",
+      "India"
+    ],
+    "heroImage": "/images/articles/in-state-power-discom-debt-smart-meters.jpg",
+    "heroAlt": "High-voltage electrical substation switchyard with steel lattice gantries and pink-walled control building at dusk",
+    "heroCaption": "Regional grid substations move power reliably to towns, yet state distribution utilities struggle to collect full revenue at the last mile.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "5SOFexgkXnM",
+    "youtubeTitle": "Smart meters transform India’s energy system"
+  },
+  {
+    "slug": "pol-ai-platform-liability-statutes",
+    "category": "politics-policy",
+    "title": "Platform Liability Laws Were Written for Links, Not Synthetic Answers",
+    "description": "How courts and legislatures in Washington, Brussels, and London are rewriting Section 230 and Digital Services Act liability for AI-generated content.",
+    "pubDate": "2026-11-18",
+    "tags": [
+      "Platform Liability",
+      "Section 230",
+      "AI Policy",
+      "Tech Regulation"
+    ],
+    "heroImage": "/images/articles/pol-ai-platform-liability-statutes.jpg",
+    "heroAlt": "Main hemicycle chamber of the European Parliament in Brussels",
+    "heroCaption": "Lawmakers in Brussels and Washington are rewriting intermediary liability statutes for algorithmic feeds and synthetic media.",
+    "heroCredit": "Profpcde / Wikimedia Commons (CC0)",
+    "youtubeId": "FHTc6s5YTbU",
+    "youtubeTitle": "Section 230: The Law at the Center of the Big Tech Debate | WSJ"
+  },
+  {
+    "slug": "pol-antitrust-merger-enforcement-shift",
+    "category": "politics-policy",
+    "title": "Antitrust Enforcers Stopped Accepting Paper Promises to Wave Through Mergers",
+    "description": "Competition authorities in Washington, Brussels, and London increasingly demand structural divestitures and ex-ante gatekeeper rules instead of behavioral pledges.",
+    "pubDate": "2026-11-05",
+    "tags": [
+      "Antitrust",
+      "Competition Policy",
+      "Mergers",
+      "Regulation"
+    ],
+    "heroImage": "/images/articles/pol-antitrust-merger-enforcement-shift.jpg",
+    "heroAlt": "Federal Trade Commission headquarters building on Constitution Avenue in Washington, D.C.",
+    "heroCaption": "Competition agencies have shifted from price-only merger reviews toward structural remedies and market gatekeeper rules.",
+    "heroCredit": "Harrison Keely / Wikimedia Commons (CC BY 4.0)",
+    "youtubeId": "7gzC4onmek4",
+    "youtubeTitle": "Antitrust Lawyer Breaks Down DOJ’s Apple Lawsuit | WSJ"
+  },
+  {
+    "slug": "pol-data-localization-cross-border-privacy",
+    "category": "politics-policy",
+    "title": "Explained: Why Data Localization Laws Split Global Cloud Architectures",
+    "description": "How privacy rulings, national security access clauses, and sovereign cloud mandates force companies to partition servers across borders.",
+    "pubDate": "2026-08-29",
+    "tags": [
+      "Data Privacy",
+      "Data Localization",
+      "GDPR",
+      "Cloud Policy"
+    ],
+    "heroImage": "/images/articles/pol-data-localization-cross-border-privacy.jpg",
+    "heroAlt": "Court of Justice of the European Union complex in Luxembourg",
+    "heroCaption": "High-court privacy rulings have reshaped cross-border data transfer treaties, adequacy decisions, and cloud residency laws.",
+    "heroCredit": "FrDr / Wikimedia Commons (CC BY-SA 4.0)",
+    "youtubeId": "H2iOMXq-jls",
+    "youtubeTitle": "Cross Border Trade & Data Flows (Part 1 of 2)"
+  },
+  {
+    "slug": "pol-defense-procurement-acquisition-reform",
+    "category": "politics-policy",
+    "title": "Why Military Budgets Buy Fewer Ships and Shells Than the Headlines Suggest",
+    "description": "Multi-year munitions backlogs, cost-plus incentives, and rigid testing rules explain why defense acquisition reform keeps stalling across NATO and allied capitals.",
+    "pubDate": "2026-10-22",
+    "tags": [
+      "Defense Policy",
+      "Procurement",
+      "Shipbuilding",
+      "Public Finance"
+    ],
+    "heroImage": "/images/articles/pol-defense-procurement-acquisition-reform.jpg",
+    "heroAlt": "Naval frigate steel fabrication hall at BAE Systems shipyard in Govan",
+    "heroCaption": "Modern naval and aerospace acquisition programs face recurring tension between fixed-price discipline and custom engineering risk.",
+    "heroCredit": "Royal Navy / Wikimedia Commons (OGL 3)",
+    "youtubeId": "XNtOXcWRnWk",
+    "youtubeTitle": "Different Reforms, Same Problems: Common Threads in Defense Acquisition Reform"
+  },
+  {
+    "slug": "pol-electoral-redistricting-campaign-finance",
+    "category": "politics-policy",
+    "title": "Drawing District Lines and Writing Campaign Checks Shape Parliaments Before a Ballot Drops",
+    "description": "How independent redistricting commissions, court battles over partisan maps, and small-donor matching systems alter legislative competition.",
+    "pubDate": "2026-06-18",
+    "tags": [
+      "Elections",
+      "Redistricting",
+      "Campaign Finance",
+      "Democracy"
+    ],
+    "heroImage": "/images/articles/pol-electoral-redistricting-campaign-finance.jpg",
+    "heroAlt": "Election officials managing voter rolls and ballot tables inside a polling station",
+    "heroCaption": "Boundary commissions, disclosure laws, and public matching grants govern how votes translate into legislative seats.",
+    "heroCredit": "Per Meistrup / Wikimedia Commons (CC BY-SA 4.0)",
+    "youtubeId": "gDSK57pWIYA",
+    "youtubeTitle": "Gerrymandering Explained: How Electoral Maps Shape Elections"
+  },
+  {
+    "slug": "pol-industrial-subsidy-guardrails-design",
+    "category": "politics-policy",
+    "title": "Industrial Subsidies Work Only When Governments Dare to Pull the Plug",
+    "description": "From US chip grants and European battery aid to India's production-linked incentives, subsidy design now hinges on milestone clawbacks and exit rules.",
+    "pubDate": "2026-07-24",
+    "tags": [
+      "Industrial Policy",
+      "Subsidies",
+      "WTO",
+      "Manufacturing"
+    ],
+    "heroImage": "/images/articles/pol-industrial-subsidy-guardrails-design.jpg",
+    "heroAlt": "Integrated industrial steel plant along the waterfront in Hamilton, Ontario",
+    "heroCaption": "Governments pairing industrial subsidies with clawbacks and domestic content rules face tighter scrutiny at trade bodies.",
+    "heroCredit": "K2HWY / Wikimedia Commons (CC BY 4.0)",
+    "youtubeId": "i1mg-T3V6ho",
+    "youtubeTitle": "India vs EU at WTO | Why This Trade Dispute Matters for Indian Industry | WTO Case Explained Simply"
+  },
+  {
+    "slug": "pol-judicial-appointments-administrative-law",
+    "category": "politics-policy",
+    "title": "Courts Took Back Statutory Power From Regulators, Now Agencies Must Rewrite Rules",
+    "description": "Following Loper Bright and European judicial challenges, federal regulators face tighter statutory scrutiny, slower permitting, and growing confirmation fights.",
+    "pubDate": "2026-09-19",
+    "tags": [
+      "Administrative Law",
+      "Judiciary",
+      "Regulation",
+      "Supreme Court"
+    ],
+    "heroImage": "/images/articles/pol-judicial-appointments-administrative-law.jpg",
+    "heroAlt": "Marble columns of the United States Supreme Court Building in Washington, D.C.",
+    "heroCaption": "Appellate courts are narrowing statutory deference to executive agencies on environmental, labor, and financial rulemaking.",
+    "heroCredit": "dconvertini / Wikimedia Commons (CC BY-SA 2.0)",
+    "youtubeId": "by6CSlv-wjo",
+    "youtubeTitle": "Loper Bright v. Raimondo (2024) - The End of Chevron Deference"
+  },
+  {
+    "slug": "pol-municipal-fiscal-federalism-debt",
+    "category": "politics-policy",
+    "title": "Cities Need Concrete and Buses, Not Just State Transfers That Dry Up",
+    "description": "Why municipal governments from Chicago to Bengaluru struggle to finance water mains, transit, and pensions under narrow tax bases and state rate caps.",
+    "pubDate": "2026-11-26",
+    "tags": [
+      "Cities",
+      "Fiscal Policy",
+      "Municipal Bonds",
+      "Federalism"
+    ],
+    "heroImage": "/images/articles/pol-municipal-fiscal-federalism-debt.jpg",
+    "heroAlt": "Historic municipal administration building in downtown Austin, Texas",
+    "heroCaption": "City governments rely on property taxes, intergovernmental transfers, and municipal bonds to fund core services.",
+    "heroCredit": "Larry D. Moore / Wikimedia Commons (CC BY 4.0)",
+    "youtubeId": "WDpq5NYu1Gc",
+    "youtubeTitle": "Fiscal Federalism Explained in Minutes | Chapter 38 PSAF"
+  },
+  {
+    "slug": "pol-parliamentary-committee-scrutiny-reform",
+    "category": "politics-policy",
+    "title": "Why Parliamentary Committees Lose Teeth When Cabinets Rush Legislation",
+    "description": "Across Westminster, European, and Indian legislatures, shrinking committee referrals and omnibus bills have shifted amendment power from floor debates to executive drafters.",
+    "pubDate": "2026-12-09",
+    "tags": [
+      "Parliament",
+      "Governance",
+      "Legislation",
+      "Public Policy"
+    ],
+    "heroImage": "/images/articles/pol-parliamentary-committee-scrutiny-reform.jpg",
+    "heroAlt": "Plenary chamber of the German Bundestag inside the Reichstag building in Berlin",
+    "heroCaption": "Parliamentary chambers and specialist standing committees examine bill clauses before final floor votes.",
+    "heroCredit": "Gerd Eichmann / Wikimedia Commons (CC BY 4.0)",
+    "youtubeId": "voHUL9AWcYc",
+    "youtubeTitle": "Parliamentary Scrutiny (PMQs, Backbenchers, Select Committees) In A Level Politics | EYNTK"
+  },
+  {
+    "slug": "pol-public-pension-entitlement-math",
+    "category": "politics-policy",
+    "title": "Explained: Why Public Pension Math Keeps Colliding With Voter Anger",
+    "description": "Shrinking worker-to-retiree ratios, defined-benefit promises, and political pushback over raising retirement ages are straining public budgets from Paris to Washington.",
+    "pubDate": "2026-10-08",
+    "tags": [
+      "Pensions",
+      "Demographics",
+      "Fiscal Policy",
+      "Entitlements"
+    ],
+    "heroImage": "/images/articles/pol-public-pension-entitlement-math.jpg",
+    "heroAlt": "Entrance to the Wilbur J. Cohen federal building in Washington, D.C., original Social Security headquarters",
+    "heroCaption": "Aging workforces across OECD economies are testing pay-as-you-go pension formulas and statutory retirement ages.",
+    "heroCredit": "G. Edward Johnson / Wikimedia Commons (CC BY 4.0)",
+    "youtubeId": "zFavqvJ0XuA",
+    "youtubeTitle": "What Went Wrong with Europe’s Pension System?"
+  },
+  {
+    "slug": "sci-deep-sea-hydrothermal-ocean-observatories",
+    "category": "science",
+    "title": "Cabled Seafloor Observatories Turn Hydrothermal Vents Into Live Labs",
+    "description": "Fiber-optic ocean observatories now stream real-time temperature, seismic, and chemical telemetry from volcanic abyssal vents miles beneath the Pacific and Atlantic.",
+    "pubDate": "2026-12-03",
+    "tags": [
+      "Deep Sea",
+      "Hydrothermal Vents",
+      "Oceanography",
+      "Marine Biology"
+    ],
+    "heroImage": "/images/articles/sci-deep-sea-hydrothermal-ocean-observatories.jpg",
+    "heroAlt": "Deep-sea hydrothermal vent chimney colonized by Rimicaris shrimp on the ocean floor",
+    "heroCaption": "Cabled seafloor observatories monitor mineral-rich hydrothermal vents and chemosynthetic ecosystems continuously.",
+    "heroCredit": "Ifremer / Wikimedia Commons (CC BY 4.0)",
+    "youtubeId": "JtV-FP212Uc",
+    "youtubeTitle": "Hydrothermal vents: Explore a bizarre deep ocean habitat"
+  },
+  {
+    "slug": "sci-next-gen-neutrino-astroparticle-detectors",
+    "category": "science",
+    "title": "Why Physicists Are Burying Giant Liquid Tanks Under Mountains and Polar Ice",
+    "description": "Next-generation neutrino observatories like DUNE, Hyper-Kamiokande, and JUNO scale up pure water, liquid argon, and scintillator volumes to catch cosmic ghost particles.",
+    "pubDate": "2026-11-02",
+    "tags": [
+      "Neutrinos",
+      "Particle Physics",
+      "DUNE",
+      "Astrophysics"
+    ],
+    "heroImage": "/images/articles/sci-next-gen-neutrino-astroparticle-detectors.jpg",
+    "heroAlt": "IceCube Neutrino Observatory laboratory building standing on the Antarctic polar plateau",
+    "heroCaption": "The IceCube surface laboratory sits above a cubic kilometer of Antarctic ice instrumented with optical sensors.",
+    "heroCredit": "Christopher Michel / Wikimedia Commons (CC BY-SA 4.0)",
+    "youtubeId": "_MHfbf9QXoE",
+    "youtubeTitle": "What's Hidden Under This Mountain?"
+  },
+  {
+    "slug": "sci-paleoclimatology-ice-core-chronology",
+    "category": "science",
+    "title": "Drilling 1.5 Million Years Into Antarctic Ice to Solve a Missing Climate Beat",
+    "description": "Why the Beyond EPICA team punched nearly three kilometers through East Antarctic bedrock ice to learn how Earth's ice ages suddenly slowed down.",
+    "pubDate": "2026-07-16",
+    "tags": [
+      "Paleoclimate",
+      "Ice Cores",
+      "Antarctica",
+      "Earth Science"
+    ],
+    "heroImage": "/images/articles/sci-paleoclimatology-ice-core-chronology.jpg",
+    "heroAlt": "Polar researchers preparing an electromechanical ice-core drill inside an Antarctic station",
+    "heroCaption": "Deep electromechanical drills extract continuous cylinders of compacted Antarctic snow preserving ancient air bubbles.",
+    "heroCredit": "Hannes Grobe, Alfred Wegener Institute / Wikimedia Commons (CC BY-SA 2.5)",
+    "youtubeId": "VjTsj-fi-p0",
+    "youtubeTitle": "What do Antarctic ice cores tell us about climate change?"
+  },
+  {
+    "slug": "sci-room-pressure-superconducting-thin-films",
+    "category": "science",
+    "title": "After the LK-99 Bust, Thin-Film Physics Keeps Chasing Ambient Superconductivity",
+    "description": "Following high-profile retractions in pressurized hydrides and room-temperature claims, condensed-matter labs are turning to atomically engineered thin films and nickelates.",
+    "pubDate": "2026-09-07",
+    "tags": [
+      "Superconductors",
+      "Materials Science",
+      "Condensed Matter",
+      "Physics"
+    ],
+    "heroImage": "/images/articles/sci-room-pressure-superconducting-thin-films.jpg",
+    "heroAlt": "Permanent magnet levitating above a liquid-nitrogen-cooled cuprate superconductor in a physics lab",
+    "heroCaption": "Flux pinning above a cooled cuprate superconductor demonstrates zero-resistance Meissner exclusion.",
+    "heroCredit": "Julien Bobroff, Frederic Bouquet, Jeffrey Quilliam / Wikimedia Commons (CC BY-SA 3.0)",
+    "youtubeId": "Bo8WV032dyk",
+    "youtubeTitle": "Watch this superconductor hover around in mid-air!"
+  },
+  {
+    "slug": "spt-european-football-psr-multi-club",
+    "category": "sports",
+    "title": "How PSR Rules and Multi-Club Networks Reshaped European Football",
+    "description": "Profitability caps and UEFA squad-cost limits pushed European football clubs toward academy sales, multi-club player trading, and private equity debt.",
+    "pubDate": "2026-11-26",
+    "tags": [
+      "European Football",
+      "PSR",
+      "Multi-Club Ownership",
+      "Sports Finance"
+    ],
+    "heroImage": "/images/articles/spt-european-football-psr-multi-club.jpg",
+    "heroAlt": "Crowded stands at an English football stadium during a league match",
+    "heroCaption": "Broadcast wealth in European football now collides with strict spending ceilings and squad-cost ratios.",
+    "heroCredit": "David Brown / Wikimedia Commons (CC BY-SA 2.0)",
+    "youtubeId": "wMdQQFDUnec",
+    "youtubeTitle": "Explained: What do the new Premier League financial rules mean?"
+  },
+  {
+    "slug": "spt-la-2028-olympics-transit-venues",
+    "category": "sports",
+    "title": "How Los Angeles Plans to Run the 2028 Olympics Without Building New Stadiums",
+    "description": "LA28 is relying on existing NFL, NBA, and college venues alongside Metro rail expansions and bus lanes to host the Games without public stadium debt.",
+    "pubDate": "2026-11-08",
+    "tags": [
+      "LA 2028",
+      "Olympics",
+      "Urban Transit",
+      "Infrastructure"
+    ],
+    "heroImage": "/images/articles/spt-la-2028-olympics-transit-venues.jpg",
+    "heroAlt": "Exterior archways of the Los Angeles Memorial Coliseum, slated to host athletics at the 2028 Olympic Games",
+    "heroCaption": "The Los Angeles Memorial Coliseum will become the first stadium in Olympic history to host events in three separate Games.",
+    "heroCredit": "MikeJiroch / Wikimedia Commons (CC BY-SA 3.0)",
+    "youtubeId": "ECXdrh39QIM",
+    "youtubeTitle": "Will LA be READY for the 2028 Olympics?"
+  },
+  {
+    "slug": "spt-marathon-shoe-foam-endurance-science",
+    "category": "sports",
+    "title": "Inside the Foam Chemistry and Rulebooks Behind Modern Marathon Records",
+    "description": "PEBA super-foams, carbon-fiber rocker plates, and World Athletics 40-millimeter stack rules turned marathon running into a materials science race.",
+    "pubDate": "2026-07-17",
+    "tags": [
+      "Marathon",
+      "Running Shoes",
+      "Biomechanics",
+      "Endurance Science"
+    ],
+    "heroImage": "/images/articles/spt-marathon-shoe-foam-endurance-science.jpg",
+    "heroAlt": "Distance runners striding along a city marathon course in brightly colored racing shoes",
+    "heroCaption": "Thick, high-rebound midsoles capped at 40 millimeters have reset nearly every road distance world record since 2017.",
+    "heroCredit": "William Murphy / Wikimedia Commons (CC BY-SA 2.0)",
+    "youtubeId": "G5H921x8vFc",
+    "youtubeTitle": "Carbon Plate Running Shoes vs Normal Shoes | Do They Really Make You Faster?"
+  },
+  {
+    "slug": "spt-motorsport-synthetic-fuel-cost-caps",
+    "category": "sports",
+    "title": "Explained: How Motorsport Synthetic Fuels and Cost Caps Work Together",
+    "description": "Formula 1 and endurance racing pair 100 percent sustainable drop-in fuels with strict spending audits to keep manufacturers committed without bankrupting private teams.",
+    "pubDate": "2026-08-29",
+    "tags": [
+      "Motorsport",
+      "Formula 1",
+      "Synthetic Fuel",
+      "Cost Cap"
+    ],
+    "heroImage": "/images/articles/spt-motorsport-synthetic-fuel-cost-caps.jpg",
+    "heroAlt": "Williams Formula 1 race car speeding along a circuit during track testing",
+    "heroCaption": "Modern Formula 1 regulations combine strict annual budget ceilings with mandatory 100 percent sustainable fuel chemistry.",
+    "heroCredit": "David Merrett / Wikimedia Commons (CC BY 2.0)",
+    "youtubeId": "rRGdsLguOmM",
+    "youtubeTitle": "2026 F1 Fuel Rules: 100% Sustainable Race Fuel Explained"
+  },
+  {
+    "slug": "spt-ncaa-revenue-sharing-restructuring",
+    "category": "sports",
+    "title": "How NCAA Revenue Sharing Ended the Amateur College Sports Model",
+    "description": "Under the House v. NCAA settlement, major U.S. athletic departments are shifting from booster NIL collectives to direct multi-million-dollar athlete payrolls.",
+    "pubDate": "2026-06-14",
+    "tags": [
+      "NCAA",
+      "College Sports",
+      "Revenue Sharing",
+      "Sports Law"
+    ],
+    "heroImage": "/images/articles/spt-ncaa-revenue-sharing-restructuring.jpg",
+    "heroAlt": "Packed college basketball arena during an NCAA conference matchup",
+    "heroCaption": "Billion-dollar television contracts in major college sports now flow directly into capped school-to-athlete revenue sharing.",
+    "heroCredit": "Bsuorangecrush / Wikimedia Commons (CC BY-SA 3.0)",
+    "youtubeId": "ukZCxtvoUtw",
+    "youtubeTitle": "NCAA Revenue Sharing Explained"
+  },
+  {
+    "slug": "spt-sports-biomechanics-workload-tracking",
+    "category": "sports",
+    "title": "Explained: How Biomechanics Labs and GPS Vests Track Athlete Injury Load",
+    "description": "Force plates, inertial sensors, and optical cameras help pro teams spot soft-tissue fatigue early without drowning coaches in noisy metrics.",
+    "pubDate": "2026-09-24",
+    "tags": [
+      "Biomechanics",
+      "Sports Science",
+      "Injury Prevention",
+      "Wearables"
+    ],
+    "heroImage": "/images/articles/spt-sports-biomechanics-workload-tracking.jpg",
+    "heroAlt": "Athlete walking across instrumented force plates inside a university biomechanics gait laboratory",
+    "heroCaption": "Force plates and optical motion-capture rigs measure ground reaction forces down to single milliseconds.",
+    "heroCredit": "D. Gordon E. Robertson / Wikimedia Commons (CC BY-SA 3.0)",
+    "youtubeId": "XhzDX5Xydyc",
+    "youtubeTitle": "Biomechanics and Sports Injury Prevention | Dr Alasdair Dempsey"
+  },
+  {
+    "slug": "spt-test-cricket-economics-calendar",
+    "category": "sports",
+    "title": "Why Five-Day Test Cricket Only Pays Off for Three Boards",
+    "description": "Bilateral broadcasting deals and franchise T20 leagues have split red-ball cricket into a profitable Big Three and a cash-strapped rest.",
+    "pubDate": "2026-12-09",
+    "tags": [
+      "Test Cricket",
+      "Sports Economics",
+      "ICC",
+      "Broadcasting"
+    ],
+    "heroImage": "/images/articles/spt-test-cricket-economics-calendar.jpg",
+    "heroAlt": "Players competing in a five-day Test cricket match in front of packed stands at Lord's Cricket Ground",
+    "heroCaption": "Full five-day crowds at marquee venues like Lord's mask empty seats and heavy losses at smaller Test grounds.",
+    "heroCredit": "DncnH / Wikimedia Commons (CC BY 2.0)",
+    "youtubeId": "bNcEWsusZ6Y",
+    "youtubeTitle": "Is there a major decline of Test cricket around the world?"
+  },
+  {
+    "slug": "spt-womens-pro-leagues-broadcast-growth",
+    "category": "sports",
+    "title": "How Women's Pro Leagues Turned Broadcast Windows Into Billion-Dollar Rights",
+    "description": "Dedicated prime-time TV slots, expansion franchise fees, and higher attendance pushed women's basketball, football, and cricket leagues into commercial profitability.",
+    "pubDate": "2026-10-19",
+    "tags": [
+      "Women's Sports",
+      "WNBA",
+      "NWSL",
+      "Sports Media"
+    ],
+    "heroImage": "/images/articles/spt-womens-pro-leagues-broadcast-growth.jpg",
+    "heroAlt": "Players competing on court during a packed women's basketball game",
+    "heroCaption": "Larger arena crowds and guaranteed prime-time broadcast windows transformed franchise valuations across women's basketball and football.",
+    "heroCredit": "Sean Dudley / Wikimedia Commons (Public domain)",
+    "youtubeId": "fv7JnaSSXaw",
+    "youtubeTitle": "Adam Silver Delays WNBA's Biggest Decision"
+  },
+  {
+    "slug": "trv-airport-rail-links-secondary-hub-economics",
+    "category": "lifestyle-travel",
+    "title": "The Economics of Airport Rail Links and Secondary Aviation Hubs",
+    "description": "Why dedicated airport expresses charge luxury fares while integrated commuter rail and cheap bus-linked secondary runways reshape air travel.",
+    "pubDate": "2026-06-14",
+    "tags": [
+      "Airport Rail",
+      "Aviation",
+      "Transit Economics",
+      "Infrastructure"
+    ],
+    "heroImage": "/images/articles/trv-airport-rail-links-secondary-hub-economics.jpg",
+    "heroAlt": "Gatwick Express passenger train stopping at Gatwick Airport railway station",
+    "heroCaption": "Major hubs like London Gatwick tie long-distance terminals into mainline commuter networks, testing how much passengers pay for express speed.",
+    "heroCredit": "Dbx54 / Wikimedia Commons (Public domain)",
+    "youtubeId": "l5VYgNETOUE",
+    "youtubeTitle": "This is Japan’s BEST Airport Train Connection, but…"
+  },
+  {
+    "slug": "trv-european-night-train-sleeper-revival",
+    "category": "lifestyle-travel",
+    "title": "Why Europe's Sleeper Train Revival Hits Hard Track and Border Limits",
+    "description": "New capsule-style Nightjet coaches and private operators brought passengers back to overnight rail, yet track tolls, locomotive swaps, and workshop backlogs still squeeze margins.",
+    "pubDate": "2026-12-08",
+    "tags": [
+      "Night Trains",
+      "European Rail",
+      "Nightjet",
+      "Slow Travel"
+    ],
+    "heroImage": "/images/articles/trv-european-night-train-sleeper-revival.jpg",
+    "heroAlt": "Private mini cabin berths inside a new-generation OBB Nightjet sleeper coach",
+    "heroCaption": "Individual capsule berths on OBB's new Nightjet fleet give solo travelers lockable privacy without paying for a full two-bed sleeper compartment.",
+    "heroCredit": "Mark Smith / Wikimedia Commons (CC BY-SA 4.0)",
+    "youtubeId": "bZInjerE3a0",
+    "youtubeTitle": "Is This THE FUTURE OF Night Train Travel In Europe?"
+  },
+  {
+    "slug": "trv-fifteen-minute-neighborhood-pedestrian-plazas",
+    "category": "lifestyle-travel",
+    "title": "Explained: How 15-Minute Neighborhoods Turn Asphalt Streets Into Plazas",
+    "description": "Modal filters, school streets, and mixed-use zoning show how cities like Paris and Barcelona cut cut-through traffic while keeping deliveries moving.",
+    "pubDate": "2026-11-05",
+    "tags": [
+      "Urban Design",
+      "15-Minute City",
+      "Pedestrian Plazas",
+      "Barcelona"
+    ],
+    "heroImage": "/images/articles/trv-fifteen-minute-neighborhood-pedestrian-plazas.jpg",
+    "heroAlt": "Pedestrians walking along a wide tree-lined walkway in Paris",
+    "heroCaption": "Reclaiming curb lanes and intersections for trees, seating, and foot traffic changes how residents use neighborhood streets.",
+    "heroCredit": "David Brossard / Wikimedia Commons (CC BY-SA 2.0)",
+    "youtubeId": "0iEJzdUubpo",
+    "youtubeTitle": "Barcelona’s Superblocks: How Cerdà’s Eixample Grid Became Public Space"
+  },
+  {
+    "slug": "trv-national-park-backcountry-permit-lotteries",
+    "category": "lifestyle-travel",
+    "title": "Inside the Backcountry Permit Lotteries Running America's Crowded Trails",
+    "description": "Why Recreation.gov lotteries reject most hikers on classic routes while trail crews haul rock and human waste out of fragile alpine basins.",
+    "pubDate": "2026-09-24",
+    "tags": [
+      "National Parks",
+      "Backcountry",
+      "Trail Maintenance",
+      "Permits"
+    ],
+    "heroImage": "/images/articles/trv-national-park-backcountry-permit-lotteries.jpg",
+    "heroAlt": "Hikers ascending the granite cable route up Half Dome in Yosemite National Park",
+    "heroCaption": "Yosemite caps daily access on the Half Dome cables through advance and daily permit lotteries managed on Recreation.gov.",
+    "heroCredit": "Alex Proimos / Wikimedia Commons (CC BY 2.0)",
+    "youtubeId": "-_qYWWYztc0",
+    "youtubeTitle": "How to reserve a Mount Rainier Wilderness Permit on Recreation.gov"
+  },
+  {
+    "slug": "trv-overtourism-entry-fees-timed-tickets",
+    "category": "lifestyle-travel",
+    "title": "Do Tourist Entry Fees and Timed Tickets Actually Cut Overtourism?",
+    "description": "Venice's day-tripper levy, Kyoto's lane bans, and Barcelona's slot limits show how cities price crowds while fighting spillover into residential neighborhoods.",
+    "pubDate": "2026-11-22",
+    "tags": [
+      "Overtourism",
+      "Venice",
+      "Kyoto",
+      "City Policy"
+    ],
+    "heroImage": "/images/articles/trv-overtourism-entry-fees-timed-tickets.jpg",
+    "heroAlt": "Dense crowds of visitors filling Piazza San Marco in Venice",
+    "heroCaption": "Heavy day-tripper volume in historic cores pushed Venice to test digital entry passes alongside timed-ticket caps at major landmarks.",
+    "heroCredit": "Wolfgang Moroder / Wikimedia Commons (CC BY-SA 3.0)",
+    "youtubeId": "tb8dz6Rr0Vk",
+    "youtubeTitle": "Venice to charge day trippers to enter city | BBC News"
+  },
+  {
+    "slug": "trv-regional-foodways-geographical-indications",
+    "category": "lifestyle-travel",
+    "title": "Explained: How Geographical Indications Protect Regional Foods and Cheese",
+    "description": "Inside the strict dairy rules, consortium inspections, and trade fights behind PDO cheeses, Darjeeling tea, and regional food labels.",
+    "pubDate": "2026-07-16",
+    "tags": [
+      "Foodways",
+      "Geographical Indication",
+      "PDO",
+      "Culinary Travel"
+    ],
+    "heroImage": "/images/articles/trv-regional-foodways-geographical-indications.jpg",
+    "heroAlt": "Four aged Parmigiano-Reggiano cheese wheels showing official consortium grading marks",
+    "heroCaption": "Inspectors grade every Parmigiano-Reggiano wheel after twelve months, scratching out origin branding on wheels that fail texture or aroma checks.",
+    "heroCredit": "Wittylama / Wikimedia Commons (CC BY-SA 4.0)",
+    "youtubeId": "KFArlOxEeS4",
+    "youtubeTitle": "EU's PDO label ties food names to a region's geography and climate"
+  },
+  {
+    "slug": "trv-shinkansen-regional-tourism-dispersal",
+    "category": "lifestyle-travel",
+    "title": "Can Japan's Shinkansen Extensions Pull Tourists Off the Tokyo-Kyoto Crush?",
+    "description": "Hokuriku and Hokkaido bullet-train extensions cut rail times to secondary prefectures, even as regional pass hikes and last-mile bus gaps limit dispersal.",
+    "pubDate": "2026-10-18",
+    "tags": [
+      "Shinkansen",
+      "Japan Rail",
+      "Regional Travel",
+      "Transit"
+    ],
+    "heroImage": "/images/articles/trv-shinkansen-regional-tourism-dispersal.jpg",
+    "heroAlt": "Hokuriku Shinkansen E7 or W7 bullet train parked at Kanazawa Station platform",
+    "heroCaption": "Extending the Hokuriku Shinkansen to Kanazawa and Tsuruga turned coastal Ishikawa and Fukui into direct rail corridors from Tokyo.",
+    "heroCredit": "Toshinori baba / Wikimedia Commons (CC BY-SA 4.0)",
+    "youtubeId": "EoCB_wC44MQ",
+    "youtubeTitle": "Is the Japan Rail Pass Worth It in 2026? Honest Answer"
+  },
+  {
+    "slug": "trv-slow-architecture-adaptive-reuse-hotels",
+    "category": "lifestyle-travel",
+    "title": "Why Turning Old Factories Into Hotels Costs More Than Building New",
+    "description": "Adaptive-reuse hotels preserve brick character and cut embodied carbon, yet seismic retrofits, odd floor plates, and historic tax rules test developer math.",
+    "pubDate": "2026-08-29",
+    "tags": [
+      "Architecture",
+      "Adaptive Reuse",
+      "Hotels",
+      "Preservation"
+    ],
+    "heroImage": "/images/articles/trv-slow-architecture-adaptive-reuse-hotels.jpg",
+    "heroAlt": "Restored Art Deco brick and limestone facade of the Bottleworks Hotel in Indianapolis",
+    "heroCaption": "Adaptive-reuse hospitality projects like the former Coca-Cola bottling plant in Indianapolis preserve historic facades while threading modern hotel plumbing inside.",
+    "heroCredit": "w_lemay / Wikimedia Commons (CC BY-SA 2.0)",
+    "youtubeId": "B_ff6GM6zPk",
+    "youtubeTitle": "How Fort Worth's Sinclair Building Became a 164-Room Art Deco Hotel"
+  },
+  {
+    "slug": "wld-african-trade-corridors-rail-links",
+    "category": "world",
+    "title": "The Rail Corridors Redrawing Africa's Mineral and Port Map",
+    "description": "Concession deals along the Lobito, TAZARA, and East African rail spines are replacing single-port bottlenecks with competing Atlantic and Indian Ocean export routes.",
+    "pubDate": "2026-12-09",
+    "tags": [
+      "Railways",
+      "Lobito Corridor",
+      "African Infrastructure",
+      "Copperbelt",
+      "Ports"
+    ],
+    "heroImage": "/images/articles/wld-african-trade-corridors-rail-links.jpg",
+    "heroAlt": "Elevated concrete railway viaduct spanning across low hills silhouetted against a golden sunset sky",
+    "heroCaption": "Heavy-haul rail viaducts and upgraded freight corridors are designed to pull bulk copper, cobalt, and agricultural cargo off congested regional highways.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "dNeNtKVaoq8",
+    "youtubeTitle": "Africa's Lobito Corridor: Fuelling the global race for minerals - BBC Africa"
+  },
+  {
+    "slug": "wld-arctic-coastguard-undersea-monitoring",
+    "category": "world",
+    "title": "How Arctic Coastguards Monitor Dark Fleets and Subsea Cables",
+    "description": "Ice-strengthened patrol hulls, hydrophone arrays, and satellite radar now guard northern fiber links, offshore gas pipes, and polar shipping lanes.",
+    "pubDate": "2026-11-26",
+    "tags": [
+      "Arctic Security",
+      "Coastguard",
+      "Subsea Infrastructure",
+      "Maritime Surveillance",
+      "NATO"
+    ],
+    "heroImage": "/images/articles/wld-arctic-coastguard-undersea-monitoring.jpg",
+    "heroAlt": "White, blue, and red Arctic patrol helicopter hovering against an overcast grey northern sky",
+    "heroCaption": "Long-range helicopters operated by Norwegian Arctic authorities fly patrol, search-and-rescue, and maritime surveillance sorties across the Barents Sea and Svalbard.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "1eLF0F8T-9g",
+    "youtubeTitle": "Why NATO’s Arctic crisis is playing into Russia’s hands | DW News"
+  },
+  {
+    "slug": "wld-asean-industrial-corridors-realignment",
+    "category": "world",
+    "title": "Inside Southeast Asia's New Cross-Border Industrial Corridors",
+    "description": "Joint economic zones in Johor-Singapore, Thailand's eastern seaboard, and Luzon are linking ports, clean power grids, and customs lanes across ASEAN borders.",
+    "pubDate": "2026-11-18",
+    "tags": [
+      "ASEAN",
+      "Johor Singapore SEZ",
+      "Industrial Corridors",
+      "Supply Chains",
+      "Trade"
+    ],
+    "heroImage": "/images/articles/wld-asean-industrial-corridors-realignment.jpg",
+    "heroAlt": "Rows of teal and white ship-to-shore gantry cranes lining a deepwater container terminal with stacked boxes and ocean vessels",
+    "heroCaption": "Deepwater transshipment terminals along the Strait of Malacca anchor cross-border industrial zones tying Malaysian land and labor to Singaporean finance.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "dGCypmj-tMQ",
+    "youtubeTitle": "Johor-Singapore Special Economic Zone: What Is It? Will It Work? | CNA Correspondent | Full Episode"
+  },
+  {
+    "slug": "wld-black-sea-grain-shipping-insurance",
+    "category": "world",
+    "title": "The War-Risk Insurance Engine Keeping Black Sea Grain Moving",
+    "description": "Joint War Committee premiums, sovereign escrow backstops, and charterparty clauses determine which bulkers sail out of Odesa, Constanta, and Novorossiysk.",
+    "pubDate": "2026-10-29",
+    "tags": [
+      "Marine Insurance",
+      "Black Sea",
+      "Grain Trade",
+      "Lloyd's of London",
+      "Shipping"
+    ],
+    "heroImage": "/images/articles/wld-black-sea-grain-shipping-insurance.jpg",
+    "heroAlt": "Yellow harbor portal cranes and green railway hopper wagons lined along a deepwater grain and bulk cargo pier",
+    "heroCaption": "Rail-to-ship grain loading piers along the Black Sea rely on tight berth turnarounds and specialized war-risk policies to keep exports flowing.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "2njVG9Vc2Lw",
+    "youtubeTitle": "Russia-Ukraine Black Sea attacks threaten global food supplies | DW News"
+  },
+  {
+    "slug": "wld-central-asia-middle-corridor-transit",
+    "category": "world",
+    "title": "The Middle Corridor's Long Race Across the Caspian Sea",
+    "description": "Freight volumes along the Trans-Caspian trade route surged after sanctions hit Russian railways, yet ferry queues, gauge breaks, and shallow ports still cap scale.",
+    "pubDate": "2026-10-16",
+    "tags": [
+      "Middle Corridor",
+      "Central Asia",
+      "Kazakhstan",
+      "Caspian Sea",
+      "Eurasian Rail"
+    ],
+    "heroImage": "/images/articles/wld-central-asia-middle-corridor-transit.jpg",
+    "heroAlt": "Diesel locomotive hauling reddish-brown freight boxcars along a single-track railway across rolling Central Asian steppe",
+    "heroCaption": "Long freight trains crossing Kazakhstan's steppe carry containerized cargo westward toward Caspian ferry terminals bound for Azerbaijan, Georgia, and Europe.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "2f_C5JFc19w",
+    "youtubeTitle": "Why the Middle Corridor Could Change Global Trade | Kazakhstan Explains"
+  },
+  {
+    "slug": "wld-eu-industrial-power-costs-competitiveness",
+    "category": "world",
+    "title": "Why High Industrial Power Prices Are Reshaping European Manufacturing",
+    "description": "With gas and electricity costs running two to three times US levels, European chemical, steel, and glass makers are cutting domestic runs and shifting expansion abroad.",
+    "pubDate": "2026-12-03",
+    "tags": [
+      "European Industry",
+      "Energy Costs",
+      "Manufacturing",
+      "Germany",
+      "Competitiveness"
+    ],
+    "heroImage": "/images/articles/wld-eu-industrial-power-costs-competitiveness.jpg",
+    "heroAlt": "Aerial view of a dense European industrial river port with chemical storage tanks, container barges, rail yards, and manufacturing plants",
+    "heroCaption": "Rhine-basin chemical and manufacturing complexes built around cheap pipeline gas now face steep power and feedstock cost disadvantages against US and Gulf rivals.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "w62aslD5TRQ",
+    "youtubeTitle": "High energy prices in Germany pose challenge to 176-year-old foundry | DW News"
+  },
+  {
+    "slug": "wld-gulf-sovereign-capital-logistics-compute",
+    "category": "world",
+    "title": "How Gulf Sovereign Funds Turn Ports and Cheap Energy Into AI Compute",
+    "description": "Backed by PIF, Mubadala, and MGX, Gulf states are linking hydrocarbon cash flows, automated container ports, subsea cables, and gigawatt server campuses.",
+    "pubDate": "2026-11-11",
+    "tags": [
+      "Sovereign Wealth Funds",
+      "Middle East",
+      "AI Infrastructure",
+      "Logistics",
+      "Gulf Economies"
+    ],
+    "heroImage": "/images/articles/wld-gulf-sovereign-capital-logistics-compute.jpg",
+    "heroAlt": "Aerial view of a sprawling deepwater Gulf port complex with cargo staging yards, docked vessels, and desert industrial zones",
+    "heroCaption": "Deepwater Gulf maritime hubs like Jebel Ali and Khalifa Port anchor sovereign wealth strategies linking global container trade with energy-rich AI data center parks.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "-6tS6Z_x3PE",
+    "youtubeTitle": "Gulf AI Data Centre Boom: Smart Investment or Overbuilding Risk?"
+  },
+  {
+    "slug": "wld-latin-america-lithium-copper-diplomacy",
+    "category": "world",
+    "title": "How Chile, Argentina, and Peru Play Resource Diplomacy Over Copper and Lithium",
+    "description": "Andean mineral powers are splitting paths between state partnerships, investor tax locks, and Chinese deepwater ports as global powers compete for battery and grid metals.",
+    "pubDate": "2026-10-02",
+    "tags": [
+      "Latin America",
+      "Lithium Triangle",
+      "Copper",
+      "Critical Minerals",
+      "Resource Diplomacy"
+    ],
+    "heroImage": "/images/articles/wld-latin-america-lithium-copper-diplomacy.jpg",
+    "heroAlt": "Aerial view of curved turquoise and bright green lithium brine evaporation ponds across pale desert salt flats",
+    "heroCaption": "Solar evaporation ponds across high-altitude Andean salt flats concentrate mineral-rich brine into battery-grade lithium carbonate over months of arid desert exposure.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "wGiVLUk30iI",
+    "youtubeTitle": "The Truth About the Lithium Triangle: Argentina, Bolivia, Chile Explained"
+  }
+]

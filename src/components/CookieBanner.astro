@@ -1,0 +1,143 @@
+<div
+  id="cookie-consent-banner"
+  class="cookie-banner"
+  role="region"
+  aria-label="Cookie consent"
+  hidden
+>
+  <div class="container cookie-banner-inner">
+    <p class="cookie-banner-text">
+      Aerosigil uses essential storage for site preferences and Google AdSense cookies to serve ads.
+      Read our <a href="/cookie-policy">Cookie Policy</a> for details and opt-out controls.
+    </p>
+    <div class="cookie-banner-actions">
+      <button type="button" id="cookie-essential-btn" class="cookie-btn cookie-btn-secondary">
+        Essential Only
+      </button>
+      <button type="button" id="cookie-accept-btn" class="cookie-btn cookie-btn-primary">
+        Accept All
+      </button>
+    </div>
+  </div>
+</div>
+
+<script>
+  const STORAGE_KEY = 'aerosigil_cookie_consent';
+
+  function initCookieBanner() {
+    const banner = document.getElementById('cookie-consent-banner');
+    const acceptBtn = document.getElementById('cookie-accept-btn');
+    const essentialBtn = document.getElementById('cookie-essential-btn');
+
+    if (!banner || !acceptBtn || !essentialBtn) return;
+
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      banner.hidden = Boolean(saved);
+    } catch {
+      banner.hidden = false;
+    }
+
+    function saveChoice(value: string) {
+      try {
+        localStorage.setItem(STORAGE_KEY, value);
+      } catch {
+        // Storage unavailable; still dismiss the bar for the current view.
+      }
+      if (banner) banner.hidden = true;
+    }
+
+    if (acceptBtn.dataset.cookieBound !== 'true') {
+      acceptBtn.dataset.cookieBound = 'true';
+      acceptBtn.addEventListener('click', () => saveChoice('all'));
+    }
+
+    if (essentialBtn.dataset.cookieBound !== 'true') {
+      essentialBtn.dataset.cookieBound = 'true';
+      essentialBtn.addEventListener('click', () => saveChoice('essential'));
+    }
+  }
+
+  document.addEventListener('astro:page-load', initCookieBanner);
+</script>
+
+<style>
+  .cookie-banner {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 50;
+    background-color: var(--bg-surface);
+    border-top: 2px solid var(--rule-strong);
+    box-shadow: 0 -2px 12px rgba(20, 20, 19, 0.06);
+    padding: 16px 0;
+  }
+
+  .cookie-banner[hidden] {
+    display: none;
+  }
+
+  .cookie-banner-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .cookie-banner-text {
+    margin: 0;
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--ink-secondary);
+    max-width: 72ch;
+  }
+
+  .cookie-banner-text a {
+    color: var(--accent-crimson);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .cookie-banner-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+  }
+
+  .cookie-btn {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: background-color var(--transition-fast), color var(--transition-fast),
+      border-color var(--transition-fast);
+  }
+
+  .cookie-btn-secondary {
+    background-color: var(--bg-surface);
+    color: var(--ink-primary);
+    border: 1px solid var(--rule-hairline);
+  }
+
+  .cookie-btn-secondary:hover {
+    border-color: var(--rule-strong);
+    background-color: var(--bg-subtle);
+  }
+
+  .cookie-btn-primary {
+    background-color: var(--accent-crimson);
+    color: #ffffff;
+    border: 1px solid var(--accent-crimson);
+  }
+
+  .cookie-btn-primary:hover {
+    background-color: var(--accent-crimson-hover);
+    border-color: var(--accent-crimson-hover);
+  }
+</style>

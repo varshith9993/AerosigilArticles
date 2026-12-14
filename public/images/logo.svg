@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 56" width="280" height="56" fill="none">
+  <rect width="280" height="56" fill="#FAF9F6" />
+  <g transform="translate(8, 8)">
+    <rect x="1" y="1" width="38" height="38" rx="3" stroke="#141413" stroke-width="2" />
+    <path d="M20 6L31 31H26.4L23.8 24.8H16.2L13.6 31H9L20 6Z" fill="#141413" />
+    <path d="M20 13L17.6 20.4H22.4L20 13Z" fill="#FAF9F6" />
+    <rect x="8" y="33" width="24" height="2.5" fill="#B31B1B" />
+  </g>
+  <text x="60" y="37" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" letter-spacing="2" fill="#141413">AEROSIGIL</text>
+</svg>

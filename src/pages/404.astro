@@ -1,0 +1,110 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EditorialRail from '../components/EditorialRail.astro';
+import {
+  CATEGORY_LIST,
+  getCategoryLabel,
+  formatPubDate,
+  formatReadingTime,
+} from '../lib/categories';
+
+const latestArticles = (await getCollection('articles'))
+  .sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime())
+  .slice(0, 4);
+---
+
+<BaseLayout
+  title="Page Not Found (404) — Aerosigil"
+  description="The page you requested on aerosigil.com could not be found. Browse our latest dispatches, sections, or search the archive."
+  keywords={['404 page not found', 'Aerosigil archive', 'search Aerosigil']}
+  robots="noindex, follow"
+>
+  <div class="container static-page">
+    <div class="static-layout">
+      <div class="static-main">
+        <span class="kicker">404 Error</span>
+    <h1>Page Not Found</h1>
+    <p>
+      The dispatch or section you requested may have moved or does not exist at this address. You
+      can <a href="/search" style="color: var(--accent-crimson); text-decoration: underline;">search the archive</a>,
+      browse the <a href="/sitemap" style="color: var(--accent-crimson); text-decoration: underline;">HTML sitemap</a>,
+      or pick a section below.
+    </p>
+
+    <div class="notfound-sections">
+      {CATEGORY_LIST.map((cat) => (
+        <a href={`/category/${cat.slug}`} class="notfound-cat-link">
+          {cat.label}
+        </a>
+      ))}
+    </div>
+
+    <h2>Latest Dispatches</h2>
+    <div class="notfound-grid">
+      {latestArticles.map((article) => (
+        <article class="notfound-card">
+          <a href={`/articles/${article.slug}`} class="story-link">
+            <span class="kicker">{getCategoryLabel(article.data.category)}</span>
+            <h3 class="secondary-title story-headline" style="margin-top: 4px;">
+              {article.data.title}
+            </h3>
+            <div class="meta-line" style="margin-top: 8px;">
+              <time datetime={article.data.pubDate.toISOString()}>
+                {formatPubDate(article.data.pubDate)}
+              </time>
+              <span class="meta-sep" aria-hidden="true">/</span>
+              <span>{formatReadingTime(article.data.readingTime)}</span>
+            </div>
+          </a>
+        </article>
+      ))}
+    </div>
+      </div>
+      <EditorialRail mode="static" />
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .notfound-sections {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 32px;
+  }
+
+  .notfound-cat-link {
+    display: inline-block;
+    padding: 6px 12px;
+    border: 1px solid var(--rule-hairline);
+    background-color: var(--bg-surface);
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--ink-primary);
+  }
+
+  .notfound-cat-link:hover {
+    border-color: var(--accent-crimson);
+    color: var(--accent-crimson);
+  }
+
+  .notfound-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 16px;
+  }
+
+  .notfound-card {
+    padding: 16px;
+    border: 1px solid var(--rule-hairline);
+    background-color: var(--bg-surface);
+  }
+
+  @media (max-width: 680px) {
+    .notfound-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

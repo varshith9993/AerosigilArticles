@@ -1,0 +1,96 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EditorialRail from '../components/EditorialRail.astro';
+---
+
+<BaseLayout
+  title="Cookie Policy | Aerosigil"
+  description="Details on browser storage, Google AdSense DART cookies, personalized vs contextual ads, and opt-out tools on aerosigil.com."
+  keywords={['Aerosigil cookie policy', 'Google AdSense cookies', 'opt out personalized ads', 'cookie preferences']}
+>
+  <div class="container static-page">
+    <div class="static-layout">
+      <article class="static-main">
+        <span class="kicker">Legal &amp; Compliance</span>
+    <h1>Cookie Policy</h1>
+    <p class="meta-line">Effective date: December 1, 2026</p>
+
+    <p>
+      This page breaks down every cookie and local browser key used while reading Aerosigil (
+      <code>aerosigil.com</code>), along with direct ways to restrict or
+      delete them.
+    </p>
+
+    <h2>Local Preference Storage</h2>
+    <p>
+      Because Aerosigil has no reader logins, comment widgets, or shopping carts, the site sets zero
+      first-party session cookies. The only item the site writes on its own is a single key called{' '}
+      <code>aerosigil_cookie_consent</code> inside your browser's <code>localStorage</code> so the
+      consent banner remembers your selection. That key stays strictly on your device and vanishes
+      whenever you clear site storage.
+    </p>
+
+    <h2>Advertising Cookies and Google AdSense</h2>
+    <p>
+      Display inventory is handled by Google AdSense, whose servers and verified partner networks
+      use HTTP cookies, including the DoubleClick DART cookie, to measure impressions, cap repeated
+      ads, block invalid clicks, and match ad relevance using prior browsing activity across{' '}
+      <code>aerosigil.com</code> and external websites.
+    </p>
+    <p>
+      Video dispatches work differently: previews sit as inert images until clicked, and players
+      connect via <code>youtube-nocookie.com</code>, meaning YouTube sets no playback cookies unless
+      you hit play.
+    </p>
+
+    <h2>Personalized vs. Contextual Delivery</h2>
+    <p>
+      Your location and consent choice decide whether ad slots run personalized targeting or
+      non-personalized mode. Non-personalized units rely strictly on coarse page context, broad
+      geography, and device class instead of browsing profiles, though AdSense still uses technical
+      storage to count views, prevent spam traffic, and enforce frequency limits.
+    </p>
+
+    <h2>Opting Out of Interest-Based Ads</h2>
+    <p>
+      You can turn off personalized advertising across ad networks using any of these official tools:
+    </p>
+    <ul>
+      <li>
+        Adjust Google account and browser ad settings at{' '}
+        <a href="https://adssettings.google.com" rel="noopener noreferrer" target="_blank">
+          adssettings.google.com
+        </a>.
+      </li>
+      <li>
+        Opt out across Digital Advertising Alliance members at{' '}
+        <a href="https://optout.aboutads.info" rel="noopener noreferrer" target="_blank">
+          optout.aboutads.info
+        </a>.
+      </li>
+      <li>
+        Clear Network Advertising Initiative member cookies at{' '}
+        <a href="https://optout.networkadvertising.org" rel="noopener noreferrer" target="_blank">
+          optout.networkadvertising.org
+        </a>.
+      </li>
+    </ul>
+
+    <h2>Browser-Level Blocking</h2>
+    <p>
+      Chrome, Safari, Firefox, and Edge let you block third-party cookies altogether or wipe site
+      storage when you close a window. Turning off all cookies will never lock you out of any
+      article on Aerosigil; it only means the consent notice may ask your preference again on a
+      future visit.
+    </p>
+
+    <h2>Questions</h2>
+    <p>
+      Reach the Aerosigil editorial desk regarding cookie or storage behavior at{' '}
+      <a href="mailto:contact@aerosigil.com">contact@aerosigil.com</a>.
+    </p>
+      </article>
+      <EditorialRail mode="static" />
+    </div>
+  </div>
+</BaseLayout>

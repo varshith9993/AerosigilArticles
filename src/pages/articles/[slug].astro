@@ -1,0 +1,285 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import YouTubeEmbed from '../../components/YouTubeEmbed.astro';
+import EditorialRail from '../../components/EditorialRail.astro';
+import {
+  getCategoryLabel,
+  formatPubDate,
+  formatReadingTime,
+} from '../../lib/categories';
+
+export async function getStaticPaths() {
+  const articles = await getCollection('articles');
+  return articles.map((article) => ({
+    params: { slug: article.slug },
+    props: { article },
+  }));
+}
+
+const { article } = Astro.props;
+const { Content } = await render(article);
+
+const layoutStyle = article.data.layoutStyle ?? 'feature';
+const videoPlacement = article.data.videoPlacement ?? 'mid';
+const keyPoints = article.data.keyPoints ?? [];
+
+const wordCount = (article.body ?? '')
+  .replace(/```[\s\S]*?```/g, ' ')
+  .replace(/`[^`]*`/g, ' ')
+  .replace(/[#*_>\[\]()]/g, ' ')
+  .trim()
+  .split(/\s+/)
+  .filter(Boolean).length;
+
+const allArticles = (await getCollection('articles')).sort(
+  (a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime()
+);
+
+const sameCategory = allArticles.filter(
+  (a) => a.slug !== article.slug && a.data.category === article.data.category
+);
+const otherArticles = allArticles.filter(
+  (a) => a.slug !== article.slug && a.data.category !== article.data.category
+);
+const relatedArticles = [...sameCategory, ...otherArticles].slice(0, 3);
+
+const siteUrl = Astro.site?.toString().replace(/\/$/, '') ?? 'https://aerosigil.com';
+const articleUrl = `${siteUrl}/articles/${article.slug}`;
+const categoryLabel = getCategoryLabel(article.data.category);
+const heroImageAbs = article.data.heroImage.startsWith('http')
+  ? article.data.heroImage
+  : `${siteUrl}${article.data.heroImage}`;
+
+const newsArticleJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'NewsArticle',
+  headline: article.data.title,
+  description: article.data.description,
+  image: [heroImageAbs],
+  articleSection: categoryLabel,
+  keywords: article.data.tags.join(', '),
+  wordCount,
+  datePublished: article.data.pubDate.toISOString(),
+  dateModified: (article.data.updatedDate ?? article.data.pubDate).toISOString(),
+  author: [
+    {
+      '@type': 'Organization',
+      name: 'Aerosigil Editorial Desk',
+      url: `${siteUrl}/editorial-desk/`,
+    },
+  ],
+  publisher: {
+    '@type': 'Organization',
+    name: 'Aerosigil',
+    url: siteUrl,
+    logo: {
+      '@type': 'ImageObject',
+      url: `${siteUrl}/images/logo.svg`,
+    },
+  },
+  mainEntityOfPage: {
+    '@type': 'WebPage',
+    '@id': articleUrl,
+  },
+};
+
+const breadcrumbJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: siteUrl,
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: categoryLabel,
+      item: `${siteUrl}/category/${article.data.category}`,
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: article.data.title,
+      item: articleUrl,
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title={`${article.data.title} — Aerosigil`}
+  description={article.data.description}
+  keywords={[...article.data.tags, categoryLabel, 'Aerosigil']}
+  section={categoryLabel}
+  tags={article.data.tags}
+  image={article.data.heroImage}
+  type="article"
+  publishedTime={article.data.pubDate.toISOString()}
+  modifiedTime={(article.data.updatedDate ?? article.data.pubDate).toISOString()}
+  author="Aerosigil Editorial Desk"
+  activeCategory={article.data.category}
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(newsArticleJsonLd)} />
+    <script type="application/ld+json" set:html={JSON.stringify(breadcrumbJsonLd)} />
+  </Fragment>
+
+  <article class={`container article-wrap article-wrap--${layoutStyle}`}>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <span aria-hidden="true">/</span>
+      <a href={`/category/${article.data.category}`}>{categoryLabel}</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">{article.data.title}</span>
+    </nav>
+
+    <div class="article-layout">
+      <div class="article-main">
+        <header class="article-header">
+          <a href={`/category/${article.data.category}`} class="kicker">
+            {categoryLabel}
+          </a>
+          <h1 class="article-title">{article.data.title}</h1>
+          <p class="article-deck">{article.data.description}</p>
+
+          <div class="article-byline-bar">
+            <span class="article-byline-author">
+              By <a href="/editorial-desk" style="color: inherit; text-decoration: underline; text-underline-offset: 3px;">Aerosigil Editorial Desk</a>
+            </span>
+            <span class="meta-sep" aria-hidden="true">/</span>
+            <time datetime={article.data.pubDate.toISOString()}>
+              {formatPubDate(article.data.pubDate)}
+            </time>
+            <span class="meta-sep" aria-hidden="true">/</span>
+            <span>{formatReadingTime(article.data.readingTime)}</span>
+          </div>
+        </header>
+
+        <figure class="article-figure">
+          <img
+            src={article.data.heroImage}
+            alt={article.data.heroAlt}
+            class="article-hero-img"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+          />
+          <figcaption class="article-figcaption">
+            <span>{article.data.heroCaption}</span>
+            <span class="article-credit">Credit: {article.data.heroCredit}</span>
+          </figcaption>
+        </figure>
+
+        {videoPlacement === 'top' && (
+          <YouTubeEmbed
+            youtubeId={article.data.youtubeId}
+            youtubeTitle={article.data.youtubeTitle}
+          />
+        )}
+
+        {keyPoints.length > 0 && (
+          <aside class="key-facts-box" aria-label="Key facts">
+            <h2 class="key-facts-title">Key facts</h2>
+            <ul class="key-facts-list">
+              {keyPoints.map((point) => (
+                <li>{point}</li>
+              ))}
+            </ul>
+          </aside>
+        )}
+
+        <div class="prose">
+          <Content />
+        </div>
+
+        {videoPlacement === 'mid' && (
+          <div class="article-video-mid">
+            <YouTubeEmbed
+              youtubeId={article.data.youtubeId}
+              youtubeTitle={article.data.youtubeTitle}
+            />
+          </div>
+        )}
+
+        {article.data.tags.length > 0 && (
+          <div class="article-tags" aria-label="Topics">
+            {article.data.tags.map((tag) => (
+              <a href={`/search?q=${encodeURIComponent(tag)}`} class="tag-item">
+                {tag}
+              </a>
+            ))}
+          </div>
+        )}
+
+        {videoPlacement === 'bottom' && (
+          <YouTubeEmbed
+            youtubeId={article.data.youtubeId}
+            youtubeTitle={article.data.youtubeTitle}
+          />
+        )}
+
+        <aside class="author-box" aria-label="About the editorial desk">
+          <div class="author-box-label">Editorial Desk</div>
+          <h2 class="author-box-name">
+            <a href="/editorial-desk" style="color: inherit;">Aerosigil Editorial Desk</a>
+          </h2>
+          <p class="author-box-bio">
+            Aerosigil reports on current affairs, Indian policy, world geopolitics, markets,
+            technology, climate, science, health, and culture. Browse{' '}
+            <a href="/editorial-desk" style="color: var(--accent-crimson); text-decoration: underline;">
+              the complete dispatch archive
+            </a>{' '}
+            or reach the editorial desk via our{' '}
+            <a href="/contact" style="color: var(--accent-crimson); text-decoration: underline;">
+              Contact page
+            </a>.
+          </p>
+        </aside>
+      </div>
+
+      <EditorialRail
+        mode="article"
+        currentCategory={article.data.category}
+        currentSlug={article.slug}
+      />
+    </div>
+
+    {relatedArticles.length > 0 && (
+      <section class="related-section" aria-label="Related dispatches">
+        <div class="section-header">
+          <h2 class="section-title">Related Dispatches</h2>
+        </div>
+        <div class="related-grid">
+          {relatedArticles.map((rel) => (
+            <article>
+              <a href={`/articles/${rel.slug}`} class="story-link">
+                <img
+                  src={rel.data.heroImage}
+                  alt={rel.data.heroAlt}
+                  class="story-thumb"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div style="margin-top: 10px;">
+                  <span class="kicker">{getCategoryLabel(rel.data.category)}</span>
+                  <h3 class="secondary-title story-headline">{rel.data.title}</h3>
+                  <div class="meta-line" style="margin-top: 6px;">
+                    <time datetime={rel.data.pubDate.toISOString()}>
+                      {formatPubDate(rel.data.pubDate)}
+                    </time>
+                    <span class="meta-sep" aria-hidden="true">/</span>
+                    <span>{formatReadingTime(rel.data.readingTime)}</span>
+                  </div>
+                </div>
+              </a>
+            </article>
+          ))}
+        </div>
+      </section>
+    )}
+  </article>
+</BaseLayout>

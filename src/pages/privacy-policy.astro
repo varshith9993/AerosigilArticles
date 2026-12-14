@@ -1,0 +1,133 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EditorialRail from '../components/EditorialRail.astro';
+---
+
+<BaseLayout
+  title="Privacy Policy | Aerosigil"
+  description="Privacy practices for aerosigil.com covering server logs, local consent storage, Google AdSense cookies, GDPR, CCPA/CPRA, and India DPDP Act 2023."
+  keywords={['Aerosigil privacy policy', 'Google AdSense privacy', 'DoubleClick cookie', 'GDPR CCPA DPDP']}
+>
+  <div class="container static-page">
+    <div class="static-layout">
+      <article class="static-main">
+        <span class="kicker">Legal &amp; Compliance</span>
+    <h1>Privacy Policy</h1>
+    <p class="meta-line">Effective date: December 1, 2026</p>
+
+    <p>
+      Because this is a static reading site without member accounts or newsletters, very little
+      personal data ever touches our infrastructure. Aerosigil
+      (<code>aerosigil.com</code>) operates as an independent digital publication, and the sections below give a straightforward accounting of
+      what happens when you visit or email us.
+    </p>
+
+    <h2>What Data Is Collected</h2>
+    <p>
+      You can read every article on Aerosigil without creating an account, signing in, or handing
+      over an email address. Three narrow categories of information can still be processed:
+    </p>
+
+    <h3>Hosting and Security Logs</h3>
+    <p>
+      Our static hosting and edge network briefly log standard HTTP request details, including IP
+      address, user-agent string, referring page, and timestamp, to block abuse, mitigate denial of
+      service attacks, and keep pages serving reliably.
+    </p>
+
+    <h3>Local Consent Preference</h3>
+    <p>
+      When you respond to the cookie notice, your browser saves a single flag named{' '}
+      <code>aerosigil_cookie_consent</code> in <code>localStorage</code> so the bar stays dismissed
+      across page loads.
+    </p>
+
+    <h3>Direct Emails</h3>
+    <p>
+      If you write to <a href="mailto:contact@aerosigil.com">contact@aerosigil.com</a>, we keep
+      your address and message only to reply, log corrections, or fulfill a legal notice. We never
+      sell, rent, or trade reader email addresses.
+    </p>
+
+    <h2>Google AdSense and Third-Party Ad Vendors</h2>
+    <p>
+      Advertising on Aerosigil runs through Google AdSense. Google and its third-party ad partners
+      place or read cookies in your browser to show ads informed by earlier visits to{' '}
+      <code>aerosigil.com</code> and other sites across the web.
+    </p>
+    <p>
+      In particular, Google's DoubleClick DART cookie enables ad delivery, frequency limits,
+      click-fraud filtering, and interest-based matching across partner websites. You can turn off
+      personalized ads directly inside{' '}
+      <a href="https://adssettings.google.com" rel="noopener noreferrer" target="_blank">
+        Google Ad Settings
+      </a>
+      , or opt out of participating third-party ad networks through{' '}
+      <a href="https://optout.aboutads.info" rel="noopener noreferrer" target="_blank">
+        optout.aboutads.info
+      </a>{' '}
+      and{' '}
+      <a href="https://optout.networkadvertising.org" rel="noopener noreferrer" target="_blank">
+        optout.networkadvertising.org
+      </a>. More technical detail on browser controls lives in our{' '}
+      <a href="/cookie-policy">Cookie Policy</a>.
+    </p>
+
+    <h2>Click-to-Play Video Briefings</h2>
+    <p>
+      Embedded videos render first as static preview cards. Player code from{' '}
+      <code>youtube-nocookie.com</code> loads only after you explicitly click play, so passive
+      pageviews do not trigger YouTube tracking scripts.
+    </p>
+
+    <h2>European Economic Area and UK Rights (GDPR)</h2>
+    <p>
+      For readers in the EEA or the UK, personalized advertising cookies rely on your explicit
+      consent, while edge security logs and replies to emails you send us rest on legitimate
+      interest. Under the GDPR and UK GDPR, you can ask for access to, correction of, deletion of,
+      or limits on personal data we hold, request portability, withdraw consent at any time, or
+      file a complaint with your national supervisory authority.
+    </p>
+
+    <h2>California Rights (CCPA / CPRA)</h2>
+    <p>
+      California residents have the statutory right to know what personal information is gathered,
+      request erasure of data held directly by the publisher, opt out of cross-context behavioral
+      advertising, and exercise those rights without discrimination. Aerosigil never sells personal
+      data for money. To stop ad-tech sharing, use the consent controls,{' '}
+      <a href="https://adssettings.google.com" rel="noopener noreferrer" target="_blank">
+        Google Ad Settings
+      </a>
+      , or{' '}
+      <a href="https://optout.aboutads.info" rel="noopener noreferrer" target="_blank">
+        optout.aboutads.info
+      </a>.
+    </p>
+
+    <h2>India Digital Personal Data Protection Act, 2023</h2>
+    <p>
+      For visitors in India, Aerosigil operates as the Data Fiduciary
+      under the DPDP Act, 2023. Whenever you voluntarily share contact details by email or grant
+      cookie consent, you have the right as a Data Principal to request a summary of your data,
+      seek correction or erasure, withdraw consent, and raise a grievance directly at{' '}
+      <a href="mailto:contact@aerosigil.com">contact@aerosigil.com</a>.
+    </p>
+
+    <h2>Retention and Age Limits</h2>
+    <p>
+      Reader emails stay only as long as needed to close an inquiry or maintain an accurate log of
+      published corrections. Aerosigil writes for a general adult and student readership and does not
+      knowingly gather personal details from children under 13 or under the digital consent age set
+      by local law.
+    </p>
+
+    <h2>Privacy Contact</h2>
+    <p>
+      Send any access, erasure, or policy question to{' '}
+      <a href="mailto:contact@aerosigil.com">contact@aerosigil.com</a>.
+    </p>
+      </article>
+      <EditorialRail mode="static" />
+    </div>
+  </div>
+</BaseLayout>

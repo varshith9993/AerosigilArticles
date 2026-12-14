@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" fill="none">
+  <rect width="1200" height="630" fill="#FAF9F6" />
+  <rect x="48" y="48" width="1104" height="534" stroke="#141413" stroke-width="3" />
+  <rect x="56" y="56" width="1088" height="518" stroke="#E3E0D8" stroke-width="1" />
+  <rect x="96" y="108" width="1008" height="4" fill="#141413" />
+  <rect x="96" y="118" width="1008" height="1" fill="#141413" />
+  <g transform="translate(96, 168)">
+    <rect x="2" y="2" width="84" height="84" rx="6" stroke="#141413" stroke-width="3" />
+    <path d="M44 14L68 68H58L52.2 54.5H35.8L30 68H20L44 14Z" fill="#141413" />
+    <path d="M44 29.5L38.6 45.5H49.4L44 29.5Z" fill="#FAF9F6" />
+    <rect x="18" y="73" width="52" height="5" fill="#B31B1B" />
+  </g>
+  <text x="212" y="236" font-family="Georgia, 'Times New Roman', serif" font-size="76" font-weight="700" letter-spacing="4" fill="#141413">AEROSIGIL</text>
+  <text x="96" y="330" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="600" fill="#141413">Independent Reporting, Analysis &amp; Explainers</text>
+  <text x="96" y="388" font-family="Arial, sans-serif" font-size="24" fill="#4A4A46">AI &amp; Tech  |  India  |  World  |  Business &amp; Markets  |  Science &amp; Space  |  Explainers</text>
+  <rect x="96" y="464" width="1008" height="1" fill="#E3E0D8" />
+  <text x="96" y="512" font-family="monospace" font-size="20" fill="#B31B1B">aerosigil.com</text>
+  <text x="920" y="512" font-family="monospace" font-size="20" fill="#5A5A55">Independent Broadsheet</text>
+</svg>
