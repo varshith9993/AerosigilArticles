@@ -188,11 +188,22 @@ const webSiteJsonLd = {
                 <ul class="explained-list">
                   {explainersList.map((item) => (
                     <li class="explained-item">
-                      <a href={`/articles/${item.slug}`} class="story-link">
-                        <h3 class="explained-item-title story-headline">{item.data.title}</h3>
-                        <div class="meta-line">
-                          <span>{formatReadingTime(item.data.readingTime)}</span>
+                      <a href={`/articles/${item.slug}`} class="story-link explained-item-link">
+                        <div>
+                          <h3 class="explained-item-title story-headline">{item.data.title}</h3>
+                          <div class="meta-line">
+                            <span>{formatReadingTime(item.data.readingTime)}</span>
+                          </div>
                         </div>
+                        <img
+                          src={item.data.heroImage}
+                          alt={item.data.heroAlt}
+                          class="rail-thumb-sm"
+                          width="72"
+                          height="52"
+                          loading="lazy"
+                          decoding="async"
+                        />
                       </a>
                     </li>
                   ))}
@@ -206,11 +217,22 @@ const webSiteJsonLd = {
                 {mostReadList.map((item, idx) => (
                   <li class="most-read-item">
                     <span class="most-read-num">0{idx + 1}</span>
-                    <a href={`/articles/${item.slug}`} class="story-link">
-                      <h3 class="most-read-title story-headline">{item.data.title}</h3>
-                      <div class="meta-line">
-                        <span>{getCategoryLabel(item.data.category)}</span>
+                    <a href={`/articles/${item.slug}`} class="story-link most-read-card">
+                      <div>
+                        <h3 class="most-read-title story-headline">{item.data.title}</h3>
+                        <div class="meta-line">
+                          <span>{getCategoryLabel(item.data.category)}</span>
+                        </div>
                       </div>
+                      <img
+                        src={item.data.heroImage}
+                        alt={item.data.heroAlt}
+                        class="rail-thumb-sm"
+                        width="72"
+                        height="52"
+                        loading="lazy"
+                        decoding="async"
+                      />
                     </a>
                   </li>
                 ))}

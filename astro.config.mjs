@@ -7,6 +7,7 @@ export default defineConfig({
   integrations: [sitemap()],
   trailingSlash: 'never',
   prefetch: {
+    prefetchAll: true,
     defaultStrategy: 'hover',
   },
 });

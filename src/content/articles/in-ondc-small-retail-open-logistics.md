@@ -38,7 +38,7 @@ Physical retail breaks down in dozens of edge cases that software protocols alon
 | --- | --- | --- | --- |
 | Consumer storefront | Single proprietary app | Many buyer apps (Paytm, Magicpin, Ola, Mystore) | Uneven user interface and checkout flows |
 | Merchant catalog | Platform-managed SKU taxonomy | Multiple seller apps (SellerApp, GrowthFalcons, Bitsila) | Duplicate SKUs and stale local inventory |
-| Delivery fleet | Captive captive-plus-flex riders | Unbundled logistics nodes (Shadowfax, Shiprocket, India Post) | Split accountability on damaged parcels |
+| Delivery fleet | Captive-plus-flex riders | Unbundled logistics nodes (Shadowfax, Shiprocket, India Post) | Split accountability on damaged parcels |
 | Customer refunds | Centralized instant platform credit | Protocol-routed issue resolution (IGM framework) | Slower dispute closure across three firms |
 
 Because ONDC splits search, catalog hosting, payment settlement, and physical fulfillment across separate network participants, fixing a missing ketchup bottle or a cold biryani box requires an Issue and Grievance Management (IGM) ticket bouncing between three independent tech stacks. Early users quickly noticed that while commissions charged to restaurants and grocers dropped sharply compared with the twenty-five to thirty percent cuts taken by duopoly aggregators, customer support and refund speed lagged badly during peak weekend surges.
