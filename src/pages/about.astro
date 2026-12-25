@@ -30,31 +30,27 @@ const sectionItems = CATEGORY_LIST.map((cat) => ({
     <h1>About Aerosigil</h1>
 
     <p>
-      Aerosigil (<code>aerosigil.com</code>) is an independent broadsheet built around one habit:
-      going back to primary records before writing a sentence. Most of our pages follow current
-      affairs across world capitals, Indian public policy, markets, technology, and energy, while
-      the rest of the paper covers science, medicine, sport, work, culture, and travel.
+      Aerosigil (<code>aerosigil.com</code>) is an independent news site. We go back to raw records
+      first, then we write the story. Most of our work covers world news, Indian policy, markets,
+      tech, and energy. We also report on science, health, sport, work, culture, and travel.
     </p>
 
     <p>
-      Right now the archive holds {allArticles.length} full-length dispatches across{' '}
-      {CATEGORY_LIST.length} sections. Every piece is written to stay readable months after
-      publication, giving you the mechanism, the budget line, or the physical constraint instead
-      of recycled wire copy.
+      Right now the archive holds {allArticles.length} full dispatches across{' '}
+      {CATEGORY_LIST.length} sections. Each piece is built to stay clear months later. We show the
+      budget line, the rule, or the physical limit instead of thin wire copy.
     </p>
 
     <h2>Who Runs the Paper</h2>
     <p>
-      Aerosigil is published, edited, and written by{' '}
-      <a href="/editorial-desk"><strong>Aerosigil Editorial Desk</strong></a>. There is no corporate parent,
-      venture mandate, or hidden PR desk behind the masthead. Revenue comes from automated display
-      units served through Google AdSense, which are kept strictly apart from reporting decisions.
+      <a href="/editorial-desk/"><strong>Aerosigil Editorial Desk</strong></a> writes, edits, and
+      publishes the site. No big firm or hidden PR team owns us. Display ads from Google AdSense
+      pay the bills. Ads stay completely apart from our reporting.
     </p>
 
     <h2>All {CATEGORY_LIST.length} Editorial Sections</h2>
     <p>
-      Current affairs anchors the front page, followed by general-interest beats and step-by-step
-      explainers. Browse any desk below:
+      News leads the front page. General beats and plain guides fill the rest. Pick any desk below:
     </p>
 
     <div class="about-sections-grid">
@@ -62,7 +58,7 @@ const sectionItems = CATEGORY_LIST.map((cat) => ({
         <section class="about-section-card">
           <div class="about-section-head">
             <h3>
-              <a href={`/category/${cat.slug}`}>{cat.label}</a>
+              <a href={`/category/${cat.slug}/`}>{cat.label}</a>
             </h3>
             <span class="meta-line tabular">{cat.count}</span>
           </div>
@@ -73,16 +69,15 @@ const sectionItems = CATEGORY_LIST.map((cat) => ({
 
     <h2>House Rules &amp; Public Policies</h2>
     <p>
-      How we check primary documents, fix mistakes on the record, label advertising, and handle
-      reader privacy is documented on our{' '}
-      <a href="/editorial-policy">Editorial Policy</a>,{' '}
-      <a href="/advertising-disclosure">Advertising Disclosure</a>, and{' '}
-      <a href="/privacy-policy">Privacy Policy</a> pages.
+      We post our rules in the open. Read how we check facts and fix errors in our{' '}
+      <a href="/editorial-policy/">Editorial Policy</a>. See how ads work in our{' '}
+      <a href="/advertising-disclosure/">Advertising Disclosure</a>. Learn how we treat reader data
+      in our <a href="/privacy-policy/">Privacy Policy</a>.
     </p>
 
     <h2>Reaching the Desk</h2>
     <p>
-      Spot a bad number, a broken citation, or a story worth digging into? Write directly to{' '}
+      See a bad figure, a dead link, or a good story tip? Send a note to{' '}
       <a href="mailto:contact@aerosigil.com">contact@aerosigil.com</a>.
     </p>
       </article>

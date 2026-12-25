@@ -1,0 +1,276 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import EditorialRail from '../../components/EditorialRail.astro';
+---
+
+<BaseLayout
+  title="EV Charging Time & Range Calculator | Aerosigil"
+  description="Estimate EV charging duration, wall energy added, session cost, cost per 100 km, and real-world highway range from battery size, charger kW, and SoC."
+  keywords={['EV charging time calculator', 'EV range calculator', 'cost per 100 km EV', 'WLTP vs real world range', 'EV charger kW calculator']}
+>
+  <div class="container static-page">
+    <div class="static-layout">
+      <div class="static-main">
+        <span class="kicker">Interactive Tool / Mobility &amp; Energy</span>
+        <h1>EV Charging Time &amp; Range Calculator</h1>
+        <p>
+          Dashboard estimates and brochure range figures often fall short on highway trips and
+          fast-charging stops. Enter your battery capacity, charger rating, state-of-charge window,
+          efficiency, and electricity tariff below to see realistic charging time, session cost, and
+          usable driving range.
+        </p>
+
+        <section class="tool-panel" aria-label="EV charging time and range calculator">
+          <div class="tool-grid">
+            <label class="tool-field">
+              <span>Currency symbol</span>
+              <select id="chg-cur">
+                <option value="INR" selected>INR (&#8377;)</option>
+                <option value="USD">USD ($)</option>
+              </select>
+            </label>
+            <label class="tool-field">
+              <span>Battery capacity (kWh)</span>
+              <input id="chg-cap" type="number" min="1" step="any" value="60" />
+            </label>
+            <label class="tool-field">
+              <span>Charger power (kW)</span>
+              <input id="chg-kw" type="number" min="0.5" step="any" value="7.4" />
+            </label>
+            <label class="tool-field">
+              <span>Current SoC (%)</span>
+              <input id="chg-start" type="number" min="0" max="100" step="any" value="20" />
+            </label>
+            <label class="tool-field">
+              <span>Target SoC (%)</span>
+              <input id="chg-end" type="number" min="0" max="100" step="any" value="80" />
+            </label>
+            <label class="tool-field">
+              <span>Charging efficiency (%)</span>
+              <input id="chg-eff" type="number" min="50" max="100" step="any" value="90" />
+            </label>
+            <label class="tool-field">
+              <span>Electricity tariff (per kWh)</span>
+              <input id="chg-tariff" type="number" min="0" step="any" value="8" />
+            </label>
+            <label class="tool-field">
+              <span>Rated WLTP / ARAI range (km)</span>
+              <input id="chg-rated" type="number" min="20" step="any" value="460" />
+            </label>
+            <label class="tool-field">
+              <span>Real-world highway / weather factor (%)</span>
+              <input id="chg-factor" type="number" min="40" max="100" step="any" value="78" />
+            </label>
+          </div>
+
+          <div class="tool-results" aria-live="polite">
+            <div class="tool-stat">
+              <span class="tool-stat-label">Estimated Charging Time</span>
+              <strong id="chg-time" class="tool-stat-value tabular">0h 0m</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Wall Energy Drawn (kWh)</span>
+              <strong id="chg-kwh" class="tool-stat-value tabular">0 kWh</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Session Cost</span>
+              <strong id="chg-cost" class="tool-stat-value tabular">0</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Est. Cost per 100 km</span>
+              <strong id="chg-per100" class="tool-stat-value tabular">0</strong>
+            </div>
+            <div class="tool-stat tool-stat--wide">
+              <span class="tool-stat-label">Real-World Range Summary</span>
+              <strong id="chg-range" class="tool-stat-value">Calculating...</strong>
+            </div>
+          </div>
+        </section>
+
+        <div class="prose" style="margin-top: 32px;">
+          <h2>How charging time and energy math work</h2>
+          <p>
+            First, find the percentage points you want to add: target SoC minus current SoC.
+            Multiply that share by your usable battery capacity in kWh to get energy stored inside
+            the pack.
+          </p>
+          <p>
+            No charger transfers 100 percent of grid power into the battery. Heat inside cables,
+            power electronics, and cooling pumps eats roughly 8 to 15 percent on AC home chargers
+            and 5 to 12 percent on DC fast chargers. Dividing battery energy added by the charging
+            efficiency gives total wall energy drawn in kWh.
+          </p>
+          <p>
+            Charging time in hours equals wall energy drawn divided by charger power in kW. Session
+            cost equals wall energy drawn times your electricity tariff. To estimate real-world
+            range, multiply the rated WLTP or ARAI range by your highway and weather factor. Cost
+            per 100 km divides the full real-world energy cost (full pack divided by efficiency
+            times tariff) by the real-world range and multiplies by 100.
+          </p>
+
+          <h2>Worked example: 60 kWh car on a 7.4 kW home wallbox</h2>
+          <p>
+            Picture a 60 kWh EV plugged into a single-phase 7.4 kW home AC charger at 20 percent
+            state of charge, set to stop at 80 percent. You are adding 60 percent of the pack, which
+            equals 36 kWh inside the battery.
+          </p>
+          <p>
+            At 90 percent charging efficiency, the wallbox pulls 40 kWh from the meter. Dividing 40
+            kWh by 7.4 kW gives 5.41 hours, or roughly 5 hours and 24 minutes. With home power at
+            Rs 8 per kWh, the session costs Rs 320.
+          </p>
+          <p>
+            Suppose the car carries a rated range of 460 km. At a 78 percent real-world factor for
+            steady highway speeds and air conditioning, full-charge range drops to about 359 km.
+            The 20 to 80 percent window you just added covers roughly 215 km. Charging 100 percent
+            at Rs 8 per kWh (66.7 kWh from the wall) costs Rs 533, putting your energy cost around
+            Rs 149 per 100 km.
+          </p>
+
+          <h2>Why DC fast charging slows down above 80 percent</h2>
+          <p>
+            This calculator assumes constant power from start to target SoC, which is very close to
+            reality on 3.3 kW to 22 kW AC home chargers. DC fast chargers behave differently. Above
+            roughly 80 percent state of charge, the battery management system deliberately tapers
+            current to protect cells from heat and lithium plating. Going from 80 to 100 percent on
+            a DC fast charger can take almost as long as going from 10 to 80 percent.
+          </p>
+          <p>
+            Cold weather cuts both range and charging speed. Cabin heating draws power directly
+            from the battery, and cold cells accept fewer amps until preconditioned. Dropping the
+            real-world factor to 65 to 70 percent gives a safer estimate for winter highway runs.
+          </p>
+
+          <h2>Planning highway legs around realistic buffers</h2>
+          <p>
+            Most experienced EV drivers plan road trips around the 10 to 80 percent window instead
+            of running the battery down to zero. That leaves a safety margin if a highway charger
+            is busy or out of service, and it avoids the slowest part of the DC fast-charging
+            curve. On a 60 kWh car with 359 km of real-world highway range, 70 percent of the pack
+            covers about 251 km between stops.
+          </p>
+          <p>
+            Highway speed changes range faster than most drivers expect. Aerodynamic drag rises
+            with the square of speed, so cruising at 120 km/h consumes noticeably more energy per
+            kilometer than cruising at 90 km/h. Roof racks, underinflated tires, and strong
+            headwinds push consumption higher still. If your trip mixes fast expressways with
+            steep climbs, lowering the real-world factor by another 5 to 8 percentage points keeps
+            your stop plan comfortable.
+          </p>
+          <p>
+            Want to see how electricity tariffs and battery chemistry shape broader EV adoption?
+            Read our coverage of{' '}
+            <a href="/articles/solid-state-ev-battery-commercialization/">solid-state EV battery commercialization</a>,{' '}
+            <a href="/articles/clm-utility-lfp-battery-storage-economics/">LFP battery storage economics</a>,
+            and{' '}
+            <a href="/articles/in-state-power-discom-debt-smart-meters/">power distribution tariffs and smart meters</a>.
+          </p>
+
+          <h2>Frequently asked questions</h2>
+          <h3>Why does my car charge slower than the charger's sticker kW?</h3>
+          <p>
+            Charging speed is always capped by the weakest link: the wall outlet, the cable, the
+            car's onboard AC inverter, or the battery management system. An 11 kW car plugged into
+            a 22 kW AC post still draws at most 11 kW.
+          </p>
+          <h3>Is 20 to 80 percent always the best daily habit?</h3>
+          <p>
+            For NMC batteries, keeping daily charging inside 20 to 80 percent slows chemical aging.
+            For LFP packs, most automakers still advise charging to 100 percent once a week so the
+            BMS can accurately calibrate state-of-charge readings.
+          </p>
+          <h3>How does this compare to petrol running costs?</h3>
+          <p>
+            Plug your cost per km and annual mileage into our{' '}
+            <a href="/tools/ev-vs-petrol-tco-calculator/">EV vs Petrol TCO Calculator</a> to see
+            5-year ownership totals, and read our dispatch on{' '}
+            <a href="/articles/india-two-wheeler-ev-adoption/">two-wheeler EV adoption in India</a>.
+          </p>
+        </div>
+      </div>
+      <EditorialRail mode="static" />
+    </div>
+  </div>
+
+  <script>
+    function initEvChargingCalc() {
+      const curEl = document.getElementById('chg-cur') as HTMLSelectElement | null;
+      const ids = [
+        'chg-cap',
+        'chg-kw',
+        'chg-start',
+        'chg-end',
+        'chg-eff',
+        'chg-tariff',
+        'chg-rated',
+        'chg-factor',
+      ];
+      const els = ids.map((id) => document.getElementById(id) as HTMLInputElement | null);
+      if (!curEl || els.some((el) => !el)) return;
+
+      const timeEl = document.getElementById('chg-time')!;
+      const kwhEl = document.getElementById('chg-kwh')!;
+      const costEl = document.getElementById('chg-cost')!;
+      const per100El = document.getElementById('chg-per100')!;
+      const rangeEl = document.getElementById('chg-range')!;
+
+      const fmtMoney = (n: number, currency: string) =>
+        new Intl.NumberFormat(currency === 'INR' ? 'en-IN' : 'en-US', {
+          style: 'currency',
+          currency,
+          maximumFractionDigits: n < 10 ? 2 : 0,
+        }).format(n);
+
+      const applyDefaults = () => {
+        if (curEl.value === 'USD') {
+          els[5]!.value = '0.16';
+        } else {
+          els[5]!.value = '8';
+        }
+        update();
+      };
+
+      const update = () => {
+        const currency = curEl.value;
+        const cap = Math.max(0, Number(els[0]!.value) || 0);
+        const kw = Math.max(0.1, Number(els[1]!.value) || 0.1);
+        const startSoc = Math.min(100, Math.max(0, Number(els[2]!.value) || 0));
+        const endSoc = Math.min(100, Math.max(0, Number(els[3]!.value) || 0));
+        const eff = Math.min(100, Math.max(10, Number(els[4]!.value) || 90)) / 100;
+        const tariff = Math.max(0, Number(els[5]!.value) || 0);
+        const ratedKm = Math.max(0, Number(els[6]!.value) || 0);
+        const factor = Math.min(100, Math.max(10, Number(els[7]!.value) || 78)) / 100;
+
+        const deltaPct = Math.max(0, endSoc - startSoc) / 100;
+        const batteryAddedKwh = cap * deltaPct;
+        const wallKwh = batteryAddedKwh / eff;
+        const hours = wallKwh / kw;
+        const totalMins = Math.round(hours * 60);
+        const h = Math.floor(totalMins / 60);
+        const m = totalMins % 60;
+
+        const sessionCost = wallKwh * tariff;
+        const realFullRange = ratedKm * factor;
+        const addedRange = realFullRange * deltaPct;
+        const fullWallCost = (cap / eff) * tariff;
+        const costPer100 = realFullRange > 0 ? (fullWallCost / realFullRange) * 100 : 0;
+
+        timeEl.textContent = `${h}h ${m}m`;
+        kwhEl.textContent = `${wallKwh.toFixed(1)} kWh`;
+        costEl.textContent = fmtMoney(sessionCost, currency);
+        per100El.textContent = fmtMoney(costPer100, currency);
+
+        if (endSoc <= startSoc) {
+          rangeEl.textContent = `Target SoC must exceed current SoC to add charge. Full real-world range: ${Math.round(realFullRange)} km.`;
+        } else {
+          rangeEl.textContent = `Full real-world range: ${Math.round(realFullRange)} km (vs ${Math.round(ratedKm)} km rated). This session adds ~${Math.round(addedRange)} km (${batteryAddedKwh.toFixed(1)} kWh stored).`;
+        }
+      };
+
+      curEl.addEventListener('change', applyDefaults);
+      els.forEach((el) => el!.addEventListener('input', update));
+      update();
+    }
+    document.addEventListener('astro:page-load', initEvChargingCalc);
+  </script>
+</BaseLayout>

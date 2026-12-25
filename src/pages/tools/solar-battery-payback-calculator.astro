@@ -1,0 +1,255 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import EditorialRail from '../../components/EditorialRail.astro';
+---
+
+<BaseLayout
+  title="Solar & Battery Payback Calculator | Aerosigil"
+  description="Interactive rooftop solar and battery storage calculator estimating annual kWh output, bill offset, simple payback years, and 25-year net savings."
+  keywords={['solar payback calculator', 'battery storage ROI', 'rooftop solar savings', 'kWh generation estimator', 'solar net savings']}
+>
+  <div class="container static-page">
+    <div class="static-layout">
+      <div class="static-main">
+        <span class="kicker">Interactive Tool / Climate &amp; Energy</span>
+        <h1>Solar &amp; Battery Payback Calculator</h1>
+        <p>
+          Rooftop solar panels have fallen sharply in price over the past decade, while pairing
+          them with lithium-iron-phosphate (LFP) batteries shifts economics depending on evening
+          grid tariffs and net-metering rules. Adjust system size, local sun hours, and hardware
+          costs below to estimate annual output, payback years, and 25-year savings.
+        </p>
+
+        <section class="tool-panel" aria-label="Solar and battery payback calculator">
+          <div class="tool-grid">
+            <label class="tool-field">
+              <span>Solar array size (kW)</span>
+              <input id="sol-kw" type="number" min="1" max="100" step="any" value="6" />
+            </label>
+            <label class="tool-field">
+              <span>Peak sun hours / day</span>
+              <input id="sol-sun" type="number" min="2" max="8" step="any" value="4.8" />
+            </label>
+            <label class="tool-field">
+              <span>Electricity tariff ($ / kWh)</span>
+              <input id="sol-rate" type="number" min="0.05" max="0.8" step="any" value="0.16" />
+            </label>
+            <label class="tool-field">
+              <span>Installed solar cost ($)</span>
+              <input id="sol-capex" type="number" min="1000" step="any" value="9500" />
+            </label>
+            <label class="tool-field">
+              <span>Battery storage cost ($, 0 for none)</span>
+              <input id="sol-batt" type="number" min="0" step="any" value="4500" />
+            </label>
+            <label class="tool-field">
+              <span>Annual tariff inflation (%)</span>
+              <input id="sol-esc" type="number" min="0" max="10" step="any" value="3" />
+            </label>
+          </div>
+
+          <div class="tool-results" aria-live="polite">
+            <div class="tool-stat">
+              <span class="tool-stat-label">Annual Generation (net 82% PR)</span>
+              <strong id="sol-kwh" class="tool-stat-value tabular">0 kWh</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Year 1 Bill Offset</span>
+              <strong id="sol-yr1" class="tool-stat-value tabular">$0</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Simple Payback Period</span>
+              <strong id="sol-payback" class="tool-stat-value tabular">0 yrs</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">25-Year Net Savings</span>
+              <strong id="sol-net25" class="tool-stat-value tabular">$0</strong>
+            </div>
+          </div>
+        </section>
+
+        <div class="prose" style="margin-top: 32px;">
+          <h2>How the math works</h2>
+          <p>
+            A roof array rarely hits its label rating in real life. Heat, dust, shade, and DC
+            wiring all cut output. Inverters also lose a small share when turning direct current
+            into home power.
+          </p>
+          <p>
+            To keep things honest, the tool multiplies your array size by daily peak sun hours. It
+            then multiplies by 365 days and applies an 82 percent performance ratio. That gives your
+            net year-one kilowatt-hours.
+          </p>
+          <p>
+            Year-one bill offset equals those net kilowatt-hours times your current power rate.
+            Simple payback divides total upfront cost (solar plus battery) by year-one savings. For
+            the 25-year figure, each new year trims panel output by 0.5 percent for aging. At the
+            same time, your power rate rises by your annual inflation input. The tool adds up all
+            25 years of savings and subtracts the upfront cost.
+          </p>
+
+          <h2>Worked example using the default values</h2>
+          <p>
+            Start with a 6 kW roof array in a spot with 4.8 peak sun hours a day. The grid rate is
+            $0.16 per kWh. The solar gear costs $9,500 installed, and the battery adds $4,500. Total
+            upfront spend is $14,000.
+          </p>
+          <p>
+            First, multiply 6 by 4.8 by 365 by 0.82. You get 8,620 kWh in year one. At $0.16 per
+            kWh, that cuts $1,379 off your power bill in the first year. Divide $14,000 by $1,379
+            and simple payback lands at 10.2 years.
+          </p>
+          <p>
+            Over 25 years, power rates climb 3 percent a year while panels fade 0.5 percent a year.
+            Total gross bill savings reach $47,018. Subtract the $14,000 upfront price and your net
+            savings hit $33,018. Drop the battery to zero and simple payback falls to 6.9 years.
+          </p>
+
+          <h2>When batteries help and when they do not</h2>
+          <p>
+            Local billing rules decide whether a battery makes sense. In places with full 1-to-1
+            net metering, the utility credits every spare midday unit at the full retail price. The
+            grid acts like a free battery. Adding a home pack only adds years to your payback.
+          </p>
+          <p>
+            The story flips under time-of-use rates or low export credits. Some utilities pay a
+            tiny wholesale rate at noon, then charge high peak rates after sunset. A battery stores
+            cheap noon power and feeds your house at night. It also keeps fridges, lights, and
+            Wi-Fi running when the grid goes down.
+          </p>
+
+          <h2>What these numbers leave out</h2>
+          <p>
+            Keep in mind this model is a fast baseline, not a binding quote. Real homes face extra
+            items that shift the true return:
+          </p>
+          <ul>
+            <li>
+              <strong>Tax credits and rebates:</strong> Direct grants or tax breaks lower your
+              upfront bill and speed up payback right away.
+            </li>
+            <li>
+              <strong>Inverter and battery swaps:</strong> Most panels last 25 years or more. String
+              inverters and battery packs often need a swap around year 10 to 15.
+            </li>
+            <li>
+              <strong>Loan interest:</strong> Paying cash avoids finance fees. A solar loan adds
+              interest costs that eat into net savings.
+            </li>
+            <li>
+              <strong>Roof shade and weather:</strong> Tall trees, snow cover, or thick smoke can
+              push real output below the 82 percent factor.
+            </li>
+            <li>
+              <strong>Fixed monthly meter fees:</strong> Even a zero-usage month still carries a
+              grid hookup charge that panels cannot erase.
+            </li>
+          </ul>
+          <p>
+            Home energy choices often overlap with car bills too. If you plan to charge an electric
+            car from your roof, check our{' '}
+            <a href="/tools/ev-vs-petrol-tco-calculator/">EV vs petrol cost calculator</a>{' '}
+            next.
+          </p>
+
+          <h2>Frequently asked questions</h2>
+          <h3>What is a peak sun hour?</h3>
+          <p>
+            A peak sun hour is different from a sunny hour on the clock. It equals one hour of
+            strong sunlight delivering 1,000 watts per square meter. A bright winter day may last
+            nine hours yet yield only three or four peak sun hours.
+          </p>
+          <h3>How should I choose my array size?</h3>
+          <p>
+            Pull your last twelve monthly power bills and add up the kilowatt-hours you used.
+            Divide that yearly total by your local peak sun hours times 365 times 0.82. That rough
+            number shows the array size that covers most of your yearly load. Leave room on your
+            roof for future needs like a heat pump or electric car charger.
+          </p>
+          <h3>Does panel direction change the payback?</h3>
+          <p>
+            Yes. Panels aimed toward the equator get the highest yearly yield. East or west roofs
+            make less power at noon yet still produce solid morning or late-day power. In places
+            with high evening rates, west-facing panels can actually match your peak usage better.
+          </p>
+          <h3>Why does simple payback ignore tariff inflation?</h3>
+          <p>
+            Simple payback gives a quick gut check using today's power rate. It divides cost by
+            year-one savings so you can compare two quotes fast. If power rates jump each year,
+            your true cash break-even arrives sooner than the simple number shows.
+          </p>
+          <h3>Does every solar buyer need a battery?</h3>
+          <p>
+            No. Grid-tied panels alone cut your bill in half on most homes. Buy a battery only if
+            your power company charges steep evening rates, pays very little for exports, or has
+            frequent blackouts.
+          </p>
+          <h3>How accurate is the 0.5 percent aging rate?</h3>
+          <p>
+            Standard modern panels lose between 0.3 and 0.6 percent of output each year. Half a
+            percent sits right in the middle of most factory warranties.
+          </p>
+
+          <h2>Related reporting</h2>
+          <p>
+            Read our coverage of{' '}
+            <a href="/articles/india-solar-grid-storage-transition/">India's solar and grid storage transition</a>,{' '}
+            <a href="/articles/perovskite-silicon-tandem-solar-cells/">perovskite-silicon tandem solar cells</a>,
+            and <a href="/articles/ai-grid-scale-battery-dispatch-software/">grid-scale battery dispatch software</a>.
+          </p>
+        </div>
+      </div>
+      <EditorialRail mode="static" />
+    </div>
+  </div>
+
+  <script>
+    function initSolarCalc() {
+      const ids = ['sol-kw', 'sol-sun', 'sol-rate', 'sol-capex', 'sol-batt', 'sol-esc'];
+      const els = ids.map((id) => document.getElementById(id) as HTMLInputElement | null);
+      if (els.some((el) => !el)) return;
+
+      const kwhEl = document.getElementById('sol-kwh')!;
+      const yr1El = document.getElementById('sol-yr1')!;
+      const payEl = document.getElementById('sol-payback')!;
+      const netEl = document.getElementById('sol-net25')!;
+
+      const fmt = (n: number) =>
+        new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(n);
+
+      const update = () => {
+        const kw = Math.max(0.5, Number(els[0]!.value) || 0);
+        const sun = Math.max(1, Number(els[1]!.value) || 0);
+        const rate = Math.max(0.01, Number(els[2]!.value) || 0);
+        const capex = Math.max(0, Number(els[3]!.value) || 0);
+        const batt = Math.max(0, Number(els[4]!.value) || 0);
+        const esc = Math.max(0, Number(els[5]!.value) || 0) / 100;
+
+        const totalCost = capex + batt;
+        const yr1Kwh = kw * sun * 365 * 0.82;
+        const yr1Save = yr1Kwh * rate;
+
+        let cumSave = 0;
+        let paybackYear = 0;
+        for (let y = 1; y <= 25; y++) {
+          const annualKwh = yr1Kwh * Math.pow(0.995, y - 1);
+          const annualRate = rate * Math.pow(1 + esc, y - 1);
+          cumSave += annualKwh * annualRate;
+          if (paybackYear === 0 && cumSave >= totalCost) {
+            paybackYear = y;
+          }
+        }
+
+        const simplePayback = yr1Save > 0 ? totalCost / yr1Save : 0;
+        kwhEl.textContent = `${Math.round(yr1Kwh).toLocaleString()} kWh`;
+        yr1El.textContent = fmt(yr1Save);
+        payEl.textContent = `${simplePayback.toFixed(1)} yrs`;
+        netEl.textContent = fmt(cumSave - totalCost);
+      };
+
+      els.forEach((el) => el!.addEventListener('input', update));
+      update();
+    }
+    document.addEventListener('astro:page-load', initSolarCalc);
+  </script>
+</BaseLayout>

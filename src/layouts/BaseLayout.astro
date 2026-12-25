@@ -44,7 +44,11 @@ const {
 
 const keywordsStr = Array.isArray(keywords) ? keywords.filter(Boolean).join(', ') : keywords;
 const siteUrl = Astro.site?.toString().replace(/\/$/, '') ?? 'https://aerosigil.com';
-const canonicalUrl = new URL(Astro.url.pathname, siteUrl).toString();
+const rawPath = Astro.url.pathname;
+const isFilePath = /\.[a-z0-9]+$/i.test(rawPath);
+const normalizedPath =
+  rawPath === '/' || isFilePath || rawPath.endsWith('/') ? rawPath : `${rawPath}/`;
+const canonicalUrl = new URL(normalizedPath, siteUrl).toString();
 const ogImageUrl = image.startsWith('http') ? image : new URL(image, siteUrl).toString();
 const gscVerification = import.meta.env.PUBLIC_GSC_VERIFICATION;
 
@@ -69,7 +73,6 @@ const orgJsonLd = {
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     {gscVerification && <meta name="google-site-verification" content={gscVerification} />}
-    <!-- <meta name="google-site-verification" content="PASTE_YOUR_GSC_CODE_HERE" /> -->
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="keywords" content={keywordsStr} />
@@ -101,13 +104,21 @@ const orgJsonLd = {
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImageUrl} />
 
-    <!-- Google Fonts: Newsreader, Source Sans 3, IBM Plex Mono -->
+    <!-- Google Fonts: Newsreader, Source Sans 3, IBM Plex Mono (non-blocking) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
+      rel="preload"
+      as="style"
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600;6..72,700&family=Source+Sans+3:wght@400;500;600&display=swap"
-      rel="stylesheet"
+      onload="this.onload=null;this.rel='stylesheet'"
     />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600;6..72,700&family=Source+Sans+3:wght@400;500;600&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
 
     <script type="application/ld+json" set:html={JSON.stringify(orgJsonLd)} />
     <ClientRouter />

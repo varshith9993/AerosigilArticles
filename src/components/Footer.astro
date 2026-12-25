@@ -24,7 +24,7 @@ import Logo from './Logo.astro';
         <h2 class="footer-heading">Sections</h2>
         <ul class="footer-links footer-links--two-col">
           {CATEGORY_LIST.map((cat) => (
-            <li><a href={`/category/${cat.slug}`}>{cat.label}</a></li>
+            <li><a href={`/category/${cat.slug}/`}>{cat.label}</a></li>
           ))}
         </ul>
       </div>
@@ -32,11 +32,12 @@ import Logo from './Logo.astro';
       <div class="footer-col">
         <h2 class="footer-heading">Publication</h2>
         <ul class="footer-links">
-          <li><a href="/about">About</a></li>
-          <li><a href="/contact">Contact</a></li>
-          <li><a href="/editorial-policy">Editorial Policy</a></li>
-          <li><a href="/search">Search Archive</a></li>
-          <li><a href="/sitemap">HTML Sitemap</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/editorial-policy/">Editorial Policy</a></li>
+          <li><a href="/search/">Search Archive</a></li>
+          <li><a href="/tools/">Research Tools</a></li>
+          <li><a href="/sitemap/">HTML Sitemap</a></li>
           <li><a href="/rss.xml">RSS Feed</a></li>
         </ul>
       </div>
@@ -44,12 +45,12 @@ import Logo from './Logo.astro';
       <div class="footer-col">
         <h2 class="footer-heading">Legal &amp; Compliance</h2>
         <ul class="footer-links">
-          <li><a href="/privacy-policy">Privacy Policy</a></li>
-          <li><a href="/cookie-policy">Cookie Policy</a></li>
-          <li><a href="/terms">Terms &amp; Conditions</a></li>
-          <li><a href="/advertising-disclosure">Advertising Disclosure</a></li>
-          <li><a href="/disclaimer">Disclaimer</a></li>
-          <li><a href="/dmca">DMCA</a></li>
+          <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          <li><a href="/cookie-policy/">Cookie Policy</a></li>
+          <li><a href="/terms/">Terms &amp; Conditions</a></li>
+          <li><a href="/advertising-disclosure/">Advertising Disclosure</a></li>
+          <li><a href="/disclaimer/">Disclaimer</a></li>
+          <li><a href="/dmca/">DMCA</a></li>
           <li><a href="/ads.txt">ads.txt</a></li>
         </ul>
       </div>
@@ -158,6 +159,17 @@ import Logo from './Logo.astro';
   @media (max-width: 900px) {
     .footer-top {
       grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footer-links {
+      gap: 2px;
+    }
+
+    .footer-links a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      font-size: 16px;
     }
   }
 

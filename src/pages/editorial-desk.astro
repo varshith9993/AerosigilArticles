@@ -76,14 +76,14 @@ const profileJsonLd = {
             </p>
             <p style="margin-bottom: 0;">
               For corrections, source documentation, or editorial inquiries, visit the{' '}
-              <a href="/contact" style="color: var(--accent-crimson); text-decoration: underline;">
+              <a href="/contact/" style="color: var(--accent-crimson); text-decoration: underline;">
                 Contact page
               </a>. See also our{' '}
-              <a href="/editorial-policy" style="color: var(--accent-crimson); text-decoration: underline;">
+              <a href="/editorial-policy/" style="color: var(--accent-crimson); text-decoration: underline;">
                 Editorial Policy
               </a>{' '}
               and{' '}
-              <a href="/about" style="color: var(--accent-crimson); text-decoration: underline;">
+              <a href="/about/" style="color: var(--accent-crimson); text-decoration: underline;">
                 About Aerosigil
               </a>.
             </p>
@@ -106,14 +106,14 @@ const profileJsonLd = {
             <section class="author-section">
               <div class="section-header" style="margin-bottom: 12px;">
                 <h3 class="section-title" style="margin: 0; font-size: 20px;">
-                  <a href={`/category/${group.slug}`}>{group.label}</a>
+                  <a href={`/category/${group.slug}/`}>{group.label}</a>
                 </h3>
                 <span class="meta-line">{group.articles.length} articles</span>
               </div>
               <ul class="author-article-list">
                 {group.articles.map((article) => (
                   <li>
-                    <a href={`/articles/${article.slug}`} class="author-article-link">
+                    <a href={`/articles/${article.slug}/`} class="author-article-link">
                       {article.data.title}
                     </a>
                     <span class="meta-line">

@@ -1,0 +1,161 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import EditorialRail from '../../components/EditorialRail.astro';
+
+const tools = [
+  {
+    href: '/tools/ai-inference-cost-calculator/',
+    kicker: 'AI & Compute',
+    title: 'AI Inference Cost Calculator',
+    desc: 'Compare monthly API token spend, reasoning-token multipliers, prompt caching discounts, and self-hosted GPU cluster breakeven volume.',
+  },
+  {
+    href: '/tools/india-sip-inflation-calculator/',
+    kicker: 'India & Markets',
+    title: 'India SIP & Inflation Calculator',
+    desc: 'Project nominal corpus alongside inflation-adjusted purchasing power, annual step-up contributions, and estimated Indian equity LTCG tax.',
+  },
+  {
+    href: '/tools/tariff-landed-cost-simulator/',
+    kicker: 'Trade & Supply Chains',
+    title: 'Tariff & Landed Cost Simulator',
+    desc: 'Break down factory FOB price, ocean freight, marine insurance, customs duty, GST/VAT, and retail pass-through margins per unit.',
+  },
+  {
+    href: '/tools/solar-battery-payback-calculator/',
+    kicker: 'Climate & Energy',
+    title: 'Solar & Battery Payback Calculator',
+    desc: 'Estimate annual rooftop generation, electricity bill offset, simple payback period, and 25-year net savings with or without storage.',
+  },
+  {
+    href: '/tools/ev-vs-petrol-tco-calculator/',
+    kicker: 'Mobility & Energy',
+    title: 'EV vs Petrol TCO Calculator',
+    desc: 'Compare 5-year electric and petrol/hybrid ownership costs across purchase price, energy bills, maintenance, net savings, and breakeven year.',
+  },
+  {
+    href: '/tools/india-income-tax-regime-calculator/',
+    kicker: 'India & Personal Finance',
+    title: 'India Income Tax Regime Calculator',
+    desc: 'Compare FY 2026-27 New and Old tax regimes with standard deductions, 80C, 80D, HRA, home loan interest, Section 87A rebate, and 4% cess.',
+  },
+  {
+    href: '/tools/home-loan-emi-prepayment-calculator/',
+    kicker: 'Markets & Personal Finance',
+    title: 'Home Loan EMI & Prepayment Calculator',
+    desc: 'Calculate monthly EMI, total interest, interest saved, and months shaved off your mortgage with an annual extra principal prepayment.',
+  },
+  {
+    href: '/tools/cloud-gpu-power-pue-calculator/',
+    kicker: 'AI & Infrastructure',
+    title: 'Cloud GPU Power & PUE Calculator',
+    desc: 'Estimate IT megawatts, total facility load, monthly MWh, and annual electricity bills for GPU clusters using TDP, overhead, PUE, and tariffs.',
+  },
+  {
+    href: '/tools/currency-ppp-salary-converter/',
+    kicker: 'Global Economics',
+    title: 'Currency PPP Salary Converter',
+    desc: 'Convert gross annual salary across India, US, UK, Japan, Germany, and Singapore using illustrative PPP factors alongside nominal FX rates.',
+  },
+  {
+    href: '/tools/ev-charging-range-calculator/',
+    kicker: 'Mobility & Energy',
+    title: 'EV Charging Time & Range Calculator',
+    desc: 'Estimate charging duration, wall energy drawn, session cost, cost per 100 km, and real-world highway range from battery size and charger kW.',
+  },
+];
+---
+
+<BaseLayout
+  title="Research Tools & Interactive Calculators — Aerosigil"
+  description="Interactive browser-based calculators for AI inference costs, India SIP inflation modeling, tariff landed costs, and solar battery payback built by Aerosigil."
+  keywords={['Aerosigil tools', 'AI inference cost calculator', 'India SIP inflation calculator', 'tariff landed cost simulator', 'solar payback calculator']}
+>
+  <div class="container static-page">
+    <div class="static-layout">
+      <div class="static-main">
+        <span class="kicker">Research Desk</span>
+        <h1>Research Tools &amp; Calculators</h1>
+        <p>
+          Reporting on technology, public finance, trade tariffs, and energy infrastructure often
+          comes down to arithmetic that static charts hide. Every tool below runs directly in your
+          browser with no account, no email gate, and no server storage of your inputs.
+        </p>
+
+        <div class="tools-directory-grid">
+          {tools.map((tool) => (
+            <article class="tool-dir-card">
+              <span class="kicker">{tool.kicker}</span>
+              <h2 class="tool-dir-title">
+                <a href={tool.href}>{tool.title}</a>
+              </h2>
+              <p class="tool-dir-desc">{tool.desc}</p>
+              <a href={tool.href} class="article-tool-link">Open calculator &rarr;</a>
+            </article>
+          ))}
+        </div>
+
+        <section class="prose" style="margin-top: 32px;">
+          <h2>How these models are built</h2>
+          <p>
+            Each calculator uses transparent textbook formulas documented directly beneath the
+            widget, including worked numerical examples and explicit caveats about what real-world
+            contracts leave out. You can adjust every parameter in real time and compare scenarios
+            side by side before citing figures in memos, budgets, or research notes.
+          </p>
+          <p>
+            Because these tools are built for education and journalism, their outputs should be
+            treated as planning estimates rather than binding quotes, tax filings, or investment
+            advice. See our <a href="/editorial-policy/">Editorial Policy</a> and{' '}
+            <a href="/disclaimer/">Disclaimer</a> for full scope notes.
+          </p>
+        </section>
+      </div>
+      <EditorialRail mode="static" />
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .tools-directory-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 24px 0 12px;
+  }
+
+  .tool-dir-card {
+    padding: 20px 24px;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--rule-hairline);
+    border-top: 2px solid var(--rule-strong);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .tool-dir-title {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: 22px;
+    line-height: 1.25;
+  }
+
+  .tool-dir-title a:hover {
+    color: var(--accent-crimson);
+  }
+
+  .tool-dir-desc {
+    margin: 0 0 6px;
+    font-size: 15px;
+    line-height: 1.55;
+    color: var(--ink-secondary);
+    flex: 1;
+  }
+
+  @media (max-width: 680px) {
+    .tools-directory-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

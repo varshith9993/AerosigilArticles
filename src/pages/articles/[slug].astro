@@ -18,11 +18,48 @@ export async function getStaticPaths() {
 }
 
 const { article } = Astro.props;
-const { Content } = await render(article);
+const { Content, headings } = await render(article);
 
 const layoutStyle = article.data.layoutStyle ?? 'feature';
 const videoPlacement = article.data.videoPlacement ?? 'mid';
 const keyPoints = article.data.keyPoints ?? [];
+const sources = article.data.sources ?? [];
+const tocHeadings = headings.filter((h) => h.depth === 2);
+const isYmyl =
+  article.data.category === 'health-medicine' || article.data.category === 'business';
+const toolCalloutMap: Record<string, { href: string; label: string; desc: string }> = {
+  'ai-tech': {
+    href: '/tools/ai-inference-cost-calculator/',
+    label: 'AI Inference Cost Calculator',
+    desc: 'Model token pricing, reasoning multipliers, prompt caching savings, and self-hosted GPU breakeven.',
+  },
+  business: {
+    href: '/tools/india-sip-inflation-calculator/',
+    label: 'India SIP & Inflation Calculator',
+    desc: 'Compare nominal SIP corpus against inflation-adjusted purchasing power, step-ups, and LTCG tax.',
+  },
+  world: {
+    href: '/tools/tariff-landed-cost-simulator/',
+    label: 'Tariff & Landed Cost Simulator',
+    desc: 'Estimate FOB value, ocean freight, insurance, customs duty, GST/VAT, and retail price pass-through.',
+  },
+  'current-affairs': {
+    href: '/tools/tariff-landed-cost-simulator/',
+    label: 'Tariff & Landed Cost Simulator',
+    desc: 'Calculate how import tariffs, freight swings, and border taxes change landed unit costs.',
+  },
+  'climate-energy': {
+    href: '/tools/solar-battery-payback-calculator/',
+    label: 'Solar & Battery Payback Calculator',
+    desc: 'Estimate annual generation, bill offset, simple payback years, and 25-year net savings.',
+  },
+  india: {
+    href: '/tools/india-sip-inflation-calculator/',
+    label: 'India SIP & Inflation Calculator',
+    desc: 'Test monthly SIP compounding, step-up rates, inflation drag, and capital gains impact.',
+  },
+};
+const toolCallout = toolCalloutMap[article.data.category];
 
 const wordCount = (article.body ?? '')
   .replace(/```[\s\S]*?```/g, ' ')
@@ -44,8 +81,9 @@ const otherArticles = allArticles.filter(
 );
 const relatedArticles = [...sameCategory, ...otherArticles].slice(0, 3);
 
+const toWebp = (p: string) => p.replace(/\.jpe?g$/i, '.webp');
 const siteUrl = Astro.site?.toString().replace(/\/$/, '') ?? 'https://aerosigil.com';
-const articleUrl = `${siteUrl}/articles/${article.slug}`;
+const articleUrl = `${siteUrl}/articles/${article.slug}/`;
 const categoryLabel = getCategoryLabel(article.data.category);
 const heroImageAbs = article.data.heroImage.startsWith('http')
   ? article.data.heroImage
@@ -98,7 +136,7 @@ const breadcrumbJsonLd = {
       '@type': 'ListItem',
       position: 2,
       name: categoryLabel,
-      item: `${siteUrl}/category/${article.data.category}`,
+      item: `${siteUrl}/category/${article.data.category}/`,
     },
     {
       '@type': 'ListItem',
@@ -124,15 +162,23 @@ const breadcrumbJsonLd = {
   activeCategory={article.data.category}
 >
   <Fragment slot="head">
+    <link
+      rel="preload"
+      as="image"
+      href={toWebp(article.data.heroImage)}
+      type="image/webp"
+      fetchpriority="high"
+    />
     <script type="application/ld+json" set:html={JSON.stringify(newsArticleJsonLd)} />
     <script type="application/ld+json" set:html={JSON.stringify(breadcrumbJsonLd)} />
   </Fragment>
 
+  <div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
   <article class={`container article-wrap article-wrap--${layoutStyle}`}>
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <a href="/">Home</a>
       <span aria-hidden="true">/</span>
-      <a href={`/category/${article.data.category}`}>{categoryLabel}</a>
+      <a href={`/category/${article.data.category}/`}>{categoryLabel}</a>
       <span aria-hidden="true">/</span>
       <span aria-current="page">{article.data.title}</span>
     </nav>
@@ -140,7 +186,7 @@ const breadcrumbJsonLd = {
     <div class="article-layout">
       <div class="article-main">
         <header class="article-header">
-          <a href={`/category/${article.data.category}`} class="kicker">
+          <a href={`/category/${article.data.category}/`} class="kicker">
             {categoryLabel}
           </a>
           <h1 class="article-title">{article.data.title}</h1>
@@ -148,7 +194,7 @@ const breadcrumbJsonLd = {
 
           <div class="article-byline-bar">
             <span class="article-byline-author">
-              By <a href="/editorial-desk" style="color: inherit; text-decoration: underline; text-underline-offset: 3px;">Aerosigil Editorial Desk</a>
+              By <a href="/editorial-desk/" style="color: inherit; text-decoration: underline; text-underline-offset: 3px;">Aerosigil Editorial Desk</a>
             </span>
             <span class="meta-sep" aria-hidden="true">/</span>
             <time datetime={article.data.pubDate.toISOString()}>
@@ -160,14 +206,19 @@ const breadcrumbJsonLd = {
         </header>
 
         <figure class="article-figure">
-          <img
-            src={article.data.heroImage}
-            alt={article.data.heroAlt}
-            class="article-hero-img"
-            loading="eager"
-            fetchpriority="high"
-            decoding="async"
-          />
+          <picture>
+            <source srcset={toWebp(article.data.heroImage)} type="image/webp" />
+            <img
+              src={article.data.heroImage}
+              alt={article.data.heroAlt}
+              class="article-hero-img"
+              width="1280"
+              height="720"
+              loading="eager"
+              fetchpriority="high"
+              decoding="async"
+            />
+          </picture>
           <figcaption class="article-figcaption">
             <span>{article.data.heroCaption}</span>
             <span class="article-credit">Credit: {article.data.heroCredit}</span>
@@ -192,9 +243,41 @@ const breadcrumbJsonLd = {
           </aside>
         )}
 
+        {isYmyl && (
+          <aside class="ymyl-note" aria-label="Editorial disclaimer">
+            <strong>Editorial note:</strong> This dispatch provides informational reporting and analysis only; it is not{' '}
+            {article.data.category === 'health-medicine' ? 'medical advice or diagnosis' : 'financial or investment advice'}. See our{' '}
+            <a href="/editorial-policy/">Editorial Policy</a> and <a href="/disclaimer/">Disclaimer</a>.
+          </aside>
+        )}
+
+        {tocHeadings.length >= 2 && (
+          <nav class="article-toc" aria-label="In this article">
+            <div class="article-toc-title">In this dispatch</div>
+            <ol class="article-toc-list">
+              {tocHeadings.map((h) => (
+                <li>
+                  <a href={`#${h.slug}`}>{h.text}</a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+        )}
+
         <div class="prose">
           <Content />
         </div>
+
+        {toolCallout && (
+          <aside class="article-tool-callout" aria-label="Interactive research tool">
+            <span class="kicker">Interactive Tool</span>
+            <h2 class="article-tool-title">
+              <a href={toolCallout.href}>{toolCallout.label}</a>
+            </h2>
+            <p class="article-tool-desc">{toolCallout.desc}</p>
+            <a href={toolCallout.href} class="article-tool-link">Open calculator &rarr;</a>
+          </aside>
+        )}
 
         {videoPlacement === 'mid' && (
           <div class="article-video-mid">
@@ -208,7 +291,7 @@ const breadcrumbJsonLd = {
         {article.data.tags.length > 0 && (
           <div class="article-tags" aria-label="Topics">
             {article.data.tags.map((tag) => (
-              <a href={`/search?q=${encodeURIComponent(tag)}`} class="tag-item">
+              <a href={`/search/?q=${encodeURIComponent(tag)}`} class="tag-item">
                 {tag}
               </a>
             ))}
@@ -222,19 +305,34 @@ const breadcrumbJsonLd = {
           />
         )}
 
+        {sources.length > 0 && (
+          <section class="sources-box" aria-label="Primary sources and references">
+            <h2 class="sources-title">Primary Sources &amp; Official References</h2>
+            <ol class="sources-list">
+              {sources.map((src) => (
+                <li>
+                  <a href={src.url} target="_blank" rel="noopener noreferrer">
+                    {src.label}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </section>
+        )}
+
         <aside class="author-box" aria-label="About the editorial desk">
           <div class="author-box-label">Editorial Desk</div>
           <h2 class="author-box-name">
-            <a href="/editorial-desk" style="color: inherit;">Aerosigil Editorial Desk</a>
+            <a href="/editorial-desk/" style="color: inherit;">Aerosigil Editorial Desk</a>
           </h2>
           <p class="author-box-bio">
             Aerosigil reports on current affairs, Indian policy, world geopolitics, markets,
             technology, climate, science, health, and culture. Browse{' '}
-            <a href="/editorial-desk" style="color: var(--accent-crimson); text-decoration: underline;">
+            <a href="/editorial-desk/" style="color: var(--accent-crimson); text-decoration: underline;">
               the complete dispatch archive
             </a>{' '}
             or reach the editorial desk via our{' '}
-            <a href="/contact" style="color: var(--accent-crimson); text-decoration: underline;">
+            <a href="/contact/" style="color: var(--accent-crimson); text-decoration: underline;">
               Contact page
             </a>.
           </p>
@@ -256,14 +354,19 @@ const breadcrumbJsonLd = {
         <div class="related-grid">
           {relatedArticles.map((rel) => (
             <article>
-              <a href={`/articles/${rel.slug}`} class="story-link">
-                <img
-                  src={rel.data.heroImage}
-                  alt={rel.data.heroAlt}
-                  class="story-thumb"
-                  loading="lazy"
-                  decoding="async"
-                />
+              <a href={`/articles/${rel.slug}/`} class="story-link">
+                <picture>
+                  <source srcset={toWebp(rel.data.heroImage)} type="image/webp" />
+                  <img
+                    src={rel.data.heroImage}
+                    alt={rel.data.heroAlt}
+                    class="story-thumb"
+                    width="640"
+                    height="400"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
                 <div style="margin-top: 10px;">
                   <span class="kicker">{getCategoryLabel(rel.data.category)}</span>
                   <h3 class="secondary-title story-headline">{rel.data.title}</h3>
@@ -282,4 +385,22 @@ const breadcrumbJsonLd = {
       </section>
     )}
   </article>
+
+  <script>
+    function initReadingProgress() {
+      const bar = document.getElementById('reading-progress');
+      if (!bar) return;
+      const onScroll = () => {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        const pct = max > 0 ? Math.min(100, Math.max(0, (window.scrollY / max) * 100)) : 0;
+        bar.style.transform = `scaleX(${pct / 100})`;
+      };
+      onScroll();
+      window.removeEventListener('scroll', (window as unknown as { __aeroProg?: () => void }).__aeroProg as EventListener);
+      (window as unknown as { __aeroProg?: () => void }).__aeroProg = onScroll;
+      window.addEventListener('scroll', onScroll, { passive: true });
+    }
+    document.addEventListener('astro:page-load', initReadingProgress);
+  </script>
 </BaseLayout>

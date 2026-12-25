@@ -32,7 +32,9 @@ const todayLabel = new Date().toLocaleDateString('en-US', {
         <span>Edition: India &amp; Global</span>
       </div>
       <div class="utility-right">
-        <a href="/editorial-policy" class="utility-link">Editorial Policy</a>
+        <a href="/tools/" class="utility-link">Tools</a>
+        <span class="meta-sep" aria-hidden="true">|</span>
+        <a href="/editorial-policy/" class="utility-link">Editorial Policy</a>
         <span class="meta-sep" aria-hidden="true">|</span>
         <a href="/rss.xml" class="utility-link utility-rss">
           <Rss size={14} stroke-width={1.5} aria-hidden="true" />
@@ -63,7 +65,7 @@ const todayLabel = new Date().toLocaleDateString('en-US', {
         <p class="masthead-subtitle">Independent Reporting, Analysis &amp; Explainers</p>
       </div>
 
-      <a href="/search" class="masthead-search-icon" aria-label="Search articles">
+      <a href="/search/" class="masthead-search-icon" aria-label="Search articles">
         <Search size={18} stroke-width={1.5} aria-hidden="true" />
       </a>
     </div>
@@ -80,7 +82,7 @@ const todayLabel = new Date().toLocaleDateString('en-US', {
         {NEWS_CATEGORIES.map((cat) => (
           <li>
             <a
-              href={`/category/${cat.slug}`}
+              href={`/category/${cat.slug}/`}
               class:list={[
                 'nav-link',
                 { active: activeCategory === cat.slug || currentPath === `/category/${cat.slug}` },
@@ -105,7 +107,7 @@ const todayLabel = new Date().toLocaleDateString('en-US', {
             {FEATURE_CATEGORIES.map((cat) => (
               <li>
                 <a
-                  href={`/category/${cat.slug}`}
+                  href={`/category/${cat.slug}/`}
                   class:list={[
                     'nav-dropdown-link',
                     {
@@ -122,13 +124,13 @@ const todayLabel = new Date().toLocaleDateString('en-US', {
         </li>
         <li class="nav-spacer" aria-hidden="true"></li>
         <li>
-          <a href="/search" class:list={['nav-link nav-util', { active: currentPath === '/search' }]}>
+          <a href="/search/" class:list={['nav-link nav-util', { active: currentPath === '/search' }]}>
             <Search size={15} stroke-width={1.5} aria-hidden="true" />
             <span>Search</span>
           </a>
         </li>
         <li>
-          <a href="/about" class:list={['nav-link nav-util', { active: currentPath === '/about' }]}>
+          <a href="/about/" class:list={['nav-link nav-util', { active: currentPath === '/about' }]}>
             About
           </a>
         </li>
@@ -161,7 +163,7 @@ const todayLabel = new Date().toLocaleDateString('en-US', {
           {NEWS_CATEGORIES.map((cat) => (
             <li>
               <a
-                href={`/category/${cat.slug}`}
+                href={`/category/${cat.slug}/`}
                 class:list={[
                   'mobile-nav-link',
                   { active: activeCategory === cat.slug || currentPath === `/category/${cat.slug}` },
@@ -180,7 +182,7 @@ const todayLabel = new Date().toLocaleDateString('en-US', {
           {FEATURE_CATEGORIES.map((cat) => (
             <li>
               <a
-                href={`/category/${cat.slug}`}
+                href={`/category/${cat.slug}/`}
                 class:list={[
                   'mobile-nav-link',
                   { active: activeCategory === cat.slug || currentPath === `/category/${cat.slug}` },
@@ -195,10 +197,10 @@ const todayLabel = new Date().toLocaleDateString('en-US', {
 
       <div class="mobile-drawer-footer">
         <p class="mobile-nav-heading">Publication</p>
-        <a href="/search" class="mobile-nav-link">Search</a>
-        <a href="/about" class="mobile-nav-link">About</a>
-        <a href="/contact" class="mobile-nav-link">Contact</a>
-        <a href="/editorial-policy" class="mobile-nav-link">Editorial Policy</a>
+        <a href="/search/" class="mobile-nav-link">Search</a>
+        <a href="/about/" class="mobile-nav-link">About</a>
+        <a href="/contact/" class="mobile-nav-link">Contact</a>
+        <a href="/editorial-policy/" class="mobile-nav-link">Editorial Policy</a>
       </div>
     </div>
   </div>
@@ -352,7 +354,7 @@ const todayLabel = new Date().toLocaleDateString('en-US', {
 
   .masthead-bar {
     display: grid;
-    grid-template-columns: 40px minmax(0, 1fr) 40px;
+    grid-template-columns: 48px minmax(0, 1fr) 48px;
     align-items: center;
     gap: 12px;
     padding-top: 16px;
@@ -401,8 +403,8 @@ const todayLabel = new Date().toLocaleDateString('en-US', {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 36px;
-    height: 36px;
+    width: 48px;
+    height: 48px;
     border: 1px solid var(--rule-hairline);
     border-radius: var(--radius-sm);
     background-color: var(--bg-surface);
@@ -589,7 +591,9 @@ const todayLabel = new Date().toLocaleDateString('en-US', {
   }
 
   .mobile-nav-link {
-    display: block;
+    display: flex;
+    align-items: center;
+    min-height: 48px;
     padding: 10px 0;
     border-bottom: 1px solid var(--rule-hairline);
     font-size: 16px;
@@ -622,6 +626,12 @@ const todayLabel = new Date().toLocaleDateString('en-US', {
   @media (max-width: 960px) {
     .utility-right {
       display: none;
+    }
+
+    .utility-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
     }
 
     .mobile-menu-btn {

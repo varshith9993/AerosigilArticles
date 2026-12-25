@@ -1,0 +1,236 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import EditorialRail from '../../components/EditorialRail.astro';
+---
+
+<BaseLayout
+  title="Tariff & Landed Cost Simulator | Aerosigil"
+  description="Interactive trade calculator breaking down FOB price, ocean freight, marine insurance, customs duty, GST/VAT, and retail pass-through per unit."
+  keywords={['tariff landed cost calculator', 'customs duty simulator', 'CIF import cost formula', 'freight tariff calculator', 'trade pass-through']}
+>
+  <div class="container static-page">
+    <div class="static-layout">
+      <div class="static-main">
+        <span class="kicker">Interactive Tool / Trade &amp; Supply Chains</span>
+        <h1>Tariff &amp; Landed Cost Simulator</h1>
+        <p>
+          A 25 percent headline tariff rarely raises shelf prices by 25 percent, because duties are
+          assessed on wholesale customs value rather than final retail markup. At the same time,
+          freight spikes and border taxes compound on top of each other. Plug in shipment values
+          below to see the exact landed cost per unit.
+        </p>
+
+        <section class="tool-panel" aria-label="Tariff landed cost calculator">
+          <div class="tool-grid">
+            <label class="tool-field">
+              <span>Factory FOB price / unit ($)</span>
+              <input id="tf-fob" type="number" min="0.1" step="any" value="120" />
+            </label>
+            <label class="tool-field">
+              <span>Freight &amp; handling / unit ($)</span>
+              <input id="tf-freight" type="number" min="0" step="any" value="14" />
+            </label>
+            <label class="tool-field">
+              <span>Marine insurance (% of FOB)</span>
+              <input id="tf-ins" type="number" min="0" max="10" step="any" value="0.6" />
+            </label>
+            <label class="tool-field">
+              <span>Customs duty / tariff (%)</span>
+              <input id="tf-duty" type="number" min="0" max="200" step="any" value="25" />
+            </label>
+            <label class="tool-field">
+              <span>Import GST / VAT (%)</span>
+              <input id="tf-vat" type="number" min="0" max="40" step="any" value="18" />
+            </label>
+            <label class="tool-field">
+              <span>Distributor &amp; retail markup (%)</span>
+              <input id="tf-markup" type="number" min="0" max="200" step="any" value="45" />
+            </label>
+          </div>
+
+          <div class="tool-results" aria-live="polite">
+            <div class="tool-stat">
+              <span class="tool-stat-label">CIF Value (Customs Base)</span>
+              <strong id="tf-cif" class="tool-stat-value tabular">$0</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Customs Duty Paid</span>
+              <strong id="tf-duty-amt" class="tool-stat-value tabular">$0</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Total Landed Cost (incl. VAT/GST)</span>
+              <strong id="tf-landed" class="tool-stat-value tabular">$0</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Estimated Retail Shelf Price</span>
+              <strong id="tf-retail" class="tool-stat-value tabular">$0</strong>
+            </div>
+          </div>
+        </section>
+
+        <div class="prose" style="margin-top: 32px;">
+          <h2>How the landed cost formula works</h2>
+          <p>
+            Border taxes stack one on top of the other. In most countries outside the United
+            States, customs officers tax CIF value. CIF stands for Cost, Insurance, and Freight.
+            You add the factory FOB price, sea freight, and marine insurance to get the base.
+          </p>
+          <p>
+            Customs duty is a percentage of that CIF base. Next comes import GST or VAT. Tax offices
+            do not apply VAT to the factory price alone. They apply it to CIF plus the customs duty
+            you just paid. That creates a tax-on-tax effect.
+          </p>
+          <p>
+            Here is the quick chain of math. First, find CIF. Second, multiply CIF by the tariff
+            rate to get duty. Third, add duty to CIF to get the duty-paid value. Fourth, multiply
+            that sum by one plus the VAT rate to find landed cost. Last, apply the retail markup to
+            see the shelf price.
+          </p>
+
+          <h2>Worked example using the default values</h2>
+          <p>
+            Take a small home appliance leaving a factory at $120 FOB. Sea freight and port handling
+            add $14 per unit. Marine insurance at 0.6 percent of FOB adds $0.72. Together, your CIF
+            value lands at $134.72.
+          </p>
+          <p>
+            Now apply a 25 percent customs tariff to $134.72. You owe $33.68 in duty. That lifts
+            the duty-paid base to $168.40. An 18 percent import GST on $168.40 adds $30.31 more.
+            Your total landed cost reaches $198.71 before the box even leaves the port gate.
+          </p>
+          <p>
+            Notice what happened to the price jump. The factory price was $120. The landed cost is
+            $198.71, which is 65.6 percent higher. If the store applies a 45 percent markup on
+            landed cost, the shelf price hits $288.13. A 25 percent headline tariff raised the price
+            far more than 25 percent. Shipping and stacked taxes pushed the bill higher.
+          </p>
+
+          <h2>How buyers respond when tariffs jump</h2>
+          <p>
+            No importer swallows a 65 percent cost jump overnight. Some firms move final assembly
+            to a lower-tariff country. Others ask the factory to cut its FOB price by five or ten
+            percent to share the pain. Big retailers often eat part of the hit on popular items
+            while raising tags on slow-moving parts.
+          </p>
+          <p>
+            Timing matters too. Goods already on the water before a new rule starts may clear at
+            the old rate. Once warehouses burn through old stock, new prices show up on shelves
+            within one to three months.
+          </p>
+
+          <h2>Why U.S. imports differ from CIF rules</h2>
+          <p>
+            Most ports in India, Europe, and Asia use CIF as the tax base. Under U.S. Customs and
+            Border Protection rules, most percentage duties use FOB or transaction value instead.
+            That means a spike in ocean shipping costs does not raise U.S. duty dollars directly.
+            Even so, higher freight still hits the store's margin and can push up retail tags.
+          </p>
+
+          <h2>What this simulator leaves out</h2>
+          <p>
+            This tool isolates border taxes and simple markups. Real importers face extra bills
+            along the dock:
+          </p>
+          <ul>
+            <li>
+              <strong>Broker and port fees:</strong> Customs brokers, demurrage, and inspection
+              holds add flat fees per container.
+            </li>
+            <li>
+              <strong>Inland trucking:</strong> Moving goods from the port to a warehouse can cost
+              more than the ocean leg on heavy items.
+            </li>
+            <li>
+              <strong>VAT tax credits:</strong> Many GST-registered buyers claim import VAT back as
+              an input credit later. Cash flow still takes the hit at the port.
+            </li>
+            <li>
+              <strong>Currency swings:</strong> Buying in dollars and selling in local cash creates
+              exchange rate risk between order day and sale day.
+            </li>
+          </ul>
+          <p>
+            You can check our reporting on{' '}
+            <a href="/articles/biz-corporate-treasury-fx-hedging-dollar/">corporate dollar hedging</a>{' '}
+            and our{' '}
+            <a href="/tools/currency-ppp-salary-converter/">currency and PPP converter</a>{' '}
+            for more on exchange rates.
+          </p>
+
+          <h2>Frequently asked questions</h2>
+          <h3>Does a 25 percent tariff always raise shelf prices by 25 percent?</h3>
+          <p>
+            No. Duties apply to the wholesale import base, not the store markup. If a brand cuts
+            its profit margin or shifts plants, shoppers may see a smaller jump. On low-margin
+            goods, stacked taxes and freight can push the final tag up by even more.
+          </p>
+          <h3>Why is marine insurance billed on FOB?</h3>
+          <p>
+            This simulator takes insurance as a quick percent of FOB price. In practice, insurers
+            often cover 110 percent of CIF value to protect both freight and lost profit during a
+            wreck or fire.
+          </p>
+          <h3>What happens when sea freight doubles?</h3>
+          <p>
+            Under CIF rules, doubling freight raises your tax base too. You pay more for the ship
+            and more in customs duty and VAT, even though the tariff rate never changed.
+          </p>
+          <h3>Can importers dodge tariffs by routing goods through a third port?</h3>
+          <p>
+            No. Customs rules look at country of origin, not the last port on the map. Moving a box
+            through another hub without real factory work can bring steep fines and seized cargo.
+          </p>
+
+          <h2>Related reporting</h2>
+          <p>
+            Explore how tariffs and maritime detours play out in our coverage of{' '}
+            <a href="/articles/ca-wto-tariff-disputes-bilateral-deals-2026/">WTO tariff disputes and bilateral deals</a>,{' '}
+            <a href="/articles/red-sea-shipping-rerouting-trade/">Red Sea shipping rerouting</a>, and{' '}
+            <a href="/articles/biz-container-shipping-alliances-port-automation/">container shipping alliances</a>.
+          </p>
+        </div>
+      </div>
+      <EditorialRail mode="static" />
+    </div>
+  </div>
+
+  <script>
+    function initTariffCalc() {
+      const ids = ['tf-fob', 'tf-freight', 'tf-ins', 'tf-duty', 'tf-vat', 'tf-markup'];
+      const els = ids.map((id) => document.getElementById(id) as HTMLInputElement | null);
+      if (els.some((el) => !el)) return;
+
+      const cifEl = document.getElementById('tf-cif')!;
+      const dutyEl = document.getElementById('tf-duty-amt')!;
+      const landedEl = document.getElementById('tf-landed')!;
+      const retailEl = document.getElementById('tf-retail')!;
+
+      const fmt = (n: number) =>
+        new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(n);
+
+      const update = () => {
+        const fob = Math.max(0, Number(els[0]!.value) || 0);
+        const freight = Math.max(0, Number(els[1]!.value) || 0);
+        const insPct = Math.max(0, Number(els[2]!.value) || 0) / 100;
+        const dutyPct = Math.max(0, Number(els[3]!.value) || 0) / 100;
+        const vatPct = Math.max(0, Number(els[4]!.value) || 0) / 100;
+        const markupPct = Math.max(0, Number(els[5]!.value) || 0) / 100;
+
+        const cif = fob + freight + fob * insPct;
+        const dutyAmt = cif * dutyPct;
+        const dutyPaid = cif + dutyAmt;
+        const landed = dutyPaid * (1 + vatPct);
+        const retail = landed * (1 + markupPct);
+
+        cifEl.textContent = fmt(cif);
+        dutyEl.textContent = fmt(dutyAmt);
+        landedEl.textContent = fmt(landed);
+        retailEl.textContent = fmt(retail);
+      };
+
+      els.forEach((el) => el!.addEventListener('input', update));
+      update();
+    }
+    document.addEventListener('astro:page-load', initTariffCalc);
+  </script>
+</BaseLayout>

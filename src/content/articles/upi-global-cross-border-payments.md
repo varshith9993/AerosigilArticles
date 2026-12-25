@@ -24,23 +24,30 @@ tags:
   - "Fintech"
   - "India"
   - "Digital Payments"
+sources:
+  - label: "National Payments Corporation of India (NPCI)"
+    url: "https://www.npci.org.in/"
+  - label: "Press Information Bureau, Government of India"
+    url: "https://pib.gov.in/"
+  - label: "Reserve Bank of India (RBI)"
+    url: "https://www.rbi.org.in/"
 ---
 
-When an Indian engineer in Singapore opens her DBS banking app and sends S$400 to her mother's State Bank of India account, she types only a mobile number or a UPI ID ending in `@oksbi`. Within five seconds, the screen displays the exact rupee amount her mother will receive, locks the Singapore-dollar exchange rate, and settles the transfer. She skips the 11-character SWIFT routing codes, avoids a $15 intermediary wire fee, and does not wait two days over a weekend.
+An Indian worker in Singapore opens her DBS app and sends S$400 to her mom's SBI account back home. She types just a phone number or a UPI ID ending in `@oksbi`. In five seconds, the app shows the exact rupee payout, locks the FX rate, and clears the send. She skips 11-digit SWIFT codes, drops a $15 wire fee, and avoids waiting two days over a weekend.
 
-Domestic UPI volume routinely clears 15 billion monthly payments inside India, handling everything from Rs 20 roadside tea bills to Rs 100,000 rent transfers in under three seconds. Outside India's borders, however, moving money home has historically relied on correspondent banking chains built in the 1970s, where wire charges and opaque currency spreads shave 3 to 6 percent off a migrant worker's remittance.
+Inside India, UPI clears 15 billion payments each month. It handles Rs 20 tea bills and Rs 100,000 rent sends in under three seconds. Outside India, sending cash home still leaned on slow 1970s bank chains. Wire fees and fuzzy FX spreads often eat 3 to 6 percent of a worker's hard-earned pay.
 
-NPCI International Payments Limited (NIPL), the overseas subsidiary of the National Payments Corporation of India, was created in 2020 to export that domestic speed across borders. Rather than trying to build a global credit-card network to rival Visa or Mastercard from scratch, NIPL is pursuing two parallel tracks: wiring UPI apps into foreign merchant QR terminals for Indian travelers, and linking UPI directly to foreign real-time payment switches for remittances.
+In 2020, India built NPCI International (NIPL) to carry that local speed abroad. NIPL does not try to build a new Visa or Mastercard from zero. Instead, it runs two clear tracks: linking Indian UPI apps to foreign shop QR codes for tourists, and tying UPI straight into foreign fast-pay hubs for sending cash home.
 
 ## How UPI PayNow and bilateral links work
 
-The technical blueprint for direct switch integration is the UPI-PayNow linkage between India and Singapore, launched jointly in February 2023 by the Reserve Bank of India (RBI) and the Monetary Authority of Singapore (MAS).
+The model for direct hub links is UPI-PayNow between India and Singapore. RBI and Singapore's MAS launched it in February 2023.
 
-Under traditional correspondent banking, a remittance hops from a sending bank to one or more intermediary banks holding pre-funded accounts in each currency before reaching the recipient's domestic clearing house. In the UPI-PayNow link, the two national payment switches talk directly through standardized APIs. Participating Singapore institutions such as DBS and Liquid Group route encrypted payment instructions through PayNow to NPCI, which resolves the Indian recipient's UPI virtual payment address and credits participating Indian banks including SBI, ICICI Bank, Axis Bank, Indian Bank, and Indian Overseas Bank.
+Old bank wires hop from one bank to middle banks holding cash in each currency before landing at home. On UPI-PayNow, the two national hubs talk straight through clean APIs. Singapore apps like DBS and Liquid Group send encrypted data through PayNow to NPCI. NPCI checks the Indian UPI ID and pays participating banks like SBI, ICICI, Axis, Indian Bank, and Indian Overseas Bank.
 
-Because both switches operate 24 hours a day, settlement happens in seconds, and the sending app quotes the exact foreign exchange rate and fee before the user hits confirm. Outbound transfers from India along the same rail remain subject to the RBI's Liberalised Remittance Scheme (LRS) caps and stricter purpose-code checks.
+Both hubs run 24 hours a day. So cash lands in seconds, and the sender sees the exact rate and fee before tapping send. Sends going out of India stay under RBI's LRS caps and strict purpose checks.
 
-Beyond Singapore, NIPL signed bilateral agreements across the Gulf, South Asia, and Europe. In the United Arab Emirates, home to roughly 3.5 million Indian expatriates and the single largest source of India's inbound remittances, NIPL partnered with Network International and Al Etihad Payments to enable UPI QR payments across Dubai and Abu Dhabi retail stores while building out bank-to-bank links with the UAE's Aani instant-payment platform. Similar merchant QR links went live in France via Lyra (starting at the Eiffel Tower and Galeries Lafayette), in Sri Lanka via LankaPay, in Mauritius via MauCAS, and in Nepal via Fonepay.
+Past Singapore, NIPL signed deals in the Gulf, South Asia, and Europe. Roughly 3.5 million Indians live in the UAE, India's top source of inward remittances. NIPL teamed with Network International and Al Etihad Payments to turn on UPI QR pays across Dubai and Abu Dhabi shops. It also builds bank links with the UAE's Aani hub. Similar shop QR links went live in France via Lyra (starting at the Eiffel Tower and Galeries Lafayette), Sri Lanka via LankaPay, Mauritius via MauCAS, and Nepal via Fonepay.
 
 | Corridor / Country | Partner Network | Primary Use Case | Operational Scope |
 | --- | --- | --- | --- |
@@ -52,42 +59,56 @@ Beyond Singapore, NIPL signed bilateral agreements across the Gulf, South Asia, 
 
 ## Merchant QR acceptance vs. full remittance rails
 
-Understanding how UPI works abroad requires separating merchant QR acceptance from peer-to-peer remittances, because the two use very different plumbing behind the scenes.
+To grasp how UPI runs abroad, split shop QR pays from person-to-person sends. Both use very different pipes behind the screen.
 
-When an Indian tourist scans a QR code at a Paris museum or a Dubai duty-free counter via Lyra or Network International, the transaction settles as an international merchant payment, functionally similar to tapping a Visa debit card. The traveler's Indian UPI app (such as PhonePe, Google Pay, BHIM, or Paytm) prompts the user to enable UPI International and displays the rupee debit amount including the bank's currency conversion spread. The traveler's Indian bank debits rupees, and a designated settlement bank converts and credits euros or dirhams to the foreign acquirer, which pays the merchant.
+Say an Indian tourist scans a QR code at a Paris museum or a Dubai duty-free desk via Lyra or Network International. That acts like tapping a Visa debit card. The tourist's UPI app (PhonePe, Google Pay, BHIM, or Paytm) asks to turn on UPI International. It shows the rupee bill plus the bank's FX spread. The Indian bank pulls rupees. A clearing bank swaps cash and pays euros or dirhams to the local shop firm.
 
-Full person-to-person remittance corridors are far harder to wire up and scale. Connecting two domestic fast-payment switches requires harmonizing anti-money laundering (AML) screening, sanctions filtering, and real-time liquidity management across two central bank jurisdictions. Even when payment messages travel in milliseconds, real money still has to settle between commercial banks.
+Full cash-home links are far harder to wire and grow. Joining two national hubs means matching money-laundering checks, sanction screens, and live cash pools across two central bank zones. Messages fly in milliseconds, yet real money still has to clear between real banks.
 
-In early fast-payment links, settlement banks must hold pre-funded liquidity pools in both currencies to absorb time-zone differences and weekend surges. That liquidity requirement limits how many banks join at launch and forces regulators to keep daily transfer limits modest, such as S$1,000 per day on the initial Singapore-India corridor. As a result, while domestic UPI moves hundreds of millions of payments a day, cross-border linked corridors still handle a tiny slice of India's $125 billion-plus annual inward remittance market. Most non-resident Indians sending large family transfers still use Wise, Remitly, or traditional bank wires because those channels allow higher single-transfer limits and wider multi-bank access.
+In early links, clearing banks hold pre-funded cash pools in both currencies to cover time zones and weekend spikes. That ties up bank cash and limits how many banks join at launch. So regulators keep daily caps low, like S$1,000 a day on the early Singapore-India link. Domestic UPI clears hundreds of millions of pays a day. Linked foreign rails still carry a tiny slice of India's $125 billion-plus yearly inward cash flow. Most diaspora senders still use Wise, Remitly, or bank wires for big family sends since those allow higher limits and more banks.
 
 ## Questions on settlement, FX spreads, and fees
 
 How does a foreign merchant get paid if the Indian user pays in rupees?
-The merchant never touches rupees. A licensed local payment acquirer, such as Lyra in France or Network International in the UAE, settles with the merchant in euros or dirhams on their normal payout cycle, while NIPL's cross-border settlement bank handles the rupee-to-foreign-currency conversion on the back end.
+The shop never sees rupees. A local licensed acquirer like Lyra in France or Network International in the UAE pays the shop in euros or dirhams on its normal schedule. NIPL's clearing bank handles the rupee swap behind the scenes.
 
 Is international UPI free like domestic UPI?
-No. Inside India, the government mandated zero Merchant Discount Rate (MDR) on domestic UPI person-to-merchant transactions to drive retail adoption. Cross-border UPI transactions carry foreign exchange spreads set by the issuing Indian bank, typically 1.5 to 3 percent depending on the bank, plus small international acquiring fees paid by the overseas merchant. Even with that spread, users often pay less than standard credit-card foreign transaction markups of 3.5 percent plus GST.
+No. Inside India, Delhi set zero shop fees (MDR) on local UPI buys to drive mass use. Foreign UPI buys carry FX spreads set by your Indian bank, often 1.5 to 3 percent, plus small shop fees abroad. Even with that spread, users still often beat standard credit-card markups of 3.5 percent plus GST.
 
 Can non-resident Indians use UPI without an Indian SIM card?
-Yes, for eligible accounts. NPCI enabled Non-Resident External (NRE) and Non-Resident Ordinary (NRO) accounts to link directly to international mobile numbers across more than a dozen countries, including the United States, United Kingdom, UAE, Singapore, Australia, and Canada. That fixed a long-standing headache for diaspora visitors who previously had to keep an Indian SIM active just to pay cab drivers or kirana stores while visiting family. Users still need an active Indian bank account compliant with NRI KYC rules, and banks authenticate device binding through international SMS verification.
+Yes, for eligible accounts. NPCI let NRE and NRO accounts link straight to foreign phone numbers across over a dozen lands, including the US, UK, UAE, Singapore, Australia, and Canada. That fixed a big pain for visiting families who used to keep an old Indian SIM alive just to pay cabs or corner shops. You still need an active Indian bank account that meets NRI KYC checks. Device setup clears via global SMS.
 
 What happens if a cross-border UPI payment fails or gets debited twice?
-Cross-border transactions follow NPCI's dispute-resolution rules alongside bilateral partner protocols. If a merchant terminal times out after debiting rupees from a traveler's account, automated reconciliation between the Indian issuing bank, NIPL's settlement partner, and the foreign acquirer typically reverses the hold within one to five business days, though FX rate differences on refunds remain governed by the issuing bank's card-like settlement terms.
+Foreign pays follow NPCI dispute rules plus partner deals. If a shop box times out after taking rupees, auto-checks between your bank, NIPL's partner, and the foreign acquirer usually refund the hold in one to five work days. Any FX rate gap on refunds follows your bank's card-like rules.
 
 ## Exporting the UPI architecture itself
 
-Where NIPL's strategy turns geopolitical is licensing the underlying software architecture rather than merely connecting existing pipes. In June 2024, NIPL signed an agreement with the Central Reserve Bank of Peru to help build a UPI-style real-time payment system in South America. A similar agreement with the Bank of Namibia aims to deploy an interoperable domestic instant-payment switch modeled on India's open protocol, with discussions underway across parts of Africa and the Caribbean.
+NIPL's biggest swing is licensing the core code, not just joining existing pipes. In June 2024, NIPL signed a pact with Peru's central bank to help build a UPI-style live pay hub in South America. A similar pact with the Bank of Namibia aims to roll out an open domestic instant-pay switch modeled on India's protocol. Talks also run across parts of Africa and the Caribbean.
 
-For partner central banks, licensing India's stack offers a tested, open-protocol alternative to proprietary Western card rails without handing national retail payment data to a foreign commercial network. For India, compatible messaging standards mean countries running UPI-derived domestic switches can connect back to Indian banks with far less technical friction, while Indian fintech vendors gain an opening to sell fraud-scoring, QR onboarding, and switch-management software abroad.
+For partner central banks, India's open stack beats pricey Western card rails. They keep local retail pay data inside their own borders. For India, matching code standards makes future hookups far smoother. Indian fintech firms also win chances to sell fraud scoring, QR tools, and switch software abroad.
 
 ## Compliance hurdles and Project Nexus
 
-Scaling cross-border fast payments faces two stubborn structural limits. The first is India's own foreign exchange control regime. Because the Indian rupee is not fully convertible on the capital account, outbound transfers from Indian residents must pass strict purpose-code verification and Tax Collected at Source (TCS) reporting under RBI rules. Automating those tax and compliance checks inside a three-second mobile checkout flow is far harder than clearing a domestic transfer between two rupee accounts. Banks must also guard against round-tripping and smurfing, where users split large capital transfers into dozens of small instant payments to evade reporting thresholds.
+Growing global fast pays hits two hard walls. First sit India's own FX controls. The rupee is not freely traded on capital accounts. So cash leaving India must pass strict purpose checks and TCS tax rules under RBI guides. Running tax checks inside a three-second phone tap is far tougher than clearing two local rupee accounts. Banks must also block tricks like breaking big sums into dozens of tiny instant sends to dodge flags.
 
-The second limit is the slow pace of bilateral diplomacy. Negotiating custom legal, data-privacy, and settlement treaties one country pair at a time takes years per corridor. To break out of bilateral bottlenecks, the Bank for International Settlements (BIS) Innovation Hub developed Project Nexus, a standardized multilateral hub designed to link domestic instant-payment systems across India, Malaysia, the Philippines, Singapore, and Thailand through one shared gateway.
+The second wall is slow one-on-one talks. Writing legal, data, and clearing pacts one pair of nations at a time takes years per link. To break that logjam, the Bank for International Settlements (BIS) built Project Nexus. It is one shared hub linking fast-pay nets across India, Malaysia, the Philippines, Singapore, and Thailand.
 
-The Reserve Bank of India joined Project Nexus in June 2024 alongside Bank Negara Malaysia, Bangko Sentral ng Pilipinas, the Monetary Authority of Singapore, and the Bank of Thailand, with Indonesia participating as a special observer. Under the Nexus model, each central bank or national switch connects once to a common technical messaging layer based on ISO 20022 standards, while commercial FX providers compete inside the hub to quote the tightest exchange rate in real time.
+RBI joined Project Nexus in June 2024 with Bank Negara Malaysia, Bangko Sentral ng Pilipinas, MAS, and the Bank of Thailand. Indonesia joined as a special observer. Each central bank plugs into one shared ISO 20022 layer. FX firms then bid live inside the hub to offer the tightest rates.
 
-If Nexus moves cleanly from architectural blueprint to live commercial traffic through Nexus Global Payments, an Indian bank will integrate once with the multilateral hub and immediately reach tens of millions of accounts across Southeast Asia without signing separate bilateral agreements country by country. For migrant workers in Singapore, Malaysia, and the Gulf, lower FX spreads and instant mobile settlement could finally force legacy wire networks and high-fee remittance houses to cut prices on everyday family transfers.
+If Nexus turns into live traffic via Nexus Global Payments, an Indian bank plugs in once and reaches tens of millions of accounts across Southeast Asia. No more slow country-by-country pacts. For workers in Singapore, Malaysia, and the Gulf, cheaper rates and fast sends could finally push old wire firms to cut fees on family cash.
 
-NIPL's foreign expansion also changes the domestic revenue math for Indian payment firms. Payment fintechs and banks have argued for years that zero-MDR rules on local UPI squeeze their ability to fund fraud-detection infrastructure. Cross-border merchant acceptance and overseas switch licensing give NPCI and Indian banks commercial fee income built directly on top of the UPI protocol without reversing free domestic retail payments.
+Going global also shifts pay math back home. Banks and apps long argued zero-MDR rules leave thin cash for fraud checks. Foreign shop QR pays and switch deals bring fresh fee income built right on top of UPI, with zero need to charge Indian shoppers at local stalls.
+
+Small wins add up fast. Every new country added to the network lowers friction for tourists, students, and workers alike. In time, sending cash across borders may feel just as easy as paying for morning tea down the street.
+
+Real-world habits take time to shift though. Most travelers still carry a backup card on long trips abroad in case a shop reader fails or a phone loses signal. Small street cafes in Europe or the Gulf may take years to display foreign QR stickers beside card pads. Even when the software link goes live in a press release, steady daily use grows one trained cashier and one working checkout at a time.
+
+Clear fee screens build trust faster than slogans. When a sender sees both the exact exchange rate and the exact rupees hitting home before tapping confirm, guesswork vanishes. Old wire firms thrived for decades because hidden rate markups were hard for busy families to check. Open instant rails shine a bright light on every single rupee shaved along the way.
+
+Banks still carry heavy work behind each tap. Teams monitor fraud rings around the clock, update sanction lists, and balance cash pools across global time zones. Those quiet checks cost real money even when a phone transfer looks effortless to the user.
+
+Over the next five years, Project Nexus and new bilateral links will test whether fast domestic switches can truly stitch together across borders. Success does not mean wiping out cards or wire firms overnight. It simply means giving millions of families a faster, fairer, and clearer way to move their own money home.
+
+Cheap, instant wires help regular workers most. When a nurse in Singapore or a builder in Dubai keeps even two percent more of every paycheck sent home, that spare cash pays for school books, clinic visits, and groceries back in India. Scale that across millions of transfers every month, and small software bridges start making a real dent in household budgets.
+
+The pipes are finally catching up with the people who use them.

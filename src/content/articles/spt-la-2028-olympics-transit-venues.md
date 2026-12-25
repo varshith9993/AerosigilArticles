@@ -24,23 +24,30 @@ tags:
   - "Olympics"
   - "Urban Transit"
   - "Infrastructure"
+sources:
+  - label: "International Olympic Committee (IOC)"
+    url: "https://olympics.com/ioc"
+  - label: "World Bank Urban & Transport Data"
+    url: "https://www.worldbank.org/en/topic/transport"
+  - label: "World Health Organization Physical Activity Data"
+    url: "https://www.who.int/"
 ---
 
-Olympic host cities usually spend the final four years before the opening torch pouring concrete into cavernous stadiums that sit half-empty once the closing fireworks fade. Los Angeles 2028 (LA28) is doing the opposite: not a single new permanent stadium is being built for the Games.
+Most Olympic host cities spend four years pouring concrete into giant stadiums that sit empty once the fireworks fade. Los Angeles 2028 (LA28) is doing the reverse. Not one new lasting stadium will be built for the Games.
 
-Instead, organizers are dropping a temporary Olympic swimming pool onto the NFL turf of SoFi Stadium in Inglewood, sliding a raised athletics deck inside the 103-year-old Los Angeles Memorial Coliseum, and shipping two entire sports out of state to Oklahoma City.
+Instead, crews will drop a pop-up pool onto the NFL turf of SoFi Stadium in Inglewood. They will lift a track deck inside the 103-year-old Los Angeles Memorial Coliseum. And they will send two whole sports out of state to Oklahoma City.
 
-On paper, the strategy cuts the biggest source of Olympic budget overruns. Every modern Summer Games that ran massively into public debt, from Athens 2004 to Rio 2016, buried taxpayer money in bespoke aquatic centers, velodromes, and white-elephant stadiums. LA28 operates on a privately funded $6.9 billion budget backed by sponsorship, ticketing, broadcasting, and International Olympic Committee (IOC) contributions, with zero new brick-and-mortar stadium construction in Southern California.
+On paper, that plan cuts the biggest cause of Games debt. Modern Summer Games that ran deep into red ink, from Athens 2004 to Rio 2016, sank tax cash into one-off swim halls, bike tracks, and empty stadiums. LA28 runs on a private $6.9 billion budget fed by sponsors, tickets, TV deals, and IOC funds. Zero new brick-and-mortar stadiums go up in Southern California.
 
 ## Turning SoFi Stadium into a 38,000-seat natatorium
 
-The boldest engineering trick in the 2028 venue master plan sits in Inglewood. In 2024, LA28 tore up its earlier plan to build a temporary aquatics stadium on USC's campus and moved Olympic swimming inside SoFi Stadium, the $5.5 billion home of the Rams and Chargers.
+The boldest move in the 2028 venue map sits in Inglewood. In 2024, LA28 dropped an old plan to build a temp swim park at USC. It moved Olympic swimming inside SoFi Stadium, the $5.5 billion home of the Rams and Chargers.
 
-Organizers will erect two temporary modular pools above the field and seat roughly 38,000 spectators inside the roofed canopy, making it the largest Olympic swimming venue ever assembled. Building an Olympic competition pool inside an NFL stadium demands more than dropping fiberglass tubs onto turf. A regulation 50-meter by 25-meter pool three meters deep holds roughly 3.75 million liters of water weighing over 3,750 metric tons, plus a matching warm-up pool outside or adjacent to the bowl. Steel scaffolding must distribute that load cleanly down to the stadium's structural slab without damaging drainage or field-heating infrastructure, while temporary filtration plants, chillers, and HVAC dehumidifiers keep water temperature fixed at 25 to 28 degrees Celsius under SoFi's translucent ETFE roof.
+Crews will build two modular pools above the field and seat about 38,000 fans under the roof. That will be the largest Olympic swim hall ever made. Dropping a race pool inside an NFL dome takes more than setting tubs on turf. A 50-by-25-meter pool three meters deep holds 3.75 million liters of water. That weighs over 3,750 metric tons, plus a warm-up pool next door. Steel frames must spread that weight straight to the base slab without hurting field drains or heat pipes. Temp pumps, chillers, and dry-air units keep the water at 25 to 28 degrees Celsius under SoFi's clear roof.
 
-To avoid a scheduling collision with the opening ceremony, LA28 flipped the traditional Olympic timetable: track and field will run during the first week at the Coliseum, while swimming moves into week two after SoFi hosts its share of the opening ceremony festivities. At the Coliseum, crews are installing a raised temporary athletics track deck that lifts the running surface above the lowest bowl seats, improving sightlines while protecting the historic field structure used during the 1932 and 1984 Summer Games.
+To dodge a clash with the opening show, LA28 flipped the usual week order. Track and field runs in week one at the Coliseum. Swimming moves to week two after SoFi hosts part of the opening night. At the Coliseum, crews lift a temp track deck above the low seats. That gives fans cleaner views and protects the turf used in the 1932 and 1984 Games.
 
-Elsewhere across the basin, LA28 leans on commercial sports palaces built over the past decade with private or university money:
+Across the basin, LA28 leans on arenas built in the last ten years with private or school cash:
 
 - The Intuit Dome in Inglewood, opened by the Los Angeles Clippers in 2024, takes Olympic basketball.
 - Crypto.com Arena in downtown Los Angeles hosts gymnastics.
@@ -48,19 +55,19 @@ Elsewhere across the basin, LA28 leans on commercial sports palaces built over t
 - Long Beach's waterfront parks and arenas group handball, rowing, sailing, and marathon swimming into a compact coastal zone.
 - UCLA's campus serves as the Athletes' Village, avoiding the billion-dollar housing construction bill that tripped up previous hosts, while USC's student housing hosts the main media village.
 
-Accessibility for the Paralympic Games adds another engineering layer. Retrofitting century-old concrete bowls like the Coliseum and the Rose Bowl to handle thousands of wheelchair athletes, para-track equipment trucks, and accessible spectator seating requires temporary ramps, widened concourse elevators, and dedicated curb-cut drop zones across older parking structures.
+Paralympic access adds one more build step. Old bowls like the Coliseum and Rose Bowl need temp ramps, wide lifts, and flat drop zones for thousands of chair athletes, gear trucks, and fans.
 
-Shipping canoe slalom and softball 1,300 miles east to Oklahoma City sparked grumbling among local fans, yet the logic was strictly financial. Southern California lacked an international-grade whitewater slalom channel and an Olympic-capacity softball park. Oklahoma City already owned both, maintained year-round by USA Softball and Riversport OKC. Rather than spend hundreds of millions digging a concrete rapids course in the San Gabriel Valley that would dry up in September 2028, LA28 bought airline tickets instead.
+Moving canoe slalom and softball 1,300 miles east to Oklahoma City upset some local fans. Still, the math was plain. Southern California lacked a world-class rapids course and a pro-size softball park. Oklahoma City already owned both, run all year by USA Softball and Riversport OKC. Rather than dig a concrete creek in the San Gabriel Valley that dries up in September 2028, LA28 bought plane tickets.
 
 ## The real gamble: moving millions across a car city
 
-If venues are largely ready, Southern California's roads are the nightmare keeping city planners awake.
+The venues are mostly ready. The freeways are what keep city planners up at night.
 
-Mayor Karen Bass and LA28 chief Casey Wasserman have pledged a "transit-first" Olympics, promising spectators will not drive private cars to competition zones. In a sprawling metropolis where commuters spend over 80 hours a year stuck on the 405 and 10 freeways, asking millions of ticket holders, volunteers, and security personnel to leave cars behind requires rapid progress on public rail and bus corridors.
+Mayor Karen Bass and LA28 chief Casey Wasserman promised a "transit-first" Games. Fans will not drive private cars to event gates. That is a big ask in a car city where drivers lose over 80 hours a year stuck on the 405 and 10. Asking millions of fans, helpers, and police to skip cars needs fast rail and bus upgrades.
 
-Los Angeles County voters approved Measure M in 2016, creating a dedicated sales tax funding what LA Metro calls its Twenty-Eight by '28 initiative. Three keystone lines are reshaping the map ahead of July 2028. The D Line (Purple Line) Subway Extension pushes heavy rail west along Wilshire Boulevard past Beverly Hills and Century City to Westwood, connecting downtown hotels straight to the UCLA Athletes' Village. At the airport, the LAX Automated People Mover and Transit Center ends decades of shuttle bus gridlock by linking airline terminals directly to the C and K light-rail lines. Through downtown, the Regional Connector lets riders cross the city center without transferring between separate street-level platforms.
+Voters passed Measure M in 2016 to fund LA Metro's Twenty-Eight by '28 push with a sales tax. Three key lines reshape the map before July 2028. The D Line (Purple Line) pushes heavy rail west along Wilshire past Beverly Hills and Century City to Westwood. That links downtown hotels straight to the UCLA village. At LAX, the new People Mover and Transit Center ends years of bus jams by tying planes right to the C and K rail lines. Downtown, the Regional Connector lets riders cross the core with no street transfer.
 
-Still, rail alone cannot reach every venue on time. Several Measure M rail expansions, including the Sepulveda Pass corridor and parts of the Southeast Gateway Line, will not finish by 2028, and Inglewood's proposed automated transit connector linking the K Line to SoFi Stadium faced steep cost escalations and cancellation battles. To bridge the gaps, transit officials are preparing to borrow 2,500 to 3,000 zero-emission and clean-fuel buses from agencies across the United States, converting freeway carpool lanes and major surface boulevards into dedicated Olympic busways for sixteen days in July and sixteen days of Paralympics in August.
+Rail alone cannot hit every stop on time. The Sepulveda Pass line and parts of the Southeast Gateway Line will not finish by 2028. Inglewood's planned link from the K Line to SoFi also stalled over steep cost jumps. To fill those holes, LA plans to borrow 2,500 to 3,000 clean buses from US transit agencies. Crews will turn freeway carpool lanes and wide streets into Games-only busways for 16 Olympic days in July and 16 Paralympic days in August.
 
 | Venue cluster | Primary sport assignments | Primary 2028 transit feed |
 | --- | --- | --- |
@@ -71,24 +78,32 @@ Still, rail alone cannot reach every venue on time. Several Measure M rail expan
 
 ## Lessons from 1984 and the Paris 2024 handoff
 
-Angelenos have heard predictions of Olympic gridlock before. Before the 1984 Los Angeles Games, traffic engineers warned that the freeway network would lock solid. Instead, local companies staggered work shifts, switched to four-day weeks, and shifted freight deliveries to overnight hours. Freeway speeds actually ran faster during the 1984 Games than during a normal July week.
+LA residents have heard Games gridlock scares before. Before the 1984 Games, experts warned freeways would lock up solid. Instead, local firms staggered work hours, moved to four-day weeks, and shifted trucks to night runs. Freeway speeds actually ran faster during the 1984 Games than in a normal July week.
 
-Four decades later, LA's metro area holds millions more residents and far tighter logistics around the ports of Los Angeles and Long Beach, which handle roughly a third of all U.S. containerized imports. Freight cannot simply vanish from the 710 freeway for three weeks without backing up retail inventories nationwide. City officials are negotiating night-window port dispatching, mandatory remote-work advisories for downtown employers, and staggered event start times across venue clusters so swimming, basketball, and track crowds do not spill onto platforms at the same minute.
+Forty years later, LA holds millions more people and much tighter port flow. The ports of LA and Long Beach move a third of all US container goods. Trucks cannot vanish off the 710 for three weeks without hurting store shelves nationwide. City teams now plan night port runs, work-from-home calls for downtown firms, and staggered game starts so crowds do not hit rail gates at once.
 
-Paris 2024 gave LA28 organizers a fresh operational playbook. Roughly 95 percent of Paris venues were existing or temporary structures, and Île-de-France Mobilités deployed high-frequency express shuttles and real-time crowd routing apps that kept transit delays rare. Yet Paris already operated one of the densest metro networks on earth. Los Angeles starts from a fraction of that rail mileage.
+Paris 2024 gave LA28 a fresh playbook. About 95 percent of Paris sites were old or pop-up builds. Transit crews ran fast shuttles and live crowd apps that kept delays rare. Still, Paris already had one of the densest subway grids on Earth. LA starts with a tiny slice of that track mileage.
 
-Even ticketed fans face unfamiliar habits in Southern California. Unlike Paris or London, where rail commutes are second nature for suburban families, millions of Angeleno households own multiple cars and rarely board a city bus. Persuading a family from Orange County or the Inland Empire to park at a Metrolink commuter rail station at 6:30 a.m. and transfer twice to reach beach volleyball in Santa Monica or swimming in Inglewood requires unified mobile ticketing, shaded queuing zones in July heat, and clear multilingual wayfinding.
+Fans in Southern California also carry different habits. In Paris or London, families ride rail every week. In LA, millions own two or three cars and rarely take a bus. Getting a family from Orange County to park at a Metrolink stop at 6:30 a.m. and swap trains twice for beach volleyball takes smooth phone tickets, shade in July heat, and clear signs in many tongues.
 
-Heat itself complicates crowd movement. July and August daytime temperatures in the San Fernando Valley, Pasadena, and Carson regularly push past 32 to 36 degrees Celsius. Open-air bus queues, unshaded rail platforms, and multi-block pedestrian security perimeters demand misting stations, water refill manifolds, and early-morning start windows for marathon, triathlon, and road cycling events so athletes and spectators avoid peak afternoon glare.
+July heat adds its own snag. Highs in the Valley, Pasadena, and Carson often hit 32 to 36 degrees Celsius. Open bus lines, bare rail decks, and long gate lines need mist fans, water taps, and early morning starts for road races so athletes and fans dodge peak sun.
 
 ## Costs, security, and the city guarantee
 
-Even without stadium concrete, Olympic finances carry sharp tail risks. Under host-city contracts, the City of Los Angeles and the State of California stand behind LA28 as financial backstops if private revenues fall short, with the city covering the first $270 million and the state the next $270 million before city exposure resumes. City council budget analysts watch every venue switch closely because escalating temporary overlay costs, from security fencing to generator farms and broadcast cabling, can eat through contingency reserves quietly over a four-year construction cycle.
+Even with zero new stadiums, Games cash still holds real risks. Under host deals, Los Angeles and California backstop LA28 if private sales fall short. The city pays the first $270 million. The state pays the next $270 million before city risk starts again. Council analysts watch every venue shift closely. Rising costs for fences, power generators, and TV cables can drain spare cash fast over four years.
 
-Inflation in temporary scaffolding, unionized labor rates, insurance, and federal security coordination has forced organizers to chase ever larger domestic sponsorship deals. LA28 targets roughly $2.5 billion in local corporate sponsorships alone, leaning heavily on marquee partners like Delta Air Lines, Comcast, and Salesforce while searching for category sponsors across tech, finance, and consumer goods. Expanding the Olympic program with five added sports for 2028 (flag football, cricket, lacrosse, squash, and baseball/softball) also brings fresh commercial reach, particularly with T20 cricket drawing South Asian and Commonwealth broadcast attention and flag football tying directly into NFL marketing budgets.
+Steeper labor pay, steel prices, insurance, and safety bills pushed LA28 to chase bigger sponsor deals. It targets about $2.5 billion in US sponsor cash alone. Marquee backers like Delta, Comcast, and Salesforce already signed on. Five added sports for 2028 (flag football, cricket, lacrosse, squash, and baseball/softball) bring fresh ad reach too. T20 cricket pulls South Asian TV viewers. Flag football ties right into NFL marketing.
 
-Security adds a separate multi-billion-dollar tab that the U.S. federal government picks up under National Special Security Event designations. Screening hundreds of thousands of daily visitors across dispersed clusters from Long Beach Harbor to the San Fernando Valley stretches police staffing and cyber defense budgets thinly. Coordinating mutual-aid policing across 88 separate municipal cities inside Los Angeles County, alongside California Highway Patrol freeway closures and federal airspace restrictions around LAX and Burbank, turns simple perimeter checkpoints into a massive multi-agency command challenge.
+Security adds a separate multi-billion-dollar bill paid by the US federal government under National Special Security Event status. Checking hundreds of thousands of fans across sites from Long Beach Harbor to the Valley stretches police and cyber teams thin. Linking 88 separate city police forces inside LA County, state freeway closures, and air rules near LAX and Burbank turns gate checks into a huge multi-agency task.
 
-Even the Paralympic Games three weeks later require sustained volunteer retention and transit reliability. August heat lingers across Southern California, and LA28 has committed to hosting blind football, wheelchair basketball, and para-athletics across the same flagship venues with matching broadcast visibility rather than scaling back service hours once the Olympic flame extinguishes.
+Even the Paralympics three weeks later need steady helpers and crisp bus runs. August heat stays high. LA28 pledged to run blind football, chair hoops, and para-track in the same top venues with matching TV reach instead of cutting hours once the first flame goes out.
 
-Whether LA28 turns a clean operating surplus like 1984 or runs tight against its contingency reserves will come down to two unglamorous numbers: how smoothly 3,000 borrowed buses clear Wilshire and Century Boulevards, and whether corporate buyers snap up hospitality suites without public subsidies. The concrete stadiums are already standing; the test now is whether a city built around asphalt can briefly run on schedules and rails when 750,000 visitors arrive at once.
+Whether LA28 turns a profit like 1984 or eats into spare funds boils down to two plain tests. First, how cleanly 3,000 borrowed buses clear Wilshire and Century Boulevards. Second, whether corporate buyers grab suite tickets with no public aid.
+
+The concrete bowls already stand ready. The real test starts when 750,000 guests land at once inside a city built for cars.
+
+If the busways work, the gains will outlive the closing fireworks. Metro riders get faster Wilshire trains, a real rail link to LAX, and fresh bus priority lanes across busy west-side streets. Local neighborhoods avoid decades of debt payments for an empty swim hall or a rotting velodrome sitting behind chain-link fences.
+
+Still, one weak link can sour the show fast. One stuck shuttle line in 35-degree heat, one broken rail signal near Inglewood, or a sudden jump in temp-build costs could test city nerves in front of billions of TV viewers. Ops teams plan dry runs across 2026 and 2027 to stress-test crowd flow, ticket apps, and water stops before guests arrive.
+
+Other future hosts like Brisbane 2032 watch LA closely. If Los Angeles proves a giant city can host 35 sports without pouring one new stadium, old-style Games spending may never come back. Taxpayers win when cities build only the transit lines and parks they still need ten years after the medals ship home. For LA, every Wilshire subway train and bus lane built ahead of 2028 keeps serving commuters long after the last temporary pool drains out of SoFi Stadium. That transit legacy is what city leaders promised voters back when the bid won.

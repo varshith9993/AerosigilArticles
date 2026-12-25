@@ -46,6 +46,7 @@ const categoryBands = CATEGORY_LIST.map((cat) => {
     tail: items.slice(3, 7),
   };
 });
+const toWebp = (p: string) => p.replace(/\.jpe?g$/i, '.webp');
 const siteUrl = Astro.site?.toString().replace(/\/$/, '') ?? 'https://aerosigil.com';
 const webSiteJsonLd = {
   '@context': 'https://schema.org',
@@ -74,6 +75,15 @@ const webSiteJsonLd = {
   ]}
 >
   <Fragment slot="head">
+    {leadStory && (
+      <link
+        rel="preload"
+        as="image"
+        href={toWebp(leadStory.data.heroImage)}
+        type="image/webp"
+        fetchpriority="high"
+      />
+    )}
     <script type="application/ld+json" set:html={JSON.stringify(webSiteJsonLd)} />
   </Fragment>
   <div class="container">
@@ -97,7 +107,7 @@ const webSiteJsonLd = {
             <ul class="dispatch-list">
               {latestDispatches.map((article) => (
                 <li class="dispatch-item">
-                  <a href={`/articles/${article.slug}`} class="story-link">
+                  <a href={`/articles/${article.slug}/`} class="story-link">
                     <span class="kicker">{getCategoryLabel(article.data.category)}</span>
                     <h3 class="dispatch-title story-headline">{article.data.title}</h3>
                     <div class="meta-line">
@@ -117,16 +127,21 @@ const webSiteJsonLd = {
           <div class="hero-center">
             {leadStory && (
               <article class="lead-story">
-                <a href={`/articles/${leadStory.slug}`} class="story-link">
+                <a href={`/articles/${leadStory.slug}/`} class="story-link">
                   <div class="lead-image-wrap">
-                    <img
-                      src={leadStory.data.heroImage}
-                      alt={leadStory.data.heroAlt}
-                      class="lead-image"
-                      loading="eager"
-                      fetchpriority="high"
-                      decoding="async"
-                    />
+                    <picture>
+                      <source srcset={toWebp(leadStory.data.heroImage)} type="image/webp" />
+                      <img
+                        src={leadStory.data.heroImage}
+                        alt={leadStory.data.heroAlt}
+                        class="lead-image"
+                        width="1280"
+                        height="720"
+                        loading="eager"
+                        fetchpriority="high"
+                        decoding="async"
+                      />
+                    </picture>
                   </div>
                   <span class="kicker">{getCategoryLabel(leadStory.data.category)}</span>
                   <h1 class="lead-title story-headline">{leadStory.data.title}</h1>
@@ -148,14 +163,19 @@ const webSiteJsonLd = {
               <div class="secondary-grid">
                 {secondaryStories.map((story) => (
                   <article class="secondary-card">
-                    <a href={`/articles/${story.slug}`} class="story-link">
-                      <img
-                        src={story.data.heroImage}
-                        alt={story.data.heroAlt}
-                        class="story-thumb"
-                        loading="lazy"
-                        decoding="async"
-                      />
+                    <a href={`/articles/${story.slug}/`} class="story-link">
+                      <picture>
+                        <source srcset={toWebp(story.data.heroImage)} type="image/webp" />
+                        <img
+                          src={story.data.heroImage}
+                          alt={story.data.heroAlt}
+                          class="story-thumb"
+                          width="640"
+                          height="400"
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      </picture>
                       <div style="margin-top: 10px;">
                         <span class="kicker">{getCategoryLabel(story.data.category)}</span>
                         <h2 class="secondary-title story-headline">{story.data.title}</h2>
@@ -181,29 +201,32 @@ const webSiteJsonLd = {
               <div class="explained-box">
                 <div class="explained-box-header">
                   <h2 class="explained-box-title">Explained</h2>
-                  <a href="/category/explainers" class="section-link">
+                  <a href="/category/explainers/" class="section-link">
                     All <ArrowRight size={13} stroke-width={1.5} aria-hidden="true" />
                   </a>
                 </div>
                 <ul class="explained-list">
                   {explainersList.map((item) => (
                     <li class="explained-item">
-                      <a href={`/articles/${item.slug}`} class="story-link explained-item-link">
+                      <a href={`/articles/${item.slug}/`} class="story-link explained-item-link">
                         <div>
                           <h3 class="explained-item-title story-headline">{item.data.title}</h3>
                           <div class="meta-line">
                             <span>{formatReadingTime(item.data.readingTime)}</span>
                           </div>
                         </div>
-                        <img
-                          src={item.data.heroImage}
-                          alt={item.data.heroAlt}
-                          class="rail-thumb-sm"
-                          width="72"
-                          height="52"
-                          loading="lazy"
-                          decoding="async"
-                        />
+                        <picture>
+                          <source srcset={toWebp(item.data.heroImage)} type="image/webp" />
+                          <img
+                            src={item.data.heroImage}
+                            alt={item.data.heroAlt}
+                            class="rail-thumb-sm"
+                            width="72"
+                            height="52"
+                            loading="lazy"
+                            decoding="async"
+                          />
+                        </picture>
                       </a>
                     </li>
                   ))}
@@ -217,22 +240,25 @@ const webSiteJsonLd = {
                 {mostReadList.map((item, idx) => (
                   <li class="most-read-item">
                     <span class="most-read-num">0{idx + 1}</span>
-                    <a href={`/articles/${item.slug}`} class="story-link most-read-card">
+                    <a href={`/articles/${item.slug}/`} class="story-link most-read-card">
                       <div>
                         <h3 class="most-read-title story-headline">{item.data.title}</h3>
                         <div class="meta-line">
                           <span>{getCategoryLabel(item.data.category)}</span>
                         </div>
                       </div>
-                      <img
-                        src={item.data.heroImage}
-                        alt={item.data.heroAlt}
-                        class="rail-thumb-sm"
-                        width="72"
-                        height="52"
-                        loading="lazy"
-                        decoding="async"
-                      />
+                      <picture>
+                        <source srcset={toWebp(item.data.heroImage)} type="image/webp" />
+                        <img
+                          src={item.data.heroImage}
+                          alt={item.data.heroAlt}
+                          class="rail-thumb-sm"
+                          width="72"
+                          height="52"
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      </picture>
                     </a>
                   </li>
                 ))}
@@ -266,7 +292,7 @@ const webSiteJsonLd = {
                 <h2 id={`band-${band.slug}`} class="section-title">
                   {band.label}
                 </h2>
-                <a href={`/category/${band.slug}`} class="section-link">
+                <a href={`/category/${band.slug}/`} class="section-link">
                   <span>View all in {band.navLabel}</span>
                   <ArrowRight size={14} stroke-width={1.5} aria-hidden="true" />
                 </a>
@@ -274,14 +300,19 @@ const webSiteJsonLd = {
 
               <div class="band-grid">
                 <article class="band-lead">
-                  <a href={`/articles/${band.lead.slug}`} class="story-link">
-                    <img
-                      src={band.lead.data.heroImage}
-                      alt={band.lead.data.heroAlt}
-                      class="story-thumb"
-                      loading="lazy"
-                      decoding="async"
-                    />
+                  <a href={`/articles/${band.lead.slug}/`} class="story-link">
+                    <picture>
+                      <source srcset={toWebp(band.lead.data.heroImage)} type="image/webp" />
+                      <img
+                        src={band.lead.data.heroImage}
+                        alt={band.lead.data.heroAlt}
+                        class="story-thumb"
+                        width="640"
+                        height="400"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </picture>
                     <h3 class="band-lead-title story-headline">{band.lead.data.title}</h3>
                     <p class="story-deck">{band.lead.data.description}</p>
                     <div class="meta-line" style="margin-top: 10px;">
@@ -297,7 +328,7 @@ const webSiteJsonLd = {
                 <div class="band-mid">
                   {band.mid.map((item) => (
                     <article class="band-mid-card">
-                      <a href={`/articles/${item.slug}`} class="story-link">
+                      <a href={`/articles/${item.slug}/`} class="story-link">
                         <h3 class="band-mid-title story-headline">{item.data.title}</h3>
                         <p class="story-deck">{item.data.description}</p>
                         <div class="meta-line" style="margin-top: 8px;">
@@ -315,7 +346,7 @@ const webSiteJsonLd = {
                 <ul class="band-list">
                   {band.tail.map((item) => (
                     <li class="band-list-item">
-                      <a href={`/articles/${item.slug}`} class="story-link">
+                      <a href={`/articles/${item.slug}/`} class="story-link">
                         <h3 class="band-list-title story-headline">{item.data.title}</h3>
                         <div class="meta-line">
                           <time datetime={item.data.pubDate.toISOString()}>

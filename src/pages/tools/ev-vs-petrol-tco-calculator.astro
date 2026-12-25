@@ -1,0 +1,312 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import EditorialRail from '../../components/EditorialRail.astro';
+---
+
+<BaseLayout
+  title="EV vs Petrol TCO Calculator | Aerosigil"
+  description="Compare 5-year electric vehicle and petrol car total cost of ownership across purchase price, fuel, electricity, maintenance, net savings, and breakeven year."
+  keywords={['EV vs petrol TCO calculator', 'electric car total cost of ownership', 'EV breakeven calculator', 'petrol vs EV 5 year cost', 'EV fuel savings']}
+>
+  <div class="container static-page">
+    <div class="static-layout">
+      <div class="static-main">
+        <span class="kicker">Interactive Tool / Mobility &amp; Energy</span>
+        <h1>EV vs Petrol TCO Calculator</h1>
+        <p>
+          Sticker prices hide the real gap between an electric car and a petrol or hybrid model.
+          An EV usually costs more on day one, then wins back cash every week through lower energy
+          and service bills. Plug in your driving distance, local tariffs, and vehicle prices below
+          to see which option costs less over five years.
+        </p>
+
+        <section class="tool-panel" aria-label="EV vs petrol total cost of ownership calculator">
+          <div class="tool-grid">
+            <label class="tool-field">
+              <span>Currency symbol</span>
+              <select id="ev-tco-cur">
+                <option value="INR" selected>INR (&#8377;)</option>
+                <option value="USD">USD ($)</option>
+              </select>
+            </label>
+            <label class="tool-field">
+              <span>Annual distance driven (km)</span>
+              <input id="ev-tco-km" type="number" min="500" step="any" value="15000" />
+            </label>
+            <label class="tool-field">
+              <span>EV purchase price (on-road)</span>
+              <input id="ev-tco-ev-price" type="number" min="0" step="any" value="1600000" />
+            </label>
+            <label class="tool-field">
+              <span>Petrol/hybrid purchase price (on-road)</span>
+              <input id="ev-tco-pet-price" type="number" min="0" step="any" value="1250000" />
+            </label>
+            <label class="tool-field">
+              <span>Electricity rate (per kWh)</span>
+              <input id="ev-tco-elec-rate" type="number" min="0" step="any" value="8" />
+            </label>
+            <label class="tool-field">
+              <span>EV efficiency (km per kWh)</span>
+              <input id="ev-tco-ev-eff" type="number" min="0.5" step="any" value="6.5" />
+            </label>
+            <label class="tool-field">
+              <span>Petrol price (per litre)</span>
+              <input id="ev-tco-fuel-price" type="number" min="0" step="any" value="105" />
+            </label>
+            <label class="tool-field">
+              <span>Petrol/hybrid efficiency (km per L)</span>
+              <input id="ev-tco-pet-eff" type="number" min="1" step="any" value="16" />
+            </label>
+            <label class="tool-field">
+              <span>EV annual maintenance</span>
+              <input id="ev-tco-ev-maint" type="number" min="0" step="any" value="6000" />
+            </label>
+            <label class="tool-field">
+              <span>Petrol annual maintenance</span>
+              <input id="ev-tco-pet-maint" type="number" min="0" step="any" value="14000" />
+            </label>
+          </div>
+
+          <div class="tool-results" aria-live="polite">
+            <div class="tool-stat">
+              <span class="tool-stat-label">5-Year EV Total Cost</span>
+              <strong id="ev-tco-ev-total" class="tool-stat-value tabular">0</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">5-Year Petrol Total Cost</span>
+              <strong id="ev-tco-pet-total" class="tool-stat-value tabular">0</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">5-Year Net Savings (EV vs Petrol)</span>
+              <strong id="ev-tco-savings" class="tool-stat-value tabular">0</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Breakeven Year</span>
+              <strong id="ev-tco-breakeven" class="tool-stat-value tabular">-</strong>
+            </div>
+            <div class="tool-stat tool-stat--wide">
+              <span class="tool-stat-label">5-Year Verdict</span>
+              <strong id="ev-tco-verdict" class="tool-stat-value">Calculating...</strong>
+            </div>
+          </div>
+        </section>
+
+        <div class="prose" style="margin-top: 32px;">
+          <h2>How this 5-year TCO model works</h2>
+          <p>
+            Total cost of ownership adds up every rupee or dollar you spend to buy and run a car
+            over five years. On the electric side, the calculator takes the on-road price and adds
+            five years of home electricity plus five years of routine maintenance. Annual energy
+            cost equals annual kilometers divided by EV efficiency in km per kWh, multiplied by the
+            electricity tariff.
+          </p>
+          <p>
+            The petrol or hybrid side follows the same formula. It takes the on-road purchase price
+            and adds five years of fuel cost and five years of servicing. Net savings equal the
+            5-year petrol total minus the 5-year EV total. A positive number means the electric car
+            is cheaper over five years. A negative number means the petrol car keeps the lead.
+          </p>
+          <p>
+            Breakeven year measures how long the EV takes to recover its higher upfront price. The
+            math divides the purchase price gap by the annual running-cost savings. If the EV costs
+            less upfront and also costs less to run, it breaks even on day one. If the EV costs
+            more to buy and does not save money each year, it never breaks even.
+          </p>
+
+          <h2>Worked example: compact SUV buyer in an Indian metro</h2>
+          <p>
+            Take a buyer comparing an electric compact SUV priced at Rs 16,00,000 on-road against a
+            similar petrol model priced at Rs 12,50,000. The upfront gap is Rs 3,50,000. Both cars
+            will cover 15,000 km per year, which is 75,000 km over five years.
+          </p>
+          <p>
+            With home electricity at Rs 8 per kWh and real-world efficiency of 6.5 km per kWh, the
+            EV uses about 2,308 kWh each year. That comes to Rs 18,462 per year in electricity, or
+            Rs 92,308 over five years. Add Rs 6,000 per year for tires, cabin filters, wipers, and
+            brake fluid checks. Five years of maintenance total Rs 30,000. Combined 5-year EV cost
+            reaches Rs 17,22,308.
+          </p>
+          <p>
+            Now run the petrol car at Rs 105 per litre and 16 km per litre. It burns 937.5 litres
+            per year, costing Rs 98,438 annually or Rs 4,92,188 over five years. Annual servicing
+            for oil, spark plugs, filters, and brake pads averages Rs 14,000, totaling Rs 70,000.
+            Combined 5-year petrol cost hits Rs 18,12,188.
+          </p>
+          <p>
+            Annual running costs favor the EV by Rs 87,976 per year. Divide the Rs 3,50,000 price
+            gap by Rs 87,976, and the EV breaks even in 4.0 years. By the end of year five, the EV
+            owner keeps Rs 89,880 more than the petrol owner. Drive 20,000 km per year instead, and
+            breakeven drops closer to three years.
+          </p>
+
+          <h2>What the simple calculator leaves out</h2>
+          <p>
+            Real ownership bills include a few line items that vary wildly by driver and city. Public
+            DC fast charging often costs two to three times more per kWh than home tariffs. If half
+            your miles come from highway fast chargers, raise the electricity rate input to a
+            blended average.
+          </p>
+          <p>
+            Charging losses also matter. Pulling 10 kWh from the wall puts roughly 8.8 to 9.2 kWh
+            into the battery because of heat and onboard converter overhead. Lowering your km per
+            kWh figure by 10 percent catches that loss.
+          </p>
+          <p>
+            Financing, insurance, and resale value can swing the verdict further. EVs sometimes carry
+            higher comprehensive insurance premiums because battery packs cost more to repair after
+            a collision. On the flip side, many states waive road tax or offer registration rebates
+            for electric cars, which this tool captures when you enter true on-road prices. Resale
+            after five years remains the biggest wildcard, since newer battery chemistries and
+            falling pack prices can push down used EV values faster than used petrol cars.
+          </p>
+          <p>
+            If you commute on a scooter or motorcycle instead of a car, the math tilts even faster
+            toward electric. Read our report on{' '}
+            <a href="/articles/india-two-wheeler-ev-adoption/">why India is leading two-wheeler EV adoption</a>.
+          </p>
+
+          <h2>Frequently asked questions</h2>
+          <h3>Should I use ARAI or WLTP efficiency numbers?</h3>
+          <p>
+            Use real-world figures instead of lab numbers. Highway speeds, summer air conditioning,
+            and stop-and-go traffic cut both petrol km per L and EV km per kWh below brochure claims.
+            Taking 80 percent of the rated figure is a safer starting point.
+          </p>
+          <h3>How do strong hybrids change the comparison?</h3>
+          <p>
+            Strong hybrids raise city fuel economy to 20 to 25 km per L while carrying a smaller
+            upfront premium than long-range EVs. Enter the hybrid price and fuel efficiency in the
+            petrol fields to test whether your annual distance still justifies going full electric.
+          </p>
+          <h3>Does battery degradation affect 5-year cost?</h3>
+          <p>
+            Modern LFP and NMC packs usually retain 85 to 92 percent of capacity after five years
+            and carry 8-year warranties. Degradation rarely adds a direct repair bill inside five
+            years, though it can affect resale price. See our explainer on{' '}
+            <a href="/articles/solid-state-ev-battery-commercialization/">solid-state EV battery timelines</a>{' '}
+            and{' '}
+            <a href="/articles/china-ev-solar-export-overcapacity/">global EV export pricing</a> for
+            where pack costs are headed.
+          </p>
+          <h3>Can rooftop solar make EV charging cheaper?</h3>
+          <p>
+            Charging at home during daytime solar hours drops effective fuel cost per km sharply.
+            Pairing a home charger with rooftop generation turns excess solar into driving range.
+            Our coverage of{' '}
+            <a href="/articles/india-solar-grid-storage-transition/">India's solar and grid storage shift</a>{' '}
+            covers how daytime tariffs are evolving.
+          </p>
+        </div>
+      </div>
+      <EditorialRail mode="static" />
+    </div>
+  </div>
+
+  <script>
+    function initEvTcoCalc() {
+      const curEl = document.getElementById('ev-tco-cur') as HTMLSelectElement | null;
+      const ids = [
+        'ev-tco-km',
+        'ev-tco-ev-price',
+        'ev-tco-pet-price',
+        'ev-tco-elec-rate',
+        'ev-tco-ev-eff',
+        'ev-tco-fuel-price',
+        'ev-tco-pet-eff',
+        'ev-tco-ev-maint',
+        'ev-tco-pet-maint',
+      ];
+      const els = ids.map((id) => document.getElementById(id) as HTMLInputElement | null);
+      if (!curEl || els.some((el) => !el)) return;
+
+      const evTotalEl = document.getElementById('ev-tco-ev-total')!;
+      const petTotalEl = document.getElementById('ev-tco-pet-total')!;
+      const savingsEl = document.getElementById('ev-tco-savings')!;
+      const breakevenEl = document.getElementById('ev-tco-breakeven')!;
+      const verdictEl = document.getElementById('ev-tco-verdict')!;
+
+      const fmtMoney = (n: number, currency: string) =>
+        new Intl.NumberFormat(currency === 'INR' ? 'en-IN' : 'en-US', {
+          style: 'currency',
+          currency,
+          maximumFractionDigits: 0,
+        }).format(n);
+
+      const applyCurrencyDefaults = () => {
+        if (curEl.value === 'USD') {
+          els[0]!.value = '18000';
+          els[1]!.value = '42000';
+          els[2]!.value = '34000';
+          els[3]!.value = '0.16';
+          els[4]!.value = '5.8';
+          els[5]!.value = '1.05';
+          els[6]!.value = '12.5';
+          els[7]!.value = '350';
+          els[8]!.value = '950';
+        } else {
+          els[0]!.value = '15000';
+          els[1]!.value = '1600000';
+          els[2]!.value = '1250000';
+          els[3]!.value = '8';
+          els[4]!.value = '6.5';
+          els[5]!.value = '105';
+          els[6]!.value = '16';
+          els[7]!.value = '6000';
+          els[8]!.value = '14000';
+        }
+        update();
+      };
+
+      const update = () => {
+        const currency = curEl.value;
+        const km = Math.max(0, Number(els[0]!.value) || 0);
+        const evPrice = Math.max(0, Number(els[1]!.value) || 0);
+        const petPrice = Math.max(0, Number(els[2]!.value) || 0);
+        const elecRate = Math.max(0, Number(els[3]!.value) || 0);
+        const evEff = Math.max(0.1, Number(els[4]!.value) || 0.1);
+        const fuelPrice = Math.max(0, Number(els[5]!.value) || 0);
+        const petEff = Math.max(0.1, Number(els[6]!.value) || 0.1);
+        const evMaint = Math.max(0, Number(els[7]!.value) || 0);
+        const petMaint = Math.max(0, Number(els[8]!.value) || 0);
+
+        const annualEvEnergy = (km / evEff) * elecRate;
+        const annualPetFuel = (km / petEff) * fuelPrice;
+        const annualEvRun = annualEvEnergy + evMaint;
+        const annualPetRun = annualPetFuel + petMaint;
+
+        const evTotal5 = evPrice + annualEvRun * 5;
+        const petTotal5 = petPrice + annualPetRun * 5;
+        const netSavings = petTotal5 - evTotal5;
+
+        const priceDiff = evPrice - petPrice;
+        const annualRunSavings = annualPetRun - annualEvRun;
+
+        evTotalEl.textContent = fmtMoney(evTotal5, currency);
+        petTotalEl.textContent = fmtMoney(petTotal5, currency);
+        savingsEl.textContent = fmtMoney(netSavings, currency);
+
+        if (priceDiff <= 0 && annualRunSavings >= 0) {
+          breakevenEl.textContent = 'Day 1';
+        } else if (priceDiff > 0 && annualRunSavings > 0) {
+          const yrs = priceDiff / annualRunSavings;
+          breakevenEl.textContent = yrs > 25 ? '25+ yrs' : `${yrs.toFixed(1)} yrs`;
+        } else {
+          breakevenEl.textContent = 'Never';
+        }
+
+        if (netSavings > 0) {
+          verdictEl.textContent = `EV saves ${fmtMoney(netSavings, currency)} over 5 years (${fmtMoney(annualRunSavings, currency)}/yr lower running cost).`;
+        } else if (netSavings < 0) {
+          verdictEl.textContent = `Petrol/hybrid costs ${fmtMoney(Math.abs(netSavings), currency)} less over 5 years at this distance and price gap.`;
+        } else {
+          verdictEl.textContent = 'Both vehicles tie exactly over five years under these assumptions.';
+        }
+      };
+
+      curEl.addEventListener('change', applyCurrencyDefaults);
+      els.forEach((el) => el!.addEventListener('input', update));
+      update();
+    }
+    document.addEventListener('astro:page-load', initEvTcoCalc);
+  </script>
+</BaseLayout>

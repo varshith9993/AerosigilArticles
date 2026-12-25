@@ -1,0 +1,866 @@
+[
+  {
+    "slug": "ai-grid-scale-battery-dispatch-software",
+    "category": "ai-tech",
+    "title": "How AI Software Schedules Grid Batteries During Peak Electricity Spikes",
+    "description": "Utilities use machine learning dispatch engines to price weather shifts, charge batteries cheaply, and shave evening demand surges on grids.",
+    "pubDate": "2026-12-14",
+    "tags": [
+      "Grid Storage",
+      "Battery Dispatch",
+      "AI Software",
+      "Power Markets",
+      "Utilities"
+    ],
+    "layoutStyle": "feature",
+    "videoPlacement": "top",
+    "heroImage": "/images/articles/ai-grid-scale-battery-dispatch-software.jpg",
+    "heroAlt": "Utility-scale battery energy storage containers lined up beside a regional power substation in Pullman, Washington",
+    "heroCaption": "Containerized grid batteries charge during low-price solar or wind hours and discharge automatically when wholesale electricity prices spike in the evening.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "vFKu2s1Md2w",
+    "youtubeTitle": "How Grid-Scale Iron-Air Batteries Store 100 Hours of Power",
+    "sources": [
+      {
+        "label": "U.S. Department of Energy Grid Storage",
+        "url": "https://www.energy.gov/oe/energy-storage"
+      },
+      {
+        "label": "IEA Batteries and Secure Energy Transitions",
+        "url": "https://www.iea.org/reports/batteries-and-secure-energy-transitions"
+      },
+      {
+        "label": "NIST Smart Grid Framework",
+        "url": "https://www.nist.gov/smartgrid"
+      }
+    ]
+  },
+  {
+    "slug": "ai-agentic-browser-security-sandboxing",
+    "category": "ai-tech",
+    "title": "Why Agentic Browsers Need Stricter Isolation Against Prompt Injection",
+    "description": "Automated web agents read untrusted pages, pushing security teams to isolate credentials, restrict tool calls, and block prompt injection.",
+    "pubDate": "2026-12-18",
+    "tags": [
+      "AI Security",
+      "Prompt Injection",
+      "Browser Agents",
+      "Sandboxing",
+      "Cybersecurity"
+    ],
+    "layoutStyle": "analysis",
+    "videoPlacement": "mid",
+    "heroImage": "/images/articles/ai-agentic-browser-security-sandboxing.jpg",
+    "heroAlt": "Operators monitoring multiple rows of computer screens inside a high-security control room at CERN",
+    "heroCaption": "Security operations teams isolate automated tools behind strict permission boundaries so a compromised web page cannot trigger unauthorized account actions.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "2Qh9hj2DLss",
+    "youtubeTitle": "Part 4 | Indirect Prompt Injection Explained: How AI Agents Get Hacked Through Webpages",
+    "sources": [
+      {
+        "label": "NIST AI Risk Management Framework",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      },
+      {
+        "label": "OWASP Top 10 for LLM Applications",
+        "url": "https://genai.owasp.org/"
+      },
+      {
+        "label": "CISA Secure by Design Guidance",
+        "url": "https://www.cisa.gov/securebydesign"
+      }
+    ]
+  },
+  {
+    "slug": "ai-liquid-cooling-direct-to-chip-datacenters",
+    "category": "ai-tech",
+    "title": "Direct-to-Chip Liquid Cooling Becomes Standard in Dense AI Server Racks",
+    "description": "High-wattage AI accelerator racks overwhelm traditional air fans, forcing cloud operators to install cold plates, coolant manifolds, and heat exchangers.",
+    "pubDate": "2026-12-22",
+    "tags": [
+      "Data Centers",
+      "Liquid Cooling",
+      "AI Hardware",
+      "Cloud Infrastructure",
+      "Energy Efficiency"
+    ],
+    "layoutStyle": "briefing",
+    "videoPlacement": "bottom",
+    "heroImage": "/images/articles/ai-liquid-cooling-direct-to-chip-datacenters.jpg",
+    "heroAlt": "High-density computing server racks aligned inside a technical computing facility",
+    "heroCaption": "Modern AI server halls route liquid coolant loops directly to processor cold plates to carry away far more heat per rack than forced-air fans can handle.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "vnE5WMwebnE",
+    "youtubeTitle": "Liquid Cooling in AI Data Center",
+    "sources": [
+      {
+        "label": "IEA Electricity Data Centres Report",
+        "url": "https://www.iea.org/energy-system/buildings/data-centres-and-data-transmission-networks"
+      },
+      {
+        "label": "U.S. DOE Data Center Energy Efficiency",
+        "url": "https://www.energy.gov/eere/femp/energy-efficiency-data-centers"
+      },
+      {
+        "label": "European Commission Energy Efficiency in Data Centres",
+        "url": "https://energy.ec.europa.eu/topics/energy-efficiency_en"
+      }
+    ]
+  },
+  {
+    "slug": "in-upi-circle-delegated-payments-adoption",
+    "category": "india",
+    "title": "How UPI Circle Lets Families Share One Bank Account Without Sharing PINs",
+    "description": "NPCI built UPI Circle so primary account holders can set monthly spend caps or approve individual payments for relatives using separate phones safely.",
+    "pubDate": "2026-12-14",
+    "tags": [
+      "UPI Circle",
+      "NPCI",
+      "Digital Payments",
+      "India Fintech",
+      "Banking"
+    ],
+    "layoutStyle": "explainer",
+    "videoPlacement": "mid",
+    "heroImage": "/images/articles/in-upi-circle-delegated-payments-adoption.jpg",
+    "heroAlt": "Official launch event showcasing India digital payment platforms RuPay, BHIM, and UPI in Singapore",
+    "heroCaption": "India continues expanding its real-time payment rails with delegated spending controls that keep bank credentials under the primary account holder.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "HzqW5v8q-y0",
+    "youtubeTitle": "UPI Circle Partial Delegation - BHIM x Fintech Yatra",
+    "sources": [
+      {
+        "label": "NPCI UPI Product Overview",
+        "url": "https://www.npci.org.in/what-we-do/upi/product-overview"
+      },
+      {
+        "label": "Reserve Bank of India Payment Systems",
+        "url": "https://www.rbi.org.in/Scripts/PaymentSystems_UM.aspx"
+      },
+      {
+        "label": "World Bank Digital Financial Services",
+        "url": "https://www.worldbank.org/en/topic/financialinclusion"
+      }
+    ]
+  },
+  {
+    "slug": "in-bharat-cgd-city-gas-pipeline-expansion",
+    "category": "india",
+    "title": "India Expands City Gas Pipelines to Cut Industrial Diesel and LPG Imports",
+    "description": "Regional gas utilities are laying steel trunk lines and compressed gas stations across tier-two towns to supply homes, buses, and small factory boilers.",
+    "pubDate": "2026-12-19",
+    "tags": [
+      "City Gas",
+      "India Energy",
+      "Natural Gas",
+      "CNG",
+      "Pipelines"
+    ],
+    "layoutStyle": "briefing",
+    "videoPlacement": "top",
+    "heroImage": "/images/articles/in-bharat-cgd-city-gas-pipeline-expansion.jpg",
+    "heroAlt": "Steel piping and monitoring equipment at an industrial natural gas odorant injection station",
+    "heroCaption": "Metering and odorant stations regulate pressure and add trace scent markers before piped natural gas enters municipal distribution networks.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "PywEVbUa3z0",
+    "youtubeTitle": "City Gas Distribution (CGD) Complete Overview | CGS, DRS, PNG, CNG Explained for Beginners",
+    "sources": [
+      {
+        "label": "Petroleum and Natural Gas Regulatory Board India",
+        "url": "https://pngrb.gov.in/"
+      },
+      {
+        "label": "IEA India Energy Outlook",
+        "url": "https://www.iea.org/countries/india"
+      },
+      {
+        "label": "Ministry of Petroleum and Natural Gas India",
+        "url": "https://mopng.gov.in/"
+      }
+    ]
+  },
+  {
+    "slug": "in-national-green-hydrogen-electrolyzer-pilots",
+    "category": "india",
+    "title": "India Moves Green Hydrogen Pilots From MoUs to Refinery and Steel Yards",
+    "description": "Subsidy tenders now tie government payouts to domestic electrolyzer output, testing solar-powered hydrogen in fertilizer plants, steel furnaces, and buses.",
+    "pubDate": "2026-12-23",
+    "tags": [
+      "Green Hydrogen",
+      "India Policy",
+      "Electrolyzers",
+      "Decarbonization",
+      "Industry"
+    ],
+    "layoutStyle": "feature",
+    "videoPlacement": "bottom",
+    "heroImage": "/images/articles/in-national-green-hydrogen-electrolyzer-pilots.jpg",
+    "heroAlt": "Modern hydrogen refueling canopy and pressurized dispensing bay at a commercial station in Magdeburg",
+    "heroCaption": "Commercial hydrogen dispensing and pilot industrial yards test high-pressure storage, safety valves, and steady renewable power supply.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "LCgPVPWK3IA",
+    "youtubeTitle": "Electrolysers Made in India | Building India's Green Hydrogen Future",
+    "sources": [
+      {
+        "label": "MNRE National Green Hydrogen Mission",
+        "url": "https://nghm.mnre.gov.in/"
+      },
+      {
+        "label": "IEA Hydrogen Tracking",
+        "url": "https://www.iea.org/energy-system/low-emission-fuels/hydrogen"
+      },
+      {
+        "label": "U.S. DOE Hydrogen Program",
+        "url": "https://www.energy.gov/eere/fuelcells/hydrogen-and-fuel-cell-technologies-office"
+      }
+    ]
+  },
+  {
+    "slug": "exp-how-cbdc-wholesale-settlement-works",
+    "category": "explainers",
+    "title": "How Wholesale CBDC Platforms Settle Interbank Bonds Without Clearing Delays",
+    "description": "Central banks test tokenized reserve ledgers so commercial lenders can swap government bonds for cash instantaneously with lower counterparty risk.",
+    "pubDate": "2026-12-15",
+    "tags": [
+      "CBDC",
+      "Central Banks",
+      "Bond Settlement",
+      "Explainers",
+      "Payments"
+    ],
+    "layoutStyle": "explainer",
+    "videoPlacement": "bottom",
+    "heroImage": "/images/articles/exp-how-cbdc-wholesale-settlement-works.jpg",
+    "heroAlt": "Exterior stone facade of the Reserve Bank of India regional building in Nagpur",
+    "heroCaption": "Central bank reserve platforms sit at the core of interbank settlement, where wholesale digital tokens aim to compress clearing windows to seconds.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "6_MvZjrm_ao",
+    "youtubeTitle": "Central Bank Digital Currency | CBDC | DBT| Digital Rupee | Economy Simplified | Drishti IAS English",
+    "sources": [
+      {
+        "label": "Bank for International Settlements CBDC Hub",
+        "url": "https://www.bis.org/about/bisih/topics/cbdc.htm"
+      },
+      {
+        "label": "IMF Central Bank Digital Currency Portal",
+        "url": "https://www.imf.org/en/Topics/digital-money"
+      },
+      {
+        "label": "Reserve Bank of India CBDC Concept Note",
+        "url": "https://www.rbi.org.in/"
+      }
+    ]
+  },
+  {
+    "slug": "exp-how-undersea-gas-pipelines-are-laid",
+    "category": "explainers",
+    "title": "How Pipelay Vessels Weld and Lower Steel Gas Lines Across Deep Seabeds",
+    "description": "Specialized offshore ships weld coated steel segments on deck, X-ray every joint, and feed the continuous string over a curved stinger to the ocean floor.",
+    "pubDate": "2026-12-19",
+    "tags": [
+      "Subsea Pipelines",
+      "Offshore Engineering",
+      "Marine Vessels",
+      "Energy Transit",
+      "Explainers"
+    ],
+    "layoutStyle": "explainer",
+    "videoPlacement": "top",
+    "heroImage": "/images/articles/exp-how-undersea-gas-pipelines-are-laid.jpg",
+    "heroAlt": "Offshore pipelay vessel Solitaire operating at sea with pipe handling cranes and curved stinger",
+    "heroCaption": "Pipelay vessels hold exact GPS positions with thrusters while lowering welded steel sections slowly enough to avoid bending or buckling on the seabed.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "jAYaPVkaV-w",
+    "youtubeTitle": "How Does a Giant Ship Lay Big Pipes Under the Ocean? | Offshore Pipeline Installation",
+    "sources": [
+      {
+        "label": "IEA Natural Gas Networks",
+        "url": "https://www.iea.org/energy-system/fossil-fuels/natural-gas"
+      },
+      {
+        "label": "International Maritime Organization",
+        "url": "https://www.imo.org/"
+      },
+      {
+        "label": "U.S. EIA Natural Gas Explained",
+        "url": "https://www.eia.gov/energyexplained/natural-gas/"
+      }
+    ]
+  },
+  {
+    "slug": "exp-how-aviation-saf-jet-fuel-is-made",
+    "category": "explainers",
+    "title": "How Sustainable Aviation Fuel Is Blended From Waste Oils and Synthetic Gas",
+    "description": "Refineries process used cooking oil, farm residues, and captured carbon into drop-in jet fuel molecules that clear strict airline engine safety rules.",
+    "pubDate": "2026-12-22",
+    "tags": [
+      "Aviation Fuel",
+      "SAF",
+      "Biofuels",
+      "Airlines",
+      "Explainers"
+    ],
+    "layoutStyle": "explainer",
+    "videoPlacement": "mid",
+    "heroImage": "/images/articles/exp-how-aviation-saf-jet-fuel-is-made.jpg",
+    "heroAlt": "Aviation fuel tanker truck parked on an airport apron during aircraft refueling operations",
+    "heroCaption": "Drop-in sustainable aviation fuel uses the same airport hydrant trucks and wing tanks as conventional kerosene once blended to certified ratios.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "X9zNGuhISa4",
+    "youtubeTitle": "How is SAF (Sustainable Aviation Fuel) made?",
+    "sources": [
+      {
+        "label": "ICAO Sustainable Aviation Fuels",
+        "url": "https://www.icao.int/environmental-protection/pages/SAF.aspx"
+      },
+      {
+        "label": "U.S. DOE Sustainable Aviation Fuel",
+        "url": "https://www.energy.gov/eere/bioenergy/sustainable-aviation-fuels"
+      },
+      {
+        "label": "IEA Bioenergy and SAF",
+        "url": "https://www.iea.org/energy-system/transport/aviation"
+      }
+    ]
+  },
+  {
+    "slug": "clm-geothermal-enhanced-drilling-baseload",
+    "category": "climate-energy",
+    "title": "Enhanced Geothermal Systems Use Shale Drilling to Tap Deep Baseload Heat",
+    "description": "Horizontal wells drilled miles into hot dry rock circulate pressurized water to drive steam turbines around the clock without relying on volcanic faults.",
+    "pubDate": "2026-12-15",
+    "tags": [
+      "Geothermal",
+      "Baseload Power",
+      "Clean Energy",
+      "Drilling Tech",
+      "Electricity"
+    ],
+    "layoutStyle": "feature",
+    "videoPlacement": "mid",
+    "heroImage": "/images/articles/clm-geothermal-enhanced-drilling-baseload.jpg",
+    "heroAlt": "Geothermal power station buildings with insulated steel steam pipelines crossing rugged terrain",
+    "heroCaption": "Insulated surface pipes carry superheated brine or steam from deep wells directly into turbine halls that supply steady zero-carbon electricity.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "1EXZ3vS6evY",
+    "youtubeTitle": "Drilling 5 KM Into Hot Rock for Power!",
+    "sources": [
+      {
+        "label": "U.S. DOE Enhanced Geothermal Systems",
+        "url": "https://www.energy.gov/eere/geothermal/enhanced-geothermal-systems"
+      },
+      {
+        "label": "IEA The Future of Geothermal Energy",
+        "url": "https://www.iea.org/reports/the-future-of-geothermal-energy"
+      },
+      {
+        "label": "National Renewable Energy Laboratory Geothermal",
+        "url": "https://www.nrel.gov/geothermal/"
+      }
+    ]
+  },
+  {
+    "slug": "clm-grid-enhancing-technologies-dynamic-line-ratings",
+    "category": "climate-energy",
+    "title": "How Weather-Based Line Ratings Unlock Extra Capacity on Power Towers",
+    "description": "Wind and wire-sag sensors let grid operators move more power across existing transmission lines on breezy days without building new pylons.",
+    "pubDate": "2026-12-20",
+    "tags": [
+      "Transmission Grid",
+      "Line Ratings",
+      "Clean Energy",
+      "Power Systems",
+      "Utilities"
+    ],
+    "layoutStyle": "analysis",
+    "videoPlacement": "bottom",
+    "heroImage": "/images/articles/clm-grid-enhancing-technologies-dynamic-line-ratings.jpg",
+    "heroAlt": "High-voltage steel transmission towers and overhead conductor lines spanning a rural substation area",
+    "heroCaption": "Real-time weather sensors mounted on high-voltage spans measure cooling wind speeds so operators can safely increase line load above static summer limits.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "mnu-HMDe3cQ",
+    "youtubeTitle": "Making the most of the grid with Dynamic Line Ratings with Georg Rute (CEO @ Gridraven)",
+    "sources": [
+      {
+        "label": "U.S. DOE Grid-Enhancing Technologies",
+        "url": "https://www.energy.gov/oe/grid-enhancing-technologies"
+      },
+      {
+        "label": "IEA Electricity Grids and Secure Energy Transitions",
+        "url": "https://www.iea.org/reports/electricity-grids-and-secure-energy-transitions"
+      },
+      {
+        "label": "FERC Transmission Planning",
+        "url": "https://www.ferc.gov/"
+      }
+    ]
+  },
+  {
+    "slug": "clm-direct-air-capture-mineralization-basalt",
+    "category": "climate-energy",
+    "title": "Direct Air Capture Plants Test Basalt Rock Injection for Permanent Storage",
+    "description": "Industrial fan arrays pull carbon dioxide from air, mix it with water, and inject the solution underground where basalt turns it into stone.",
+    "pubDate": "2026-12-23",
+    "tags": [
+      "Carbon Removal",
+      "Direct Air Capture",
+      "Basalt Storage",
+      "Climate Tech",
+      "Emissions"
+    ],
+    "layoutStyle": "briefing",
+    "videoPlacement": "top",
+    "heroImage": "/images/articles/clm-direct-air-capture-mineralization-basalt.jpg",
+    "heroAlt": "Modular direct air capture collector units with large intake fans mounted outdoors at a Climeworks site",
+    "heroCaption": "Stacked air collector modules use solid sorbents and low-grade heat to separate trace carbon dioxide from ambient air before underground injection.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "s8IR0k94UN8",
+    "youtubeTitle": "Direct Air Capture: A Climate Game Changer | Direct Air Capture UPSC Prelims 2025",
+    "sources": [
+      {
+        "label": "IEA Direct Air Capture Tracking",
+        "url": "https://www.iea.org/energy-system/carbon-capture-utilisation-and-storage/direct-air-capture"
+      },
+      {
+        "label": "U.S. DOE Carbon Dioxide Removal",
+        "url": "https://www.energy.gov/fecm/carbon-dioxide-removal-and-conversion"
+      },
+      {
+        "label": "IPCC Mitigation Pathways",
+        "url": "https://www.ipcc.ch/"
+      }
+    ]
+  },
+  {
+    "slug": "wld-europe-digital-euro-offline-wallet-tests",
+    "category": "world",
+    "title": "Europe Tests Offline Wallet Limits and Privacy Rules Ahead of a Digital Euro",
+    "description": "Eurozone lawmakers debate holding caps, merchant fee ceilings, and offline device transfers before approving a public digital euro.",
+    "pubDate": "2026-12-16",
+    "tags": [
+      "Digital Euro",
+      "ECB",
+      "Europe Policy",
+      "Privacy",
+      "Payments"
+    ],
+    "layoutStyle": "briefing",
+    "videoPlacement": "top",
+    "heroImage": "/images/articles/wld-europe-digital-euro-offline-wallet-tests.jpg",
+    "heroAlt": "European Central Bank glass tower rising above the Frankfurt skyline along the Main river",
+    "heroCaption": "Eurosystem policymakers in Frankfurt are weighing bank deposit protection limits against consumer privacy rules for offline phone-to-phone digital euro payments.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "XZpait8ybY8",
+    "youtubeTitle": "The EU Moves Towards a Digital Euro: What Next?",
+    "sources": [
+      {
+        "label": "European Central Bank Digital Euro Project",
+        "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html"
+      },
+      {
+        "label": "European Commission Digital Finance",
+        "url": "https://finance.ec.europa.eu/digital-finance_en"
+      },
+      {
+        "label": "BIS Innovation Hub Eurosystem",
+        "url": "https://www.bis.org/about/bisih/about.htm"
+      }
+    ]
+  },
+  {
+    "slug": "wld-southeast-asia-subsea-power-grid-links",
+    "category": "world",
+    "title": "ASEAN Grids Plan Cross-Border Subsea Cables to Trade Hydro and Solar Power",
+    "description": "Southeast Asian utilities are signing bilateral wheeling deals so hydro dams and solar farms can export electricity across borders into dense city grids.",
+    "pubDate": "2026-12-20",
+    "tags": [
+      "ASEAN",
+      "Power Trade",
+      "Subsea Cables",
+      "Southeast Asia",
+      "Renewables"
+    ],
+    "layoutStyle": "feature",
+    "videoPlacement": "mid",
+    "heroImage": "/images/articles/wld-southeast-asia-subsea-power-grid-links.jpg",
+    "heroAlt": "Large concrete hydroelectric dam and wide reservoir spanning a river valley in Asia",
+    "heroCaption": "Regional hydro reservoirs act as balancing anchors when paired with cross-border high-voltage lines connecting neighboring Southeast Asian power markets.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "rz3M5MMpPq8",
+    "youtubeTitle": "ASEAN Power Grid: When electricity becomes a commodity where countries can buy and sell their energy",
+    "sources": [
+      {
+        "label": "IEA Southeast Asia Energy Outlook",
+        "url": "https://www.iea.org/reports/southeast-asia-energy-outlook-2024"
+      },
+      {
+        "label": "World Bank Regional Power Integration",
+        "url": "https://www.worldbank.org/en/topic/energy"
+      },
+      {
+        "label": "Asian Development Bank Energy Sector",
+        "url": "https://www.adb.org/sectors/energy/main"
+      }
+    ]
+  },
+  {
+    "slug": "wld-middle-east-desalination-solar-coupling",
+    "category": "world",
+    "title": "Gulf Water Utilities Pair Reverse Osmosis Desalination With Utility Solar",
+    "description": "Arid coastal states replace gas-fired thermal stills with membrane desalination plants linked directly to solar parks to slash fuel costs and emissions.",
+    "pubDate": "2026-12-23",
+    "tags": [
+      "Desalination",
+      "Middle East",
+      "Water Security",
+      "Solar Power",
+      "Infrastructure"
+    ],
+    "layoutStyle": "analysis",
+    "videoPlacement": "bottom",
+    "heroImage": "/images/articles/wld-middle-east-desalination-solar-coupling.jpg",
+    "heroAlt": "Coastal reverse osmosis desalination plant with large water treatment buildings and intake piping",
+    "heroCaption": "Modern membrane desalination plants run on electricity instead of steam heat, allowing coastal utilities to offset peak daytime pumping with solar arrays.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "oEBbhi5BstQ",
+    "youtubeTitle": "Solar-Powered Containerized Seawater Desalination System | UNIK",
+    "sources": [
+      {
+        "label": "World Bank Water Supply and Desalination",
+        "url": "https://www.worldbank.org/en/topic/water"
+      },
+      {
+        "label": "IEA Middle East Energy Data",
+        "url": "https://www.iea.org/regions/middle-east"
+      },
+      {
+        "label": "UN Water Resources Overview",
+        "url": "https://www.unwater.org/"
+      }
+    ]
+  },
+  {
+    "slug": "biz-semiconductor-wafer-foundry-insurance-risk",
+    "category": "business",
+    "title": "Why Chip Foundry Disruptions Push Insurers to Cap Contingent Cargo Claims",
+    "description": "Underwriters now demand backup fab lists, earthquake audits, and tighter sub-limits before writing business interruption coverage for chip buyers.",
+    "pubDate": "2026-12-16",
+    "tags": [
+      "Semiconductors",
+      "Insurance",
+      "Supply Chain",
+      "Foundries",
+      "Risk"
+    ],
+    "layoutStyle": "analysis",
+    "videoPlacement": "bottom",
+    "heroImage": "/images/articles/biz-semiconductor-wafer-foundry-insurance-risk.jpg",
+    "heroAlt": "Patterned circular silicon wafer reflecting rainbow light inside a semiconductor inspection environment",
+    "heroCaption": "A single fab outage can halt months of downstream electronics production, making contingent business interruption policies costly and tightly capped.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "cgSYshYzlzA",
+    "youtubeTitle": "Ep 10: Samsung, Intel & the Foundry Landscape Explained",
+    "sources": [
+      {
+        "label": "OECD Semiconductors and Trade",
+        "url": "https://www.oecd.org/en/topics/trade.html"
+      },
+      {
+        "label": "WTO Global Trade Outlook",
+        "url": "https://www.wto.org/english/res_e/res_e.htm"
+      },
+      {
+        "label": "NIST CHIPS Program",
+        "url": "https://www.nist.gov/chips"
+      }
+    ]
+  },
+  {
+    "slug": "biz-aviation-engine-mro-shop-visit-backlog",
+    "category": "business",
+    "title": "Jet Engine Overhaul Backlogs Force Airlines to Extend Older Narrowbody Leases",
+    "description": "Parts shortages and inspection delays at turbine repair shops stretch turnaround times past 120 days, driving up leasing rates for older jets worldwide.",
+    "pubDate": "2026-12-21",
+    "tags": [
+      "Aviation",
+      "Jet Engines",
+      "MRO",
+      "Airlines",
+      "Supply Chain"
+    ],
+    "layoutStyle": "briefing",
+    "videoPlacement": "top",
+    "heroImage": "/images/articles/biz-aviation-engine-mro-shop-visit-backlog.jpg",
+    "heroAlt": "Jet engine mounted on a testing stand with technicians inspecting turbine components inside a hangar",
+    "heroCaption": "Every engine overhaul ends with a full-thrust test cell run before certification, creating bottlenecks when spare blades and shop bays run scarce.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "pnljfgx_yJk",
+    "youtubeTitle": "Precision Jet Engine Maintenance in Action",
+    "sources": [
+      {
+        "label": "ICAO Air Transport Reports",
+        "url": "https://www.icao.int/sustainability/Pages/Economic-Data.aspx"
+      },
+      {
+        "label": "FAA Aircraft Maintenance Safety",
+        "url": "https://www.faa.gov/aircraft/air_cert"
+      },
+      {
+        "label": "OECD Aerospace and Industry",
+        "url": "https://www.oecd.org/"
+      }
+    ]
+  },
+  {
+    "slug": "biz-retail-supply-chain-rfid-inventory-tracking",
+    "category": "business",
+    "title": "Apparel and Grocery Chains Expand Passive RFID Tags to Cut Stockout Losses",
+    "description": "Cheap batteryless radio tags let warehouse staff scan entire pallets in seconds, replacing slow manual barcode counts and tightening shelf restocking.",
+    "pubDate": "2026-12-22",
+    "tags": [
+      "Retail Tech",
+      "RFID",
+      "Inventory",
+      "Logistics",
+      "Supply Chain"
+    ],
+    "layoutStyle": "analysis",
+    "videoPlacement": "mid",
+    "heroImage": "/images/articles/biz-retail-supply-chain-rfid-inventory-tracking.jpg",
+    "heroAlt": "Exterior loading bays and trailers parked beside a large regional retail distribution center in Georgia",
+    "heroCaption": "Automated distribution centers pair passive radio frequency tags with dock-door readers to verify shipment accuracy before trucks leave the yard.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "qE28opXzqB0",
+    "youtubeTitle": "RFID Cycle Count Demo - Inventory any Stockroom in Seconds | Xemelgo",
+    "sources": [
+      {
+        "label": "NIST Radio Frequency Identification",
+        "url": "https://www.nist.gov/"
+      },
+      {
+        "label": "World Bank Logistics Performance Index",
+        "url": "https://lpi.worldbank.org/"
+      },
+      {
+        "label": "WTO Supply Chain Resilience",
+        "url": "https://www.wto.org/"
+      }
+    ]
+  },
+  {
+    "slug": "sci-sodium-ion-grid-battery-chemistry-scale",
+    "category": "science",
+    "title": "How Sodium-Ion Cells Replace Scarce Lithium in Stationary Storage Packs",
+    "description": "Salt-derived electrodes lower cell cost and improve cold-weather stability, giving grid planners a backup chemistry for stationary storage.",
+    "pubDate": "2026-12-17",
+    "tags": [
+      "Sodium-Ion",
+      "Battery Chemistry",
+      "Energy Storage",
+      "Materials Science",
+      "Grid"
+    ],
+    "layoutStyle": "explainer",
+    "videoPlacement": "top",
+    "heroImage": "/images/articles/sci-sodium-ion-grid-battery-chemistry-scale.jpg",
+    "heroAlt": "Close-up view of a sealed multi-cell rechargeable battery pack housing and electrical terminals",
+    "heroCaption": "Battery pack makers adapt existing lithium cell assembly lines to press sodium-ion electrodes with aluminum current collectors that cut raw material cost.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "u4hcpYYD2lc",
+    "youtubeTitle": "Lithium Ion vs Sodium Ion Battery Showdown - In 3 Minutes",
+    "sources": [
+      {
+        "label": "U.S. DOE Battery Materials Research",
+        "url": "https://www.energy.gov/eere/vehicles/batteries"
+      },
+      {
+        "label": "IEA Global EV and Battery Outlook",
+        "url": "https://www.iea.org/reports/global-ev-outlook-2024"
+      },
+      {
+        "label": "Argonne National Laboratory Energy Storage",
+        "url": "https://www.anl.gov/energy-storage"
+      }
+    ]
+  },
+  {
+    "slug": "sci-mrna-cancer-vaccine-personalized-trials",
+    "category": "science",
+    "title": "How Personalized mRNA Tumor Vaccines Map Mutations From Biopsy to Dose",
+    "description": "Oncology labs sequence a patient tumor, rank unique surface mutations with software, and print custom mRNA strands designed to train immune T cells.",
+    "pubDate": "2026-12-21",
+    "tags": [
+      "mRNA Vaccines",
+      "Oncology",
+      "Clinical Trials",
+      "Biotech",
+      "Immunology"
+    ],
+    "layoutStyle": "feature",
+    "videoPlacement": "bottom",
+    "heroImage": "/images/articles/sci-mrna-cancer-vaccine-personalized-trials.jpg",
+    "heroAlt": "Laboratory workbench holding glass vials, pipettes, and analytical instruments for biomedical research",
+    "heroCaption": "Personalized vaccine workflows move tissue samples rapidly from hospital biopsy sequencing to small-batch sterile formulation and cold-chain delivery.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "N6q_0k7VX-I",
+    "youtubeTitle": "Can mRNA Vaccines Cure Cancer? The Science Explained",
+    "sources": [
+      {
+        "label": "National Cancer Institute mRNA Research",
+        "url": "https://www.cancer.gov/about-cancer/treatment/types/immunotherapy"
+      },
+      {
+        "label": "World Health Organization Vaccines Portal",
+        "url": "https://www.who.int/health-topics/vaccines-and-immunization"
+      },
+      {
+        "label": "FDA Biologics Evaluation and Research",
+        "url": "https://www.fda.gov/vaccines-blood-biologics"
+      }
+    ]
+  },
+  {
+    "slug": "sci-orbital-debris-active-removal-missions",
+    "category": "science",
+    "title": "Active Debris Removal Spacecraft Test Robotic Arms and Tethers in Orbit",
+    "description": "Space agencies fund tow-truck satellites that match spin with defunct rocket stages, grip them with robotic claws, and push them down to burn safely.",
+    "pubDate": "2026-12-23",
+    "tags": [
+      "Space Debris",
+      "Orbital Mechanics",
+      "Satellites",
+      "ESA",
+      "Aerospace"
+    ],
+    "layoutStyle": "analysis",
+    "videoPlacement": "mid",
+    "heroImage": "/images/articles/sci-orbital-debris-active-removal-missions.jpg",
+    "heroAlt": "Large spacecraft solar array wing inspected during cleanroom integration inside an aerospace facility",
+    "heroCaption": "Rendezvous missions rely on hardened solar wings, lidar sensors, and autonomous thrusters to approach tumbling defunct satellites without causing collisions.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "R6yZLbUCU2c",
+    "youtubeTitle": "ESA's active debris removal mission: e.Deorbit",
+    "sources": [
+      {
+        "label": "NASA Orbital Debris Program Office",
+        "url": "https://orbitaldebris.jsc.nasa.gov/"
+      },
+      {
+        "label": "ESA Space Debris Office",
+        "url": "https://www.esa.int/Space_Safety/Space_Debris"
+      },
+      {
+        "label": "UN Office for Outer Space Affairs",
+        "url": "https://www.unoosa.org/"
+      }
+    ]
+  },
+  {
+    "slug": "edu-nursing-simulation-labs-clinical-hours",
+    "category": "education-careers",
+    "title": "Nursing Schools Add High-Fidelity Simulation Labs to Relieve Ward Bottlenecks",
+    "description": "Hospitals face bedside preceptor shortages, pushing colleges to count computerized mannequin drills toward clinical nursing licensing hours.",
+    "pubDate": "2026-12-17",
+    "tags": [
+      "Nursing Education",
+      "Healthcare Careers",
+      "Simulation Labs",
+      "Workforce",
+      "Training"
+    ],
+    "layoutStyle": "feature",
+    "videoPlacement": "mid",
+    "heroImage": "/images/articles/edu-nursing-simulation-labs-clinical-hours.jpg",
+    "heroAlt": "Medical training instructors and trainees practicing patient care procedures on a realistic simulation mannequin",
+    "heroCaption": "High-fidelity training mannequins mimic pulse drops, breathing distress, and medication reactions so students practice triage before entering live hospital wards.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "CZ9M-2UdODg",
+    "youtubeTitle": "Nursing Simulation Scenario: Physical Assessment",
+    "sources": [
+      {
+        "label": "WHO Health Workforce Portal",
+        "url": "https://www.who.int/health-topics/health-workforce"
+      },
+      {
+        "label": "OECD Health Workforce Analysis",
+        "url": "https://www.oecd.org/en/topics/health-workforce.html"
+      },
+      {
+        "label": "UNESCO Technical and Vocational Education",
+        "url": "https://www.unesco.org/en/education/tvet"
+      }
+    ]
+  },
+  {
+    "slug": "edu-industrial-robotics-technician-apprenticeships",
+    "category": "education-careers",
+    "title": "Factory Automation Raises Demand for Dual-Track PLC and Robotics Technicians",
+    "description": "Manufacturers partner with technical colleges to pay apprentices learning logic controllers, wiring diagnostics, and robotic cell safety.",
+    "pubDate": "2026-12-21",
+    "tags": [
+      "Apprenticeships",
+      "Robotics",
+      "PLC",
+      "Manufacturing Jobs",
+      "Careers"
+    ],
+    "layoutStyle": "explainer",
+    "videoPlacement": "bottom",
+    "heroImage": "/images/articles/edu-industrial-robotics-technician-apprenticeships.jpg",
+    "heroAlt": "Technician operating a computerized industrial welding cell inside a modern manufacturing facility",
+    "heroCaption": "Hands-on shop-floor apprenticeships combine programmable logic controller debugging with mechanical alignment skills directly on active production lines.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "UHClqcIpdLY",
+    "youtubeTitle": "PLC automation manufacturing robotics electrician blue collar engineering technician salary career",
+    "sources": [
+      {
+        "label": "ILO Apprenticeships and Skills",
+        "url": "https://www.ilo.org/topics/skills-and-lifelong-learning"
+      },
+      {
+        "label": "OECD Vocational Education and Training",
+        "url": "https://www.oecd.org/en/topics/vocational-education-and-training.html"
+      },
+      {
+        "label": "U.S. Bureau of Labor Statistics Robotics and Engineering Tech",
+        "url": "https://www.bls.gov/ooh/"
+      }
+    ]
+  },
+  {
+    "slug": "edu-micro-credentials-hiring-skills-verification",
+    "category": "education-careers",
+    "title": "Employers Test Portfolio-Based Micro-Credentials Alongside Four-Year Degrees",
+    "description": "Hiring teams screen short project certificates in cloud, data, and compliance roles to widen applicant pools without dropping standards.",
+    "pubDate": "2026-12-22",
+    "tags": [
+      "Micro-Credentials",
+      "Skills-Based Hiring",
+      "Higher Education",
+      "Careers",
+      "Labor Market"
+    ],
+    "layoutStyle": "briefing",
+    "videoPlacement": "top",
+    "heroImage": "/images/articles/edu-micro-credentials-hiring-skills-verification.jpg",
+    "heroAlt": "University computer laboratory lined with desktop workstations for student coursework and technical assessments",
+    "heroCaption": "Short modular credentials backed by graded lab projects give mid-career workers and new graduates verifiable evidence of practical software and analysis skills.",
+    "heroCredit": "Wikimedia Commons",
+    "youtubeId": "wiGYrLznLHA",
+    "youtubeTitle": "Beyond Degrees: Skills-Based Hiring with Digital Credentials",
+    "sources": [
+      {
+        "label": "OECD Micro-Credentials Policy",
+        "url": "https://www.oecd.org/en/topics/skills.html"
+      },
+      {
+        "label": "UNESCO Lifelong Learning and Credentials",
+        "url": "https://www.unesco.org/en/education"
+      },
+      {
+        "label": "European Commission Micro-Credentials Initiative",
+        "url": "https://education.ec.europa.eu/education-levels/higher-education/micro-credentials"
+      }
+    ]
+  }
+]

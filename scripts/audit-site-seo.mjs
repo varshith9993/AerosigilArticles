@@ -65,7 +65,14 @@ for (const file of htmlFiles) {
 
   const canonicalMatch = html.match(/<link[^>]+rel=["']canonical["'][^>]*href=["']([^"']+)["']/i);
   const canonical = canonicalMatch ? canonicalMatch[1].trim() : null;
-  if (!canonical) errors.push(`${rel}: missing <link rel="canonical">`);
+  if (!canonical) {
+    errors.push(`${rel}: missing <link rel="canonical">`);
+  } else if (canonical.startsWith(SITE_URL)) {
+    const canPath = canonical.slice(SITE_URL.length) || '/';
+    if (canPath !== '/' && !/\.[a-z0-9]+$/i.test(canPath) && !canPath.endsWith('/')) {
+      errors.push(`${rel}: canonical missing trailing slash (${canonical})`);
+    }
+  }
 
   const ogUrl = getMeta(html, 'property', 'og:url');
   if (!ogUrl) errors.push(`${rel}: missing og:url`);

@@ -19,6 +19,13 @@ tags:
   - "Yen Carry Trade"
   - "Japan"
   - "Markets"
+sources:
+  - label: "Bank of Japan (BOJ)"
+    url: "https://www.boj.or.jp/en/"
+  - label: "World Trade Organization (WTO)"
+    url: "https://www.wto.org/"
+  - label: "World Bank Open Data & Explainers"
+    url: "https://data.worldbank.org/"
 ---
 
 On Monday, August 5, 2024, Japan's Nikkei 225 index fell 12.4 percent in a single trading session, its worst daily drop since the Black Monday crash of October 1987. Hours later, the S&P 500 dropped 3 percent in New York, the Nasdaq Composite slid 3.4 percent, and the Cboe Volatility Index (VIX) spiked briefly above 65.

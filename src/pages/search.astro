@@ -121,7 +121,7 @@ import { CATEGORY_LIST } from '../lib/categories';
         .map(
           (item) => `
           <li class="search-result-item">
-            <a href="/articles/${encodeURIComponent(item.slug)}" class="story-link">
+            <a href="/articles/${encodeURIComponent(item.slug)}/" class="story-link">
               <span class="kicker">${escapeHtml(item.categoryLabel)}</span>
               <h2 class="search-result-title story-headline">${escapeHtml(item.title)}</h2>
               <p class="story-deck">${escapeHtml(item.description)}</p>

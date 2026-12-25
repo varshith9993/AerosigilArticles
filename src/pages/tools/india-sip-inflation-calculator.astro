@@ -1,0 +1,249 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import EditorialRail from '../../components/EditorialRail.astro';
+---
+
+<BaseLayout
+  title="India SIP & Inflation Calculator | Aerosigil"
+  description="Interactive SIP calculator showing nominal corpus versus inflation-adjusted purchasing power, annual step-up contributions, and estimated Indian equity LTCG tax."
+  keywords={['India SIP calculator', 'inflation adjusted SIP', 'step up SIP calculator', 'LTCG tax estimate India', 'real return calculator']}
+>
+  <div class="container static-page">
+    <div class="static-layout">
+      <div class="static-main">
+        <span class="kicker">Interactive Tool / India &amp; Markets</span>
+        <h1>India SIP &amp; Inflation Calculator</h1>
+        <p>
+          Standard mutual fund calculators show a large nominal number twenty years out and leave
+          inflation off the screen. A rupee twenty years from now buys far less than a rupee today.
+          Model your monthly Systematic Investment Plan with annual step-ups, inflation discounting,
+          and India's 12.5 percent equity long-term capital gains tax above ₹1.25 lakh.
+        </p>
+
+        <section class="tool-panel" aria-label="India SIP calculator">
+          <div class="tool-grid">
+            <label class="tool-field">
+              <span>Monthly SIP (₹)</span>
+              <input id="sip-amt" type="number" min="500" step="any" value="15000" />
+            </label>
+            <label class="tool-field">
+              <span>Annual step-up (%)</span>
+              <input id="sip-step" type="number" min="0" max="30" step="any" value="10" />
+            </label>
+            <label class="tool-field">
+              <span>Expected annual return (%)</span>
+              <input id="sip-ret" type="number" min="1" max="25" step="any" value="12" />
+            </label>
+            <label class="tool-field">
+              <span>Expected inflation (%)</span>
+              <input id="sip-inf" type="number" min="0" max="15" step="any" value="6" />
+            </label>
+            <label class="tool-field">
+              <span>Investment horizon (years)</span>
+              <input id="sip-yrs" type="number" min="1" max="40" step="any" value="15" />
+            </label>
+          </div>
+
+          <div class="tool-results" aria-live="polite">
+            <div class="tool-stat">
+              <span class="tool-stat-label">Total Invested</span>
+              <strong id="sip-invested" class="tool-stat-value tabular">₹0</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Nominal Corpus</span>
+              <strong id="sip-nominal" class="tool-stat-value tabular">₹0</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Estimated LTCG Tax (12.5%)</span>
+              <strong id="sip-tax" class="tool-stat-value tabular">₹0</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Real Value in Today's Rupees</span>
+              <strong id="sip-real" class="tool-stat-value tabular">₹0</strong>
+            </div>
+          </div>
+        </section>
+
+        <div class="prose" style="margin-top: 32px;">
+          <h2>How the math works</h2>
+          <p>
+            Most fund apps show one big future number and leave rising prices out of sight. That
+            makes goals look easy when they are not. A rupee 15 years from now buys much less food,
+            rent, or schooling than a rupee today.
+          </p>
+          <p>
+            This tool runs month by month. First, it turns your annual return into a true monthly
+            rate. Each month, it adds your SIP deposit to the balance and grows the total by one
+            month of return. At the start of each new year, it raises your monthly SIP by the
+            step-up rate.
+          </p>
+          <p>
+            When the term ends, the tool takes out an estimate for Indian equity long-term capital
+            gains tax. Gains up to ₹1.25 lakh stay tax-free in a single exit year. Everything above
+            that faces a 12.5 percent tax. Last, the tool divides the after-tax pile by cumulative
+            inflation to show real value in today's rupees.
+          </p>
+
+          <h2>Worked example using the default values</h2>
+          <p>
+            Suppose you start with ₹15,000 per month. Each year, you raise that SIP by 10 percent
+            to match pay raises. You aim for a 12 percent annual return, assume 6 percent inflation,
+            and stay invested for 15 years.
+          </p>
+          <p>
+            By year 15, your total cash put in reaches ₹57,19,047. Compounding grows that to a
+            nominal corpus of ₹1,24,12,077. Your raw gain sits at ₹66,93,030. Subtract the ₹1.25
+            lakh exemption and tax the rest at 12.5 percent. That gives an estimated LTCG tax bill
+            of ₹8,21,004.
+          </p>
+          <p>
+            After tax, you hold about ₹1.16 crore in future money. Now adjust for 6 percent annual
+            inflation over 15 years. Prices rise roughly 2.4 times in that span. Your real buying
+            power in today's rupees drops to ₹48,36,550. Seeing ₹48.4 lakh instead of ₹1.24 crore
+            helps families set goals they can actually live on.
+          </p>
+
+          <h2>Why step-up SIPs beat flat SIPs</h2>
+          <p>
+            Prices climb every year, and salaries often climb too. Keeping the same ₹15,000 deposit
+            for 15 years means you save less in real terms every single year. A 10 percent annual
+            step-up fights that drift. It also puts more money to work while you still have years
+            left to compound.
+          </p>
+
+          <h2>How to stress-test your plan</h2>
+          <p>
+            Running one rosy scenario hides risk. Run three quick tests instead. First, keep your
+            return at 12 percent as a middle case. Next, drop it to 9 percent and raise inflation
+            to 7 percent. That shows whether your goal still works in a tough decade. Last, try
+            setting the step-up to zero so you see the true cost of flat monthly deposits.
+          </p>
+          <p>
+            If your goal sits under five years away, equity SIPs carry high swing risk. Markets can
+            stay flat or drop right when you need tuition or a home down payment. Most savers shift
+            money into short-term debt funds or deposits as the target date gets close.
+          </p>
+
+          <h2>Caveats and what the calculator leaves out</h2>
+          <p>
+            Real equity funds do not climb in a smooth straight line. Keep these limits in mind
+            when planning:
+          </p>
+          <ul>
+            <li>
+              <strong>Sequence of returns:</strong> A sharp market drop in year 14 hurts much more
+              than a drop in year 3. Returns never arrive evenly.
+            </li>
+            <li>
+              <strong>Tax rule changes:</strong> Lawmakers can change capital gains rates or the
+              ₹1.25 lakh exempt limit before you sell.
+            </li>
+            <li>
+              <strong>Staggered exits:</strong> Selling units over several tax years lets you use
+              the ₹1.25 lakh exemption more than once. That trims the real tax bill.
+            </li>
+            <li>
+              <strong>Fund fees and exit loads:</strong> Direct plans charge lower expense ratios
+              than regular plans. Use net return estimates after fees.
+            </li>
+            <li>
+              <strong>Short-term gains:</strong> Units bought in the final 12 months before exit
+              face short-term capital gains tax rules, which are higher than LTCG.
+            </li>
+          </ul>
+          <p>
+            If you want to compare tax slabs while planning monthly savings, try our{' '}
+            <a href="/tools/india-income-tax-regime-calculator/">India income tax regime calculator</a>{' '}
+            or check your debt goals with the{' '}
+            <a href="/tools/home-loan-emi-prepayment-calculator/">home loan EMI prepayment calculator</a>.
+          </p>
+
+          <h2>Frequently asked questions</h2>
+          <h3>Is a 12 percent equity return guaranteed?</h3>
+          <p>
+            No. Stocks swing widely from year to year. Twelve percent is a common long-run planning
+            guess for broad Indian equity funds, not a fixed promise. Try testing 9 or 10 percent
+            to see a cautious case.
+          </p>
+          <h3>What does real value in today's rupees mean?</h3>
+          <p>
+            It tells you what your future money could buy at today's shop prices. If your real
+            value is ₹48 lakh, it buys roughly what ₹48 lakh buys right now.
+          </p>
+          <h3>Why does the tax hit look so large in a single year?</h3>
+          <p>
+            This model assumes you cash out every rupee on the last day. Pulling out only what you
+            need each year keeps more money compounding and lets you claim the exempt slice yearly.
+          </p>
+          <h3>Does this tool offer investment advice?</h3>
+          <p>
+            No. All figures are strictly for learning and rough budgeting. Talk to a SEBI-registered
+            adviser before picking funds or making tax plans.
+          </p>
+
+          <h2>Related reporting</h2>
+          <p>
+            For background on retail inflows into domestic equity funds, read{' '}
+            <a href="/articles/india-retail-equity-sip-investing-boom/">India's retail equity SIP investing boom</a>{' '}
+            and our analysis of{' '}
+            <a href="/articles/global-central-banks-rate-path-2026/">global central bank rate paths</a>.
+            Outputs are strictly educational and do not constitute investment advice.
+          </p>
+        </div>
+      </div>
+      <EditorialRail mode="static" />
+    </div>
+  </div>
+
+  <script>
+    function initSipCalc() {
+      const ids = ['sip-amt', 'sip-step', 'sip-ret', 'sip-inf', 'sip-yrs'];
+      const els = ids.map((id) => document.getElementById(id) as HTMLInputElement | null);
+      if (els.some((el) => !el)) return;
+
+      const invEl = document.getElementById('sip-invested')!;
+      const nomEl = document.getElementById('sip-nominal')!;
+      const taxEl = document.getElementById('sip-tax')!;
+      const realEl = document.getElementById('sip-real')!;
+
+      const fmtInr = (n: number) =>
+        new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 }).format(n);
+
+      const update = () => {
+        const startSip = Math.max(0, Number(els[0]!.value) || 0);
+        const stepPct = Math.max(0, Number(els[1]!.value) || 0) / 100;
+        const annualRet = Math.max(0, Number(els[2]!.value) || 0) / 100;
+        const infPct = Math.max(0, Number(els[3]!.value) || 0) / 100;
+        const yrs = Math.min(40, Math.max(1, Math.round(Number(els[4]!.value) || 1)));
+
+        const monthlyRate = Math.pow(1 + annualRet, 1 / 12) - 1;
+        let corpus = 0;
+        let invested = 0;
+        let monthlySip = startSip;
+
+        for (let y = 0; y < yrs; y++) {
+          for (let m = 0; m < 12; m++) {
+            invested += monthlySip;
+            corpus = (corpus + monthlySip) * (1 + monthlyRate);
+          }
+          monthlySip *= 1 + stepPct;
+        }
+
+        const gain = Math.max(0, corpus - invested);
+        const taxable = Math.max(0, gain - 125000);
+        const tax = taxable * 0.125;
+        const postTax = corpus - tax;
+        const realValue = postTax / Math.pow(1 + infPct, yrs);
+
+        invEl.textContent = fmtInr(invested);
+        nomEl.textContent = fmtInr(corpus);
+        taxEl.textContent = fmtInr(tax);
+        realEl.textContent = fmtInr(realValue);
+      };
+
+      els.forEach((el) => el!.addEventListener('input', update));
+      update();
+    }
+    document.addEventListener('astro:page-load', initSipCalc);
+  </script>
+</BaseLayout>

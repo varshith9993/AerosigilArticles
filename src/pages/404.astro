@@ -27,14 +27,14 @@ const latestArticles = (await getCollection('articles'))
     <h1>Page Not Found</h1>
     <p>
       The dispatch or section you requested may have moved or does not exist at this address. You
-      can <a href="/search" style="color: var(--accent-crimson); text-decoration: underline;">search the archive</a>,
-      browse the <a href="/sitemap" style="color: var(--accent-crimson); text-decoration: underline;">HTML sitemap</a>,
+      can <a href="/search/" style="color: var(--accent-crimson); text-decoration: underline;">search the archive</a>,
+      browse the <a href="/sitemap/" style="color: var(--accent-crimson); text-decoration: underline;">HTML sitemap</a>,
       or pick a section below.
     </p>
 
     <div class="notfound-sections">
       {CATEGORY_LIST.map((cat) => (
-        <a href={`/category/${cat.slug}`} class="notfound-cat-link">
+        <a href={`/category/${cat.slug}/`} class="notfound-cat-link">
           {cat.label}
         </a>
       ))}
@@ -44,7 +44,7 @@ const latestArticles = (await getCollection('articles'))
     <div class="notfound-grid">
       {latestArticles.map((article) => (
         <article class="notfound-card">
-          <a href={`/articles/${article.slug}`} class="story-link">
+          <a href={`/articles/${article.slug}/`} class="story-link">
             <span class="kicker">{getCategoryLabel(article.data.category)}</span>
             <h3 class="secondary-title story-headline" style="margin-top: 4px;">
               {article.data.title}

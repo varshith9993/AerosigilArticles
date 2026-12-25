@@ -1,0 +1,270 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import EditorialRail from '../../components/EditorialRail.astro';
+---
+
+<BaseLayout
+  title="India Income Tax Regime Calculator FY 2026-27 | Aerosigil"
+  description="Compare India's FY 2026-27 New and Old income tax regimes with standard deductions, 80C, 80D, HRA, home loan interest, Section 87A rebate, and 4% cess."
+  keywords={['India income tax calculator FY 2026-27', 'new vs old tax regime calculator', 'Section 87A rebate 2026', '80C HRA tax comparison', 'Indian income tax slabs']}
+>
+  <div class="container static-page">
+    <div class="static-layout">
+      <div class="static-main">
+        <span class="kicker">Interactive Tool / India &amp; Personal Finance</span>
+        <h1>India Income Tax Regime Calculator (FY 2026-27)</h1>
+        <p>
+          India's New Tax Regime keeps widening the gap for salaried taxpayers who do not chase
+          every exemption. Still, high rent, a home loan, and full 80C and 80D deductions can tip
+          the math back to the Old Regime. Enter your gross income and deductions below to compare
+          both regimes side by side, including Section 87A rebate and the 4 percent cess.
+        </p>
+
+        <section class="tool-panel" aria-label="India income tax regime calculator">
+          <div class="tool-grid">
+            <label class="tool-field">
+              <span>Gross annual income (&#8377;)</span>
+              <input id="tax-gross" type="number" min="0" step="any" value="1800000" />
+            </label>
+            <label class="tool-field">
+              <span>Section 80C deduction (Old, max &#8377;1.5L)</span>
+              <input id="tax-80c" type="number" min="0" max="150000" step="any" value="150000" />
+            </label>
+            <label class="tool-field">
+              <span>Section 80D health insurance (Old)</span>
+              <input id="tax-80d" type="number" min="0" step="any" value="25000" />
+            </label>
+            <label class="tool-field">
+              <span>HRA exemption claimed (Old)</span>
+              <input id="tax-hra" type="number" min="0" step="any" value="180000" />
+            </label>
+            <label class="tool-field">
+              <span>Home loan interest Sec 24(b) (Old, max &#8377;2L)</span>
+              <input id="tax-home" type="number" min="0" max="200000" step="any" value="0" />
+            </label>
+            <label class="tool-field">
+              <span>Other eligible Old Regime deductions (e.g. NPS 80CCD(1B))</span>
+              <input id="tax-other" type="number" min="0" step="any" value="50000" />
+            </label>
+          </div>
+
+          <div class="tool-results" aria-live="polite">
+            <div class="tool-stat">
+              <span class="tool-stat-label">New Regime Tax (incl. 4% cess)</span>
+              <strong id="tax-new-total" class="tool-stat-value tabular">&#8377;0</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Old Regime Tax (incl. 4% cess)</span>
+              <strong id="tax-old-total" class="tool-stat-value tabular">&#8377;0</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">New Regime Taxable Income</span>
+              <strong id="tax-new-taxable" class="tool-stat-value tabular">&#8377;0</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Old Regime Taxable Income</span>
+              <strong id="tax-old-taxable" class="tool-stat-value tabular">&#8377;0</strong>
+            </div>
+            <div class="tool-stat tool-stat--wide">
+              <span class="tool-stat-label">Verdict</span>
+              <strong id="tax-verdict" class="tool-stat-value">Calculating...</strong>
+            </div>
+          </div>
+        </section>
+
+        <div class="prose" style="margin-top: 32px;">
+          <h2>How FY 2026-27 tax slabs work</h2>
+          <p>
+            The New Tax Regime applies a flat Rs 75,000 standard deduction for salaried individuals
+            and pensioners. After that deduction, taxable income falls into seven progressive slabs:
+            0 percent up to Rs 4 lakh, 5 percent from Rs 4 lakh to Rs 8 lakh, 10 percent from Rs 8
+            lakh to Rs 12 lakh, 15 percent from Rs 12 lakh to Rs 16 lakh, 20 percent from Rs 16
+            lakh to Rs 20 lakh, 25 percent from Rs 20 lakh to Rs 24 lakh, and 30 percent above Rs
+            24 lakh.
+          </p>
+          <p>
+            Under Section 87A for the New Regime, resident individuals with taxable income up to Rs
+            12 lakh get a rebate of up to Rs 60,000. That wipes out base tax on salaries up to Rs
+            12.75 lakh after the standard deduction. Marginal relief also kicks in just above Rs 12
+            lakh so your extra tax never exceeds the income earned above that threshold.
+          </p>
+          <p>
+            The Old Tax Regime gives a Rs 50,000 standard deduction plus itemized claims such as
+            Section 80C (capped at Rs 1.5 lakh), Section 80D health insurance, House Rent Allowance
+            exemption, self-occupied home loan interest under Section 24(b) (capped at Rs 2 lakh),
+            and extra NPS contributions under 80CCD(1B). Its slabs are 0 percent up to Rs 2.5
+            lakh, 5 percent from Rs 2.5 lakh to Rs 5 lakh, 20 percent from Rs 5 lakh to Rs 10 lakh,
+            and 30 percent above Rs 10 lakh. Section 87A wipes out base tax only if taxable income
+            stays at or below Rs 5 lakh. Both regimes add a 4 percent health and education cess on
+            final tax.
+          </p>
+
+          <h2>Worked example: salaried earner at Rs 18,00,000</h2>
+          <p>
+            Suppose a salaried professional earns Rs 18,00,000 a year, maxes out Rs 1,50,000 in
+            80C, pays Rs 25,000 in 80D health insurance, claims Rs 1,80,000 in HRA, and puts Rs
+            50,000 into NPS under 80CCD(1B).
+          </p>
+          <p>
+            Under the New Regime, subtracting the Rs 75,000 standard deduction leaves Rs 17,25,000
+            of taxable income. Slab tax works out to Rs 0 on the first Rs 4 lakh, Rs 20,000 on Rs 4
+            to 8 lakh, Rs 40,000 on Rs 8 to 12 lakh, Rs 60,000 on Rs 12 to 16 lakh, and Rs 25,000
+            on the remaining Rs 1.25 lakh at 20 percent. Base tax equals Rs 1,45,000. Adding 4
+            percent cess brings the New Regime total to Rs 1,50,800.
+          </p>
+          <p>
+            Under the Old Regime, total deductions come to Rs 4,55,000 (Rs 50,000 standard plus Rs
+            4,05,000 itemized). Taxable income drops to Rs 13,45,000. Slab tax equals Rs 12,500 on
+            Rs 2.5 to 5 lakh, Rs 1,00,000 on Rs 5 to 10 lakh, and Rs 1,03,500 on Rs 3.45 lakh at 30
+            percent. Base tax hits Rs 2,16,000. With 4 percent cess, the Old Regime bill climbs to
+            Rs 2,24,640. The New Regime saves Rs 73,840 in this example.
+          </p>
+
+          <h2>Caveats and high-income rules</h2>
+          <p>
+            This calculator omits surcharges that apply when taxable income passes Rs 50 lakh (10
+            percent, 15 percent, or 25 percent depending on the bracket and regime). It also
+            assumes you are under age 60 and a resident individual, since senior citizens receive
+            higher basic exemption limits under the Old Regime. Capital gains taxed at special
+            rates, such as listed equity LTCG and STCG, sit outside regular slab calculations.
+          </p>
+          <p>
+            Remember that employer NPS contributions under Section 80CCD(2) remain deductible even
+            in the New Regime, up to 14 percent of basic salary for private and government
+            employees. If you receive that perk, subtract it from your gross income before running
+            the New Regime comparison. Treat every figure here as a planning estimate and confirm
+            final filings with a chartered accountant.
+          </p>
+          <p>
+            Tax savings often free up cash flow for long-term equity investing. Read our analysis of{' '}
+            <a href="/articles/india-retail-equity-sip-investing-boom/">India's retail SIP investing surge</a>{' '}
+            and check how retirement math compounds in{' '}
+            <a href="/articles/pol-public-pension-entitlement-math/">public pension entitlement arithmetic</a>.
+          </p>
+
+          <h2>Frequently asked questions</h2>
+          <h3>When does the Old Regime still beat the New Regime?</h3>
+          <p>
+            At an Rs 18 lakh salary, you usually need well over Rs 6.5 lakh in combined Old Regime
+            deductions just to break even with the New Regime. That typically happens only when a
+            taxpayer combines high HRA in a metro city, Rs 2 lakh of home loan interest, full 80C,
+            80D, and NPS.
+          </p>
+          <h3>Is Rs 12.75 lakh completely tax free for everyone?</h3>
+          <p>
+            Only salaried individuals and pensioners get the Rs 75,000 standard deduction that
+            lifts the zero-tax ceiling to Rs 12.75 lakh. Business owners and freelancers without
+            salary income hit the Section 87A ceiling at Rs 12 lakh of net taxable income.
+          </p>
+          <h3>Does Section 87A apply to capital gains?</h3>
+          <p>
+            No. Special-rate income such as equity STCG under Section 111A and LTCG under Section
+            112A is excluded from the New Regime Section 87A rebate.
+          </p>
+          <h3>How do interest rates affect tax-saving debt options?</h3>
+          <p>
+            Fixed-income yields move alongside central bank policy. Read our dispatch on{' '}
+            <a href="/articles/global-central-banks-rate-path-2026/">global central banks and the 2026 rate path</a>{' '}
+            for context on post-tax returns.
+          </p>
+        </div>
+      </div>
+      <EditorialRail mode="static" />
+    </div>
+  </div>
+
+  <script>
+    function initIndiaTaxCalc() {
+      const ids = ['tax-gross', 'tax-80c', 'tax-80d', 'tax-hra', 'tax-home', 'tax-other'];
+      const els = ids.map((id) => document.getElementById(id) as HTMLInputElement | null);
+      if (els.some((el) => !el)) return;
+
+      const newTotalEl = document.getElementById('tax-new-total')!;
+      const oldTotalEl = document.getElementById('tax-old-total')!;
+      const newTaxableEl = document.getElementById('tax-new-taxable')!;
+      const oldTaxableEl = document.getElementById('tax-old-taxable')!;
+      const verdictEl = document.getElementById('tax-verdict')!;
+
+      const fmtINR = (n: number) =>
+        new Intl.NumberFormat('en-IN', {
+          style: 'currency',
+          currency: 'INR',
+          maximumFractionDigits: 0,
+        }).format(n);
+
+      const calcNewBaseTax = (taxable: number) => {
+        if (taxable <= 1200000) return 0;
+        let tax = 0;
+        const slabs: Array<[number, number, number]> = [
+          [400000, 800000, 0.05],
+          [800000, 1200000, 0.1],
+          [1200000, 1600000, 0.15],
+          [1600000, 2000000, 0.2],
+          [2000000, 2400000, 0.25],
+          [2400000, Infinity, 0.3],
+        ];
+        for (const [low, high, rate] of slabs) {
+          if (taxable > low) {
+            tax += (Math.min(taxable, high) - low) * rate;
+          }
+        }
+        // Section 87A marginal relief just above Rs 12 lakh
+        const excessOver12L = taxable - 1200000;
+        if (tax > excessOver12L) {
+          tax = excessOver12L;
+        }
+        return tax;
+      };
+
+      const calcOldBaseTax = (taxable: number) => {
+        if (taxable <= 500000) return 0;
+        let tax = 0;
+        const slabs: Array<[number, number, number]> = [
+          [250000, 500000, 0.05],
+          [500000, 1000000, 0.2],
+          [1000000, Infinity, 0.3],
+        ];
+        for (const [low, high, rate] of slabs) {
+          if (taxable > low) {
+            tax += (Math.min(taxable, high) - low) * rate;
+          }
+        }
+        return tax;
+      };
+
+      const update = () => {
+        const gross = Math.max(0, Number(els[0]!.value) || 0);
+        const ded80c = Math.min(150000, Math.max(0, Number(els[1]!.value) || 0));
+        const ded80d = Math.max(0, Number(els[2]!.value) || 0);
+        const dedHra = Math.max(0, Number(els[3]!.value) || 0);
+        const dedHome = Math.min(200000, Math.max(0, Number(els[4]!.value) || 0));
+        const dedOther = Math.max(0, Number(els[5]!.value) || 0);
+
+        const newTaxable = Math.max(0, gross - 75000);
+        const oldDeductions = 50000 + ded80c + ded80d + dedHra + dedHome + dedOther;
+        const oldTaxable = Math.max(0, gross - oldDeductions);
+
+        const newTotal = Math.round(calcNewBaseTax(newTaxable) * 1.04);
+        const oldTotal = Math.round(calcOldBaseTax(oldTaxable) * 1.04);
+
+        newTotalEl.textContent = fmtINR(newTotal);
+        oldTotalEl.textContent = fmtINR(oldTotal);
+        newTaxableEl.textContent = fmtINR(newTaxable);
+        oldTaxableEl.textContent = fmtINR(oldTaxable);
+
+        const diff = oldTotal - newTotal;
+        if (diff > 0) {
+          verdictEl.textContent = `New Regime is better by ${fmtINR(diff)} per year.`;
+        } else if (diff < 0) {
+          verdictEl.textContent = `Old Regime is better by ${fmtINR(Math.abs(diff))} per year.`;
+        } else {
+          verdictEl.textContent = 'Both regimes produce the exact same tax bill.';
+        }
+      };
+
+      els.forEach((el) => el!.addEventListener('input', update));
+      update();
+    }
+    document.addEventListener('astro:page-load', initIndiaTaxCalc);
+  </script>
+</BaseLayout>

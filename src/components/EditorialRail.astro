@@ -19,6 +19,7 @@ const {
   mode = 'static',
 } = Astro.props;
 
+const toWebp = (p: string) => p.replace(/\.jpe?g$/i, '.webp');
 const allArticles = (await getCollection('articles')).sort(
   (a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime()
 );
@@ -48,16 +49,19 @@ const explainersList = allArticles
     <ul class="rail-story-list">
       {primaryList.map((item) => (
         <li class="rail-story-item">
-          <a href={`/articles/${item.slug}`} class="rail-story-link rail-story-card">
-            <img
-              src={item.data.heroImage}
-              alt={item.data.heroAlt}
-              class="rail-thumb"
-              width="88"
-              height="62"
-              loading="lazy"
-              decoding="async"
-            />
+          <a href={`/articles/${item.slug}/`} class="rail-story-link rail-story-card">
+            <picture>
+              <source srcset={toWebp(item.data.heroImage)} type="image/webp" />
+              <img
+                src={item.data.heroImage}
+                alt={item.data.heroAlt}
+                class="rail-thumb"
+                width="88"
+                height="62"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
             <span class="rail-story-text">
               <span class="rail-story-title">{item.data.title}</span>
               <span class="rail-story-meta">
@@ -74,21 +78,24 @@ const explainersList = allArticles
     <section class="rail-block rail-explainers">
       <div class="rail-header">
         <h2 class="rail-heading">Explainers</h2>
-        <a href="/category/explainers" class="rail-more">All</a>
+        <a href="/category/explainers/" class="rail-more">All</a>
       </div>
       <ul class="rail-story-list">
         {explainersList.map((item) => (
           <li class="rail-story-item">
-            <a href={`/articles/${item.slug}`} class="rail-story-link rail-story-card">
-              <img
-                src={item.data.heroImage}
-                alt={item.data.heroAlt}
-                class="rail-thumb"
-                width="88"
-                height="62"
-                loading="lazy"
-                decoding="async"
-              />
+            <a href={`/articles/${item.slug}/`} class="rail-story-link rail-story-card">
+              <picture>
+                <source srcset={toWebp(item.data.heroImage)} type="image/webp" />
+                <img
+                  src={item.data.heroImage}
+                  alt={item.data.heroAlt}
+                  class="rail-thumb"
+                  width="88"
+                  height="62"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
               <span class="rail-story-text">
                 <span class="rail-story-title">{item.data.title}</span>
                 <span class="rail-story-meta">{formatPubDate(item.data.pubDate)}</span>
@@ -108,7 +115,7 @@ const explainersList = allArticles
       {CATEGORY_LIST.map((cat) => (
         <li>
           <a
-            href={`/category/${cat.slug}`}
+            href={`/category/${cat.slug}/`}
             class:list={['rail-section-link', { active: currentCategory === cat.slug }]}
           >
             {cat.navLabel}
@@ -124,17 +131,18 @@ const explainersList = allArticles
         <h2 class="rail-heading">Publication &amp; Policies</h2>
       </div>
       <ul class="rail-policy-list">
-        <li><a href="/about">About Aerosigil</a></li>
-        <li><a href="/editorial-desk">Aerosigil Editorial Desk</a></li>
-        <li><a href="/editorial-policy">Editorial Policy</a></li>
-        <li><a href="/contact">Contact</a></li>
-        <li><a href="/privacy-policy">Privacy Policy</a></li>
-        <li><a href="/cookie-policy">Cookie Policy</a></li>
-        <li><a href="/terms">Terms &amp; Conditions</a></li>
-        <li><a href="/advertising-disclosure">Advertising Disclosure</a></li>
-        <li><a href="/disclaimer">Disclaimer</a></li>
-        <li><a href="/dmca">DMCA</a></li>
-        <li><a href="/sitemap">HTML Sitemap</a></li>
+        <li><a href="/about/">About Aerosigil</a></li>
+        <li><a href="/tools/">Research Tools</a></li>
+        <li><a href="/editorial-desk/">Aerosigil Editorial Desk</a></li>
+        <li><a href="/editorial-policy/">Editorial Policy</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="/cookie-policy/">Cookie Policy</a></li>
+        <li><a href="/terms/">Terms &amp; Conditions</a></li>
+        <li><a href="/advertising-disclosure/">Advertising Disclosure</a></li>
+        <li><a href="/disclaimer/">Disclaimer</a></li>
+        <li><a href="/dmca/">DMCA</a></li>
+        <li><a href="/sitemap/">HTML Sitemap</a></li>
       </ul>
     </section>
   )}

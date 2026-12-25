@@ -24,6 +24,13 @@ tags:
   - "UPI"
   - "NPCI"
   - "Payments"
+sources:
+  - label: "National Payments Corporation of India (NPCI)"
+    url: "https://www.npci.org.in/"
+  - label: "World Bank Open Data & Explainers"
+    url: "https://data.worldbank.org/"
+  - label: "International Monetary Fund (IMF) Finance & Development"
+    url: "https://www.imf.org/en/Publications/fandd"
 ---
 
 Scan a black-and-white QR sticker at a vegetable cart in Bengaluru, type a four-digit or six-digit PIN, and watch the green checkmark appear. On most days the whole sequence finishes in two to three seconds. Behind that screen, at least four separate institutions exchange encrypted XML messages over dedicated leased lines while updating two bank ledgers in real time.

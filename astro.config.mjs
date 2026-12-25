@@ -5,7 +5,7 @@ export default defineConfig({
   site: 'https://aerosigil.com',
   output: 'static',
   integrations: [sitemap()],
-  trailingSlash: 'never',
+  trailingSlash: 'always',
   prefetch: {
     prefetchAll: true,
     defaultStrategy: 'hover',

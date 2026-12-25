@@ -1,0 +1,240 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import EditorialRail from '../../components/EditorialRail.astro';
+---
+
+<BaseLayout
+  title="Cloud GPU Power & PUE Calculator | Aerosigil"
+  description="Estimate IT load MW, facility MW, monthly MWh, and annual electricity bills for AI GPU clusters using TDP, server overhead, PUE, and power tariffs."
+  keywords={['GPU power calculator', 'data center PUE calculator', 'AI cluster electricity cost', 'megawatt GPU cluster estimator', 'data center IT load']}
+>
+  <div class="container static-page">
+    <div class="static-layout">
+      <div class="static-main">
+        <span class="kicker">Interactive Tool / AI &amp; Infrastructure</span>
+        <h1>Cloud GPU Power &amp; PUE Calculator</h1>
+        <p>
+          Chip datasheets quote bare GPU TDP, yet a real data center draws far more power from the
+          grid. Host CPUs, networking switches, memory, power conversion losses, and cooling plants
+          all stack on top. Adjust the cluster size, overhead multiplier, PUE, and tariff below to
+          estimate megawatt demand and annual electricity spend.
+        </p>
+
+        <section class="tool-panel" aria-label="Cloud GPU power and PUE calculator">
+          <div class="tool-grid">
+            <label class="tool-field">
+              <span>GPU count</span>
+              <input id="gpu-count" type="number" min="1" step="any" value="1024" />
+            </label>
+            <label class="tool-field">
+              <span>TDP per GPU (watts)</span>
+              <input id="gpu-tdp" type="number" min="50" step="any" value="700" />
+            </label>
+            <label class="tool-field">
+              <span>Server overhead multiplier</span>
+              <input id="gpu-overhead" type="number" min="1" max="3" step="any" value="1.25" />
+            </label>
+            <label class="tool-field">
+              <span>Facility PUE</span>
+              <input id="gpu-pue" type="number" min="1" max="3" step="any" value="1.35" />
+            </label>
+            <label class="tool-field">
+              <span>Electricity tariff ($ / kWh)</span>
+              <input id="gpu-tariff" type="number" min="0" step="any" value="0.08" />
+            </label>
+            <label class="tool-field">
+              <span>Average utilization factor (%)</span>
+              <input id="gpu-util" type="number" min="1" max="100" step="any" value="100" />
+            </label>
+          </div>
+
+          <div class="tool-results" aria-live="polite">
+            <div class="tool-stat">
+              <span class="tool-stat-label">Total IT Load (MW)</span>
+              <strong id="gpu-it-mw" class="tool-stat-value tabular">0 MW</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Total Facility Load (MW)</span>
+              <strong id="gpu-fac-mw" class="tool-stat-value tabular">0 MW</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Monthly Energy (MWh)</span>
+              <strong id="gpu-monthly-mwh" class="tool-stat-value tabular">0 MWh</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Annual Power Bill</span>
+              <strong id="gpu-annual-bill" class="tool-stat-value tabular">$0</strong>
+            </div>
+            <div class="tool-stat tool-stat--wide">
+              <span class="tool-stat-label">Grid &amp; Cooling Summary</span>
+              <strong id="gpu-summary" class="tool-stat-value">Calculating...</strong>
+            </div>
+          </div>
+        </section>
+
+        <div class="prose" style="margin-top: 32px;">
+          <h2>How data center power math works</h2>
+          <p>
+            Start with raw accelerator draw: multiply GPU count by TDP watts per GPU. That gives
+            you GPU-only power in watts. Next, multiply by the server overhead multiplier to cover
+            host CPUs, high-bandwidth RAM, NVMe drives, InfiniBand or Ethernet optics, and internal
+            power supply losses. Divide by 1,000,000 to convert watts into IT megawatts (MW).
+          </p>
+          <p>
+            Facility Power Usage Effectiveness (PUE) measures how much extra power the building
+            consumes for cooling, chillers, pumps, lighting, and uninterruptible power supplies
+            (UPS). Multiply IT MW by PUE to get total facility MW at the utility meter.
+          </p>
+          <p>
+            To estimate energy consumed over time, multiply facility MW by your average utilization
+            factor and the number of hours in a month (730 hours on average, or 8,760 hours per
+            year). Multiply monthly MWh by 1,000 to get kWh, then multiply by your electricity
+            tariff per kWh.
+          </p>
+
+          <h2>Worked example: 1,024-GPU training cluster</h2>
+          <p>
+            Suppose an AI lab deploys 1,024 GPUs rated at 700 watts TDP each. Bare GPU power equals
+            716.8 kW, or 0.7168 MW. Apply a 1.25x server overhead multiplier for CPUs, networking,
+            and PSU conversion losses, and IT load rises to 0.896 MW (896 kW).
+          </p>
+          <p>
+            Now place those racks in a modern air- or rear-door-cooled facility with a PUE of 1.35.
+            Total facility draw at the substation hits 1.2096 MW. At 100 percent continuous draw
+            over 730 hours, the cluster pulls about 883 MWh per month, or roughly 10,596 MWh over a
+            full 8,760-hour year.
+          </p>
+          <p>
+            At an industrial electricity tariff of $0.08 per kWh, the annual electricity bill comes
+            to about $847,688. Double the cluster to 10,000 next-generation 1,200 W GPUs with a 1.20
+            PUE, and you suddenly need an 18 MW substation hookup and more than $12 million per
+            year in power alone.
+          </p>
+
+          <h2>How power density reshapes rack design</h2>
+          <p>
+            Traditional enterprise racks drew 5 to 10 kW each, which raised floors and perimeter
+            air conditioners could cool easily. Modern AI training racks push past 40 kW, and the
+            newest liquid-cooled cabinets cross 100 kW in a single footprint. That density forces
+            operators to redesign plumbing, floor loading, and electrical busways from scratch.
+          </p>
+          <p>
+            Even a small improvement in PUE pays back fast at hyperscale. Lowering PUE from 1.45
+            to 1.20 on a 10 MW IT hall trims 2.5 MW of non-compute waste. Over 8,760 hours a year,
+            that saves 21,900 MWh. At $0.08 per kWh, the operator keeps an extra $1.75 million per
+            year in operating cash flow while freeing up substation capacity for more GPUs.
+          </p>
+          <p>
+            Geography also decides where large training runs land. Regions with surplus hydro,
+            nuclear, or solar-plus-storage power often offer industrial rates between $0.03 and
+            $0.06 per kWh, cutting annual operating costs in half compared to crowded coastal grids
+            where tariffs pass $0.12 per kWh.
+          </p>
+          <p>
+            Water consumption tracks cooling choice closely. Evaporative towers keep PUE low in dry
+            climates while consuming millions of litres per megawatt each year. Closed-loop liquid
+            chillers cut water draw dramatically, though they trade that savings for slightly
+            higher summer electricity demand when ambient air temperatures climb.
+          </p>
+
+          <h2>Caveats and grid realities</h2>
+          <p>
+            Peak utility provisioning always uses 100 percent nameplate load, even if your software
+            averages 70 to 85 percent GPU utilization during training runs. Utilities size
+            transformers, switchgear, and backup diesel generators for worst-case spikes so the
+            building never trips a breaker during synchronous all-reduce steps.
+          </p>
+          <p>
+            Cooling technology drives PUE more than any other factor. Older enterprise halls run at
+            PUE 1.6 to 1.8. Hyperscale evaporative sites approach 1.15 to 1.25. Direct-to-chip
+            liquid cooling helps tame 1,000 W+ GPUs, letting operators run higher water
+            temperatures and cut chiller electricity.
+          </p>
+          <p>
+            Electricity rates are only one piece of the bill. Many markets charge monthly demand
+            fees based on peak MW draw, plus substation construction deposits that can take years
+            to clear. Read our reporting on the{' '}
+            <a href="/articles/hyperscale-data-center-power-crunch/">hyperscale data center power crunch</a>{' '}
+            and{' '}
+            <a href="/articles/us-electric-grid-ai-power-demand/">US electric grid capacity for AI</a>{' '}
+            to see how utilities price large loads.
+          </p>
+
+          <h2>Frequently asked questions</h2>
+          <h3>What is a realistic server overhead multiplier?</h3>
+          <p>
+            Standard 8-GPU servers with dual CPUs and InfiniBand networking typically fall between
+            1.20x and 1.35x relative to bare GPU TDP. Higher-density liquid-cooled rack systems can
+            dip slightly lower, while storage-heavy inference clusters push higher.
+          </p>
+          <h3>Why do inference and training show different utilization?</h3>
+          <p>
+            Large pre-training runs often keep GPUs near 80 to 95 percent of TDP continuously for
+            weeks. Live inference traffic rises and falls with user demand, so daily average draw
+            frequently sits between 45 and 70 percent.
+          </p>
+          <h3>How do custom ASICs change this equation?</h3>
+          <p>
+            Purpose-built inference chips strip out general-purpose circuits and raise tokens per
+            watt for specific transformer shapes. See our comparisons in{' '}
+            <a href="/articles/ai-custom-inference-asics-vs-gpus/">custom inference ASICs versus GPUs</a>,{' '}
+            <a href="/articles/nvidia-ai-capex-return-on-investment/">Nvidia AI capex economics</a>,
+            and{' '}
+            <a href="/articles/ai-sovereign-ai-cloud-clusters-procurement/">sovereign AI cloud procurement</a>.
+          </p>
+        </div>
+      </div>
+      <EditorialRail mode="static" />
+    </div>
+  </div>
+
+  <script>
+    function initGpuPowerCalc() {
+      const ids = ['gpu-count', 'gpu-tdp', 'gpu-overhead', 'gpu-pue', 'gpu-tariff', 'gpu-util'];
+      const els = ids.map((id) => document.getElementById(id) as HTMLInputElement | null);
+      if (els.some((el) => !el)) return;
+
+      const itMwEl = document.getElementById('gpu-it-mw')!;
+      const facMwEl = document.getElementById('gpu-fac-mw')!;
+      const monthMwhEl = document.getElementById('gpu-monthly-mwh')!;
+      const annualBillEl = document.getElementById('gpu-annual-bill')!;
+      const summaryEl = document.getElementById('gpu-summary')!;
+
+      const fmtMoney = (n: number) =>
+        new Intl.NumberFormat('en-US', {
+          style: 'currency',
+          currency: 'USD',
+          maximumFractionDigits: 0,
+        }).format(n);
+
+      const update = () => {
+        const count = Math.max(0, Number(els[0]!.value) || 0);
+        const tdpW = Math.max(0, Number(els[1]!.value) || 0);
+        const overhead = Math.max(1, Number(els[2]!.value) || 1);
+        const pue = Math.max(1, Number(els[3]!.value) || 1);
+        const tariff = Math.max(0, Number(els[4]!.value) || 0);
+        const util = Math.min(100, Math.max(0, Number(els[5]!.value) || 0)) / 100;
+
+        const itMw = (count * tdpW * overhead) / 1_000_000;
+        const facMw = itMw * pue;
+        const effectiveMw = facMw * util;
+        const monthlyMwh = effectiveMw * 730;
+        const annualMwh = effectiveMw * 8760;
+        const annualBill = annualMwh * 1000 * tariff;
+        const coolingMw = Math.max(0, facMw - itMw);
+
+        itMwEl.textContent = `${itMw.toFixed(3)} MW`;
+        facMwEl.textContent = `${facMw.toFixed(3)} MW`;
+        monthMwhEl.textContent = `${Math.round(monthlyMwh).toLocaleString('en-US')} MWh`;
+        annualBillEl.textContent = fmtMoney(annualBill);
+
+        const billPerMonth = annualBill / 12;
+        summaryEl.textContent = `Overhead cooling & UPS add ${coolingMw.toFixed(3)} MW (${((pue - 1) * 100).toFixed(0)}% above IT load). Estimated monthly power spend: ${fmtMoney(billPerMonth)}.`;
+      };
+
+      els.forEach((el) => el!.addEventListener('input', update));
+      update();
+    }
+    document.addEventListener('astro:page-load', initGpuPowerCalc);
+  </script>
+</BaseLayout>

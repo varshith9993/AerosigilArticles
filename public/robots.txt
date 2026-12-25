@@ -1,8 +1,14 @@
 User-agent: *
 Allow: /
+Disallow: /__/
+Disallow: /search-index.json
+Disallow: /search?
 
 User-agent: Googlebot
 Allow: /
+Disallow: /__/
+Disallow: /search-index.json
+Disallow: /search?
 
 User-agent: Mediapartners-Google
 Allow: /

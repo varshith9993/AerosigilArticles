@@ -24,13 +24,14 @@ const articles = (await getCollection('articles'))
 
 const leadArticle = articles[0] ?? null;
 const restArticles = articles.slice(1);
+const toWebp = (p: string) => p.replace(/\.jpe?g$/i, '.webp');
 const siteUrl = Astro.site?.toString().replace(/\/$/, '') ?? 'https://aerosigil.com';
 const collectionJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
   name: `${meta.label} — Aerosigil`,
   description: meta.description,
-  url: `${siteUrl}/category/${category}`,
+  url: `${siteUrl}/category/${category}/`,
 };
 ---
 
@@ -48,6 +49,13 @@ const collectionJsonLd = {
       <span class="kicker">Section</span>
       <h1 class="category-hero-title">{meta.label}</h1>
       <p class="category-hero-desc">{meta.description}</p>
+      <p class="category-editorial-overview">{meta.editorialOverview}</p>
+      {meta.toolHref && meta.toolLabel && (
+        <p class="category-tool-link-wrap">
+          <span class="meta-sep">Related tool:</span>{' '}
+          <a href={meta.toolHref} class="article-tool-link">{meta.toolLabel} &rarr;</a>
+        </p>
+      )}
     </header>
 
     {articles.length === 0 ? (
@@ -58,20 +66,25 @@ const collectionJsonLd = {
       <>
         {leadArticle && (
           <article class="category-lead">
-            <a href={`/articles/${leadArticle.slug}`} class="story-link">
-              <img
-                src={leadArticle.data.heroImage}
-                alt={leadArticle.data.heroAlt}
-                class="lead-image"
-                loading="eager"
-                fetchpriority="high"
-                decoding="async"
-              />
+            <a href={`/articles/${leadArticle.slug}/`} class="story-link">
+              <picture>
+                <source srcset={toWebp(leadArticle.data.heroImage)} type="image/webp" />
+                <img
+                  src={leadArticle.data.heroImage}
+                  alt={leadArticle.data.heroAlt}
+                  class="lead-image"
+                  width="1280"
+                  height="720"
+                  loading="eager"
+                  fetchpriority="high"
+                  decoding="async"
+                />
+              </picture>
             </a>
             <div>
               <span class="kicker">Lead Story</span>
               <h2 class="lead-title story-headline">
-                <a href={`/articles/${leadArticle.slug}`}>{leadArticle.data.title}</a>
+                <a href={`/articles/${leadArticle.slug}/`}>{leadArticle.data.title}</a>
               </h2>
               <p class="lead-deck">{leadArticle.data.description}</p>
               <div class="meta-line">
@@ -91,14 +104,19 @@ const collectionJsonLd = {
           <section class="category-grid" aria-label={`More in ${meta.label}`}>
             {restArticles.map((article) => (
               <article>
-                <a href={`/articles/${article.slug}`} class="story-link">
-                  <img
-                    src={article.data.heroImage}
-                    alt={article.data.heroAlt}
-                    class="story-thumb"
-                    loading="lazy"
-                    decoding="async"
-                  />
+                <a href={`/articles/${article.slug}/`} class="story-link">
+                  <picture>
+                    <source srcset={toWebp(article.data.heroImage)} type="image/webp" />
+                    <img
+                      src={article.data.heroImage}
+                      alt={article.data.heroAlt}
+                      class="story-thumb"
+                      width="640"
+                      height="400"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </picture>
                   <div style="margin-top: 12px;">
                     <h3 class="secondary-title story-headline">{article.data.title}</h3>
                     <p class="story-deck">{article.data.description}</p>

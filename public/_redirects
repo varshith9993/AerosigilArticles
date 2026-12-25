@@ -1,0 +1,14 @@
+https://www.aerosigil.com/* https://aerosigil.com/:splat 301!
+/sitemap.xml /sitemap-index.xml 301
+/author/varshith /editorial-desk/ 301
+/author/varshith/ /editorial-desk/ 301
+/category/clean-energy /category/climate-energy/ 301
+/category/clean-energy/ /category/climate-energy/ 301
+/category/smart-mobility /category/ai-tech/ 301
+/category/smart-mobility/ /category/ai-tech/ 301
+/why-aerosigil /about/ 301
+/why-aerosigil/ /about/ 301
+/community-guidelines /editorial-policy/ 301
+/community-guidelines/ /editorial-policy/ 301
+/guides /category/explainers/ 301
+/guides/ /category/explainers/ 301

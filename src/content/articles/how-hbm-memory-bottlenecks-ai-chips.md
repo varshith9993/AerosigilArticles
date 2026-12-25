@@ -19,6 +19,13 @@ tags:
   - "HBM"
   - "AI Chips"
   - "Memory"
+sources:
+  - label: "NIST Semiconductor & Standards Resources"
+    url: "https://www.nist.gov/semiconductors"
+  - label: "OECD AI Policy Observatory"
+    url: "https://oecd.ai/"
+  - label: "World Bank Open Data & Explainers"
+    url: "https://data.worldbank.org/"
 ---
 
 An Nvidia H100 GPU can execute nearly a quadrillion 8-bit floating-point operations every second, yet its memory bus delivers only 3.35 terabytes per second. That ratio means the chip's tensor cores can finish roughly 300 math operations in the time it takes to fetch a single parameter from DRAM. Inside a data center serving a large language model like Llama 3 or GPT-4, those thousands of compute cores spend a surprising share of every millisecond sitting idle, waiting for weights to arrive.

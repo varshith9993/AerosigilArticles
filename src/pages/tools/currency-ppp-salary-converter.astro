@@ -1,0 +1,257 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import EditorialRail from '../../components/EditorialRail.astro';
+---
+
+<BaseLayout
+  title="Currency PPP Salary Converter | Aerosigil"
+  description="Convert gross annual salary across India, US, UK, Japan, Germany, and Singapore using illustrative World Bank ICP PPP factors versus nominal FX rates."
+  keywords={['PPP salary converter', 'purchasing power parity calculator', 'India to US PPP salary', 'salary cost of living comparison', 'World Bank ICP PPP']}
+>
+  <div class="container static-page">
+    <div class="static-layout">
+      <div class="static-main">
+        <span class="kicker">Interactive Tool / Global Economics</span>
+        <h1>Currency PPP Salary Converter</h1>
+        <p>
+          Converting a salary at the market exchange rate tells you how many dollars a bank will
+          hand you at an airport. It says very little about what that income buys in rent,
+          groceries, childcare, or transit. Compare six major economies below using illustrative
+          purchasing power parity (PPP) factors alongside nominal foreign exchange rates.
+        </p>
+
+        <section class="tool-panel" aria-label="Currency PPP salary converter">
+          <div class="tool-grid">
+            <label class="tool-field">
+              <span>Source country</span>
+              <select id="ppp-from">
+                <option value="IN" selected>India (INR)</option>
+                <option value="US">United States (USD)</option>
+                <option value="GB">United Kingdom (GBP)</option>
+                <option value="JP">Japan (JPY)</option>
+                <option value="DE">Germany (EUR)</option>
+                <option value="SG">Singapore (SGD)</option>
+              </select>
+            </label>
+            <label class="tool-field">
+              <span>Target country</span>
+              <select id="ppp-to">
+                <option value="IN">India (INR)</option>
+                <option value="US" selected>United States (USD)</option>
+                <option value="GB">United Kingdom (GBP)</option>
+                <option value="JP">Japan (JPY)</option>
+                <option value="DE">Germany (EUR)</option>
+                <option value="SG">Singapore (SGD)</option>
+              </select>
+            </label>
+            <label class="tool-field">
+              <span>Current gross annual salary (source currency)</span>
+              <input id="ppp-salary" type="number" min="0" step="any" value="2500000" />
+            </label>
+          </div>
+
+          <div class="tool-results" aria-live="polite">
+            <div class="tool-stat">
+              <span class="tool-stat-label">PPP Equivalent Salary (target)</span>
+              <strong id="ppp-eq" class="tool-stat-value tabular">$0</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Nominal FX Equivalent (target)</span>
+              <strong id="ppp-fx" class="tool-stat-value tabular">$0</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Illustrative PPP Ratio</span>
+              <strong id="ppp-ratio" class="tool-stat-value tabular">1.00</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Nominal FX Rate</span>
+              <strong id="ppp-fx-rate" class="tool-stat-value tabular">1.00</strong>
+            </div>
+            <div class="tool-stat tool-stat--wide">
+              <span class="tool-stat-label">Purchasing Power Gap</span>
+              <strong id="ppp-note" class="tool-stat-value">Calculating...</strong>
+            </div>
+          </div>
+        </section>
+
+        <div class="prose" style="margin-top: 32px;">
+          <h2>How PPP conversion works</h2>
+          <p>
+            Every country in this calculator carries two numbers measured against the US dollar.
+            The first is an illustrative World Bank International Comparison Program (ICP) style
+            PPP conversion factor: how many units of local currency buy the same broad basket of
+            goods and services as $1 in the United States. The second is an approximate nominal FX
+            spot rate used by banks and markets.
+          </p>
+          <p>
+            To compute your PPP equivalent salary in the target country, the formula divides your
+            source salary by the source PPP factor and multiplies by the target PPP factor. To
+            compute the nominal FX equivalent, it divides by the source FX rate and multiplies by
+            the target FX rate. All six rates are clearly illustrative planning estimates rather
+            than live market quotes.
+          </p>
+          <p>
+            Look at the gap between the two numbers. When nominal FX sits much higher than PPP, the
+            local currency buys more everyday services than market exchange rates suggest. That
+            happens in lower-cost service economies like India and, more recently, in Japan after
+            years of yen depreciation.
+          </p>
+
+          <h2>Worked example: moving from Bengaluru to the United States</h2>
+          <p>
+            Take a software engineer earning Rs 25,00,000 gross per year in India. Suppose the
+            illustrative FX rate is Rs 84 per USD, and the illustrative ICP PPP factor is Rs 22.5
+            per USD.
+          </p>
+          <p>
+            At the bank exchange rate, Rs 25,00,000 converts to roughly $29,762. That looks tiny
+            compared to US salaries. Now divide Rs 25,00,000 by the 22.5 PPP factor instead. The
+            equivalent US gross income to maintain similar domestic purchasing power lands near
+            $111,111.
+          </p>
+          <p>
+            Run the reverse comparison for a worker moving from London to Singapore, or from Tokyo
+            to Frankfurt, and the gap narrows sharply. Between high-income economies, haircuts,
+            rent, and healthcare still differ, though traded goods like laptops, flights, and
+            phones cost nearly the same once converted at market FX.
+          </p>
+
+          <h2>Illustrative conversion factors used here</h2>
+          <p>
+            For transparency, this widget uses fixed reference values per 1 USD: India at 22.5 PPP
+            and 84 FX; United States at 1.0 PPP and 1.0 FX; United Kingdom at 0.69 PPP and 0.79 FX;
+            Japan at 96 PPP and 150 FX; Germany at 0.72 PPP and 0.92 FX; and Singapore at 0.85 PPP
+            and 1.34 FX. Actual ICP benchmarks update on multi-year cycles, and spot FX moves
+            every second.
+          </p>
+
+          <h2>How to read savings rate versus lifestyle</h2>
+          <p>
+            PPP tells you what a salary buys inside the country where you earn it. It does not
+            tell you how much wealth you can transfer back home. Suppose you earn $150,000 in the
+            United States and save $30,000 after taxes and high rent. When you send that $30,000
+            back to India at nominal FX, it becomes roughly Rs 25,20,000. That same savings rate
+            is much harder to match inside a lower-nominal-pay market, even if day-to-day living
+            costs feel gentler.
+          </p>
+          <p>
+            This split explains why expats and remote contractors often look at both columns at
+            once. Use the PPP figure to judge whether a local offer supports the same housing,
+            food, and transit standard. Use the nominal FX figure to judge debt repayment in
+            another currency, international travel, and long-term global savings.
+          </p>
+
+          <h2>Caveats that national averages miss</h2>
+          <p>
+            National PPP factors blend cheap rural towns with expensive financial hubs. Moving
+            from a mid-sized Indian city to San Francisco, or from rural Germany to central London,
+            pushes real housing costs well above the countrywide average. Always sanity-check rent
+            for your exact neighborhood before signing a job offer.
+          </p>
+          <p>
+            Taxes, healthcare, and savings goals also bend the math. A worker earning a high
+            nominal US salary still buys imported electronics, global vacations, and index funds at
+            nominal FX rates, even after paying steep local rent. Conversely, domestic help, fresh
+            produce, and local transit cost far less in lower-PPP countries.
+          </p>
+          <p>
+            Currency swings shift these ratios fast. Read our explainers on{' '}
+            <a href="/articles/why-japan-yen-carry-trade-moves-markets/">why the Japan yen carry trade moves markets</a>{' '}
+            and{' '}
+            <a href="/articles/biz-corporate-treasury-fx-hedging-dollar/">corporate FX hedging and dollar strength</a>.
+          </p>
+
+          <h2>Frequently asked questions</h2>
+          <h3>Is PPP good for comparing remote contractor rates?</h3>
+          <p>
+            Only as a floor for cost of living. Global employers pay based on labor market scarcity
+            and output value, while contractors save and spend in their home currency. Many remote
+            workers treat the midpoint between nominal FX and PPP as a starting point.
+          </p>
+          <h3>Why do market exchange rates differ from PPP?</h3>
+          <p>
+            Exchange rates mostly reflect cross-border trade, interest-rate gaps, and capital
+            flows. Non-traded local services such as rent, haircuts, and restaurant labor cannot be
+            shipped across borders, keeping local price levels apart for decades.
+          </p>
+          <h3>Where can I read more about cross-border payments and currencies?</h3>
+          <p>
+            Check our reporting on{' '}
+            <a href="/articles/upi-global-cross-border-payments/">UPI global cross-border payment links</a>{' '}
+            and{' '}
+            <a href="/articles/ca-sovereign-debt-restructuring-imf-2026/">sovereign debt restructuring dynamics</a>.
+          </p>
+        </div>
+      </div>
+      <EditorialRail mode="static" />
+    </div>
+  </div>
+
+  <script>
+    function initPppCalc() {
+      const fromEl = document.getElementById('ppp-from') as HTMLSelectElement | null;
+      const toEl = document.getElementById('ppp-to') as HTMLSelectElement | null;
+      const salEl = document.getElementById('ppp-salary') as HTMLInputElement | null;
+      if (!fromEl || !toEl || !salEl) return;
+
+      const eqEl = document.getElementById('ppp-eq')!;
+      const fxEl = document.getElementById('ppp-fx')!;
+      const ratioEl = document.getElementById('ppp-ratio')!;
+      const fxRateEl = document.getElementById('ppp-fx-rate')!;
+      const noteEl = document.getElementById('ppp-note')!;
+
+      const data: Record<string, { code: string; locale: string; name: string; ppp: number; fx: number; defaultSalary: number }> = {
+        IN: { code: 'INR', locale: 'en-IN', name: 'India', ppp: 22.5, fx: 84.0, defaultSalary: 2500000 },
+        US: { code: 'USD', locale: 'en-US', name: 'United States', ppp: 1.0, fx: 1.0, defaultSalary: 100000 },
+        GB: { code: 'GBP', locale: 'en-GB', name: 'United Kingdom', ppp: 0.69, fx: 0.79, defaultSalary: 65000 },
+        JP: { code: 'JPY', locale: 'ja-JP', name: 'Japan', ppp: 96.0, fx: 150.0, defaultSalary: 8500000 },
+        DE: { code: 'EUR', locale: 'de-DE', name: 'Germany', ppp: 0.72, fx: 0.92, defaultSalary: 70000 },
+        SG: { code: 'SGD', locale: 'en-SG', name: 'Singapore', ppp: 0.85, fx: 1.34, defaultSalary: 110000 },
+      };
+
+      const fmtMoney = (n: number, key: string) =>
+        new Intl.NumberFormat(data[key].locale, {
+          style: 'currency',
+          currency: data[key].code,
+          maximumFractionDigits: 0,
+        }).format(n);
+
+      const update = () => {
+        const from = data[fromEl.value];
+        const to = data[toEl.value];
+        const salary = Math.max(0, Number(salEl.value) || 0);
+
+        const pppRatio = to.ppp / from.ppp;
+        const fxRatio = to.fx / from.fx;
+        const pppEq = salary * pppRatio;
+        const fxEq = salary * fxRatio;
+
+        eqEl.textContent = fmtMoney(pppEq, toEl.value);
+        fxEl.textContent = fmtMoney(fxEq, toEl.value);
+        ratioEl.textContent = `${pppRatio.toFixed(3)} ${to.code}/${from.code}`;
+        fxRateEl.textContent = `${fxRatio.toFixed(3)} ${to.code}/${from.code}`;
+
+        if (fromEl.value === toEl.value) {
+          noteEl.textContent = 'Select two different countries to compare purchasing power against nominal FX.';
+        } else if (pppEq > fxEq) {
+          const factor = pppEq / Math.max(1, fxEq);
+          noteEl.textContent = `${to.name} has a higher overall price level here. Equal purchasing power requires about ${factor.toFixed(2)}x the nominal FX salary.`;
+        } else if (pppEq < fxEq) {
+          const factor = fxEq / Math.max(1, pppEq);
+          noteEl.textContent = `${to.name} has a lower overall price level here. The same local lifestyle costs roughly ${factor.toFixed(2)}x less than nominal FX suggests.`;
+        } else {
+          noteEl.textContent = 'Purchasing power parity and nominal FX align for this pair.';
+        }
+      };
+
+      fromEl.addEventListener('change', () => {
+        salEl.value = String(data[fromEl.value].defaultSalary);
+        update();
+      });
+      toEl.addEventListener('change', update);
+      salEl.addEventListener('input', update);
+      update();
+    }
+    document.addEventListener('astro:page-load', initPppCalc);
+  </script>
+</BaseLayout>

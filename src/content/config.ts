@@ -24,6 +24,14 @@ const articlesCollection = defineCollection({
     layoutStyle: z.enum(['feature', 'briefing', 'analysis', 'explainer']).default('feature'),
     videoPlacement: z.enum(['top', 'mid', 'bottom']).default('mid'),
     keyPoints: z.array(z.string()).default([]),
+    sources: z
+      .array(
+        z.object({
+          label: z.string(),
+          url: z.string().url(),
+        })
+      )
+      .default([]),
   }),
 });
 

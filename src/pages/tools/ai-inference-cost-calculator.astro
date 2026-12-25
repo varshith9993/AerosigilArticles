@@ -1,0 +1,268 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import EditorialRail from '../../components/EditorialRail.astro';
+---
+
+<BaseLayout
+  title="AI Inference Cost Calculator | Aerosigil"
+  description="Interactive calculator comparing monthly LLM API token costs, reasoning-token multipliers, prompt caching discounts, and self-hosted GPU cluster breakeven."
+  keywords={['AI inference cost calculator', 'LLM token pricing', 'test-time compute cost', 'GPU breakeven calculator', 'prompt caching savings']}
+>
+  <div class="container static-page">
+    <div class="static-layout">
+      <div class="static-main">
+        <span class="kicker">Interactive Tool / AI &amp; Compute</span>
+        <h1>AI Inference Cost Calculator</h1>
+        <p>
+          Headline API pricing per million tokens rarely matches the invoice at the end of the
+          month. Reasoning models emit hidden thinking tokens billed at output rates, agent loops
+          re-send long system prompts on every turn, and self-hosting only beats pay-per-token
+          billing once utilization passes a hard floor. Adjust the inputs below to compare both
+          options side by side.
+        </p>
+
+        <section class="tool-panel" aria-label="AI inference calculator">
+          <div class="tool-grid">
+            <label class="tool-field">
+              <span>Monthly requests</span>
+              <input id="ai-reqs" type="number" min="100" step="any" value="500000" />
+            </label>
+            <label class="tool-field">
+              <span>Avg input tokens / request</span>
+              <input id="ai-in" type="number" min="10" step="any" value="1800" />
+            </label>
+            <label class="tool-field">
+              <span>Avg visible output tokens / request</span>
+              <input id="ai-out" type="number" min="10" step="any" value="450" />
+            </label>
+            <label class="tool-field">
+              <span>Reasoning multiplier (hidden tokens)</span>
+              <input id="ai-reason" type="number" min="1" max="20" step="any" value="2.5" />
+            </label>
+            <label class="tool-field">
+              <span>Prompt cache hit rate (%)</span>
+              <input id="ai-cache" type="number" min="0" max="95" step="any" value="40" />
+            </label>
+            <label class="tool-field">
+              <span>Input price ($ / 1M tokens)</span>
+              <input id="ai-in-price" type="number" min="0.05" step="any" value="2.5" />
+            </label>
+            <label class="tool-field">
+              <span>Output price ($ / 1M tokens)</span>
+              <input id="ai-out-price" type="number" min="0.1" step="any" value="10" />
+            </label>
+            <label class="tool-field">
+              <span>Self-hosted GPU monthly cost ($)</span>
+              <input id="ai-gpu" type="number" min="500" step="any" value="14000" />
+            </label>
+          </div>
+
+          <div class="tool-results" aria-live="polite">
+            <div class="tool-stat">
+              <span class="tool-stat-label">Monthly API Cost (with caching)</span>
+              <strong id="ai-api-cost" class="tool-stat-value tabular">$0</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Total Monthly Tokens Billed</span>
+              <strong id="ai-total-tokens" class="tool-stat-value tabular">0</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Cache Savings / Month</span>
+              <strong id="ai-cache-saved" class="tool-stat-value tabular">$0</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Cost per 1,000 Requests</span>
+              <strong id="ai-per-1k" class="tool-stat-value tabular">$0</strong>
+            </div>
+            <div class="tool-stat tool-stat--wide">
+              <span class="tool-stat-label">Build vs Buy Verdict</span>
+              <strong id="ai-verdict" class="tool-stat-value">Calculating...</strong>
+            </div>
+          </div>
+        </section>
+
+        <div class="prose" style="margin-top: 32px;">
+          <h2>How the formula works</h2>
+          <p>
+            Every request burns input tokens and output tokens. Most teams forget the hidden part.
+            Reasoning models write internal thinking tokens before they reply. You never see those
+            words in the chat box, yet the API bills them at the full output rate.
+          </p>
+          <p>
+            This tool multiplies visible output by your reasoning factor to find true billed output.
+            For input tokens, it splits traffic into cache hits and cache misses. Cache misses pay
+            the full input rate. Cache hits pay just 25 percent of the input rate, which matches a
+            75 percent prompt cache discount. Most big API vendors offer discounts between 50 and
+            90 percent for repeated prefixes.
+          </p>
+          <p>
+            Total monthly API cost equals uncached input cost plus cached input cost plus billed
+            output cost. Last, the tool compares that bill against your dedicated GPU cost. If API
+            spend is under 85 percent of GPU spend, the API wins on price. If it tops 115 percent,
+            self-hosting may save money.
+          </p>
+
+          <h2>Worked example using the default values</h2>
+          <p>
+            Say your team runs a coding helper with 500,000 requests a month. Each call sends 1,800
+            input tokens and shows 450 output tokens. With a 2.5x reasoning factor, real billed
+            output jumps to 1,125 tokens per call. That equals 562.5 million output tokens a month.
+            At $10 per million, output alone costs $5,625.
+          </p>
+          <p>
+            On the input side, 500,000 calls times 1,800 tokens gives 900 million input tokens. At
+            $2.50 per million with no cache, you would pay $2,250. With a 40 percent cache hit rate
+            at 75 percent off, the input bill drops to $1,575. That saves $675 each month.
+          </p>
+          <p>
+            Add input and output together. Total billed tokens hit 1,462.5 million. Monthly API
+            spend lands at $7,200, or $14.40 per 1,000 requests. Compared with a $14,000 monthly
+            GPU cluster, staying on the API saves $6,800 a month.
+          </p>
+
+          <h2>When self-hosting stops paying off</h2>
+          <p>
+            Cheap hourly GPU rates look great on paper. Real app traffic breaks that simple math.
+            Daytime peaks can run five times higher than quiet night hours. You must rent enough
+            chips to serve the noon rush without slow replies. That leaves half your gear sitting
+            idle at night.
+          </p>
+          <p>
+            You also pay hidden staff costs. Someone has to tune serving stacks, watch uptime, run
+            failovers, and test new weights. Add power and cooling overheads on owned racks, and
+            self-hosting rarely wins until average GPU load stays high all week. Want to check raw
+            data center power bills? Use our{' '}
+            <a href="/tools/cloud-gpu-power-pue-calculator/">cloud GPU power and PUE calculator</a>.
+          </p>
+
+          <h2>What these numbers leave out</h2>
+          <p>
+            No simple token calculator captures every invoice line. Watch for these gaps before
+            signing a big deal:
+          </p>
+          <ul>
+            <li>
+              <strong>Cache write fees:</strong> Some vendors charge a small surcharge to write a
+              new prompt prefix into cache before you earn read discounts.
+            </li>
+            <li>
+              <strong>Batch API discounts:</strong> Jobs that can wait 24 hours often qualify for
+              half-price batch rates.
+            </li>
+            <li>
+              <strong>Agent retry loops:</strong> One user task can trigger five or ten hidden tool
+              calls. Count real API calls rather than raw human messages.
+            </li>
+            <li>
+              <strong>Rate limits and egress:</strong> Heavy traffic may need reserved capacity
+              tiers or extra fees for moving data across cloud zones.
+            </li>
+          </ul>
+
+          <h2>Smart ways to cut monthly API spend</h2>
+          <p>
+            Before renting a single GPU, trim waste on the API side. Route easy tasks like sorting,
+            tagging, or short summaries to a small, fast model. Save big reasoning models for hard
+            coding, math, or tricky support tickets.
+          </p>
+          <p>
+            Trim dead words out of system prompts and cap maximum output tokens so loops stop early.
+            Watch your spend per user each week. A few heavy users running long chat threads can
+            account for half of your entire token bill. Fixing one runaway prompt often cuts costs
+            faster than switching clouds.
+          </p>
+
+          <h2>Frequently asked questions</h2>
+          <h3>Do reasoning models always bill hidden tokens?</h3>
+          <p>
+            Most major reasoning APIs bill internal thinking tokens at the output rate. Lowering the
+            reasoning effort flag on easy queries cuts the multiplier fast. Save heavy thinking for
+            hard math or multi-step code fixes.
+          </p>
+          <h3>How can I raise my prompt cache hit rate?</h3>
+          <p>
+            Keep static instructions, tool schemas, and long reference docs at the very start of
+            the prompt. Put changing user text at the end. Even one changed date or ID near the top
+            breaks the cache match.
+          </p>
+          <h3>Why is output pricing much higher than input pricing?</h3>
+          <p>
+            Hardware can read input tokens in big parallel batches. Output tokens arrive one word at
+            a time and depend on memory speed. That makes output far more expensive per token to
+            serve.
+          </p>
+          <h3>When should a startup switch to dedicated GPUs?</h3>
+          <p>
+            Wait until your API bill stays well above GPU cost for two or three months in a row.
+            Also check that your team needs privacy rules or custom weights that public APIs do not
+            offer.
+          </p>
+
+          <h2>Related reporting</h2>
+          <p>
+            Read our reporting on{' '}
+            <a href="/articles/frontier-ai-reasoning-models-2026/">why reasoning models replaced raw parameter scaling</a>,{' '}
+            <a href="/articles/ai-custom-inference-asics-vs-gpus/">custom inference ASICs versus GPUs</a>,
+            and <a href="/articles/ai-liquid-cooling-direct-to-chip-datacenters/">direct-to-chip liquid cooling in data centers</a>.
+          </p>
+        </div>
+      </div>
+      <EditorialRail mode="static" />
+    </div>
+  </div>
+
+  <script>
+    function initAiCalc() {
+      const ids = ['ai-reqs', 'ai-in', 'ai-out', 'ai-reason', 'ai-cache', 'ai-in-price', 'ai-out-price', 'ai-gpu'];
+      const els = ids.map((id) => document.getElementById(id) as HTMLInputElement | null);
+      if (els.some((el) => !el)) return;
+
+      const apiEl = document.getElementById('ai-api-cost')!;
+      const tokEl = document.getElementById('ai-total-tokens')!;
+      const saveEl = document.getElementById('ai-cache-saved')!;
+      const per1kEl = document.getElementById('ai-per-1k')!;
+      const verdictEl = document.getElementById('ai-verdict')!;
+
+      const fmtMoney = (n: number) =>
+        new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: n < 10 ? 2 : 0 }).format(n);
+
+      const update = () => {
+        const reqs = Math.max(0, Number(els[0]!.value) || 0);
+        const avgIn = Math.max(0, Number(els[1]!.value) || 0);
+        const avgOut = Math.max(0, Number(els[2]!.value) || 0);
+        const mult = Math.max(1, Number(els[3]!.value) || 1);
+        const cachePct = Math.min(95, Math.max(0, Number(els[4]!.value) || 0)) / 100;
+        const inPrice = Math.max(0, Number(els[5]!.value) || 0);
+        const outPrice = Math.max(0, Number(els[6]!.value) || 0);
+        const gpuCost = Math.max(0, Number(els[7]!.value) || 0);
+
+        const totalInM = (reqs * avgIn) / 1_000_000;
+        const totalOutM = (reqs * avgOut * mult) / 1_000_000;
+
+        const baseInCost = totalInM * inPrice;
+        const actualInCost = totalInM * (1 - cachePct) * inPrice + totalInM * cachePct * inPrice * 0.25;
+        const cacheSaved = baseInCost - actualInCost;
+        const outCost = totalOutM * outPrice;
+        const totalApi = actualInCost + outCost;
+        const per1k = reqs > 0 ? (totalApi / reqs) * 1000 : 0;
+
+        apiEl.textContent = fmtMoney(totalApi);
+        tokEl.textContent = `${(totalInM + totalOutM).toFixed(1)}M`;
+        saveEl.textContent = fmtMoney(cacheSaved);
+        per1kEl.textContent = fmtMoney(per1k);
+
+        if (totalApi < gpuCost * 0.85) {
+          verdictEl.textContent = `Stay on API billing (saves ${fmtMoney(gpuCost - totalApi)}/mo vs dedicated GPU).`;
+        } else if (totalApi > gpuCost * 1.15) {
+          verdictEl.textContent = `Evaluate self-hosting (potential savings up to ${fmtMoney(totalApi - gpuCost)}/mo before ops cost).`;
+        } else {
+          verdictEl.textContent = 'Close to breakeven. Factor in peak-traffic headroom and engineering overhead before migrating.';
+        }
+      };
+
+      els.forEach((el) => el!.addEventListener('input', update));
+      update();
+    }
+    document.addEventListener('astro:page-load', initAiCalc);
+  </script>
+</BaseLayout>

@@ -1,0 +1,284 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import EditorialRail from '../../components/EditorialRail.astro';
+---
+
+<BaseLayout
+  title="Home Loan EMI & Prepayment Calculator | Aerosigil"
+  description="Calculate monthly home loan EMI, total interest, interest saved, and months shaved off your mortgage with an extra annual principal prepayment."
+  keywords={['home loan EMI calculator', 'mortgage prepayment calculator', 'interest saved prepayment', 'reduce loan tenure calculator', 'home loan amortization']}
+>
+  <div class="container static-page">
+    <div class="static-layout">
+      <div class="static-main">
+        <span class="kicker">Interactive Tool / Markets &amp; Personal Finance</span>
+        <h1>Home Loan EMI &amp; Prepayment Calculator</h1>
+        <p>
+          In the first decade of a 20-year mortgage, most of every monthly payment goes straight to
+          interest instead of principal. Making even one extra payment per year attacks the
+          balance directly and cuts years off the schedule. Adjust your loan terms below to see
+          exactly how much interest and time an annual prepayment saves.
+        </p>
+
+        <section class="tool-panel" aria-label="Home loan EMI and prepayment calculator">
+          <div class="tool-grid">
+            <label class="tool-field">
+              <span>Currency symbol</span>
+              <select id="emi-cur">
+                <option value="INR" selected>INR (&#8377;)</option>
+                <option value="USD">USD ($)</option>
+              </select>
+            </label>
+            <label class="tool-field">
+              <span>Loan principal</span>
+              <input id="emi-principal" type="number" min="1000" step="any" value="5000000" />
+            </label>
+            <label class="tool-field">
+              <span>Annual interest rate (%)</span>
+              <input id="emi-rate" type="number" min="0" max="30" step="any" value="8.5" />
+            </label>
+            <label class="tool-field">
+              <span>Loan tenure (years)</span>
+              <input id="emi-years" type="number" min="1" max="40" step="any" value="20" />
+            </label>
+            <label class="tool-field">
+              <span>Annual extra prepayment</span>
+              <input id="emi-prepay" type="number" min="0" step="any" value="100000" />
+            </label>
+          </div>
+
+          <div class="tool-results" aria-live="polite">
+            <div class="tool-stat">
+              <span class="tool-stat-label">Monthly EMI</span>
+              <strong id="emi-monthly" class="tool-stat-value tabular">0</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Total Interest (no prepay)</span>
+              <strong id="emi-int-base" class="tool-stat-value tabular">0</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Total Interest (with prepay)</span>
+              <strong id="emi-int-prepay" class="tool-stat-value tabular">0</strong>
+            </div>
+            <div class="tool-stat">
+              <span class="tool-stat-label">Interest Saved</span>
+              <strong id="emi-saved" class="tool-stat-value tabular">0</strong>
+            </div>
+            <div class="tool-stat tool-stat--wide">
+              <span class="tool-stat-label">Time Saved</span>
+              <strong id="emi-time-saved" class="tool-stat-value">Calculating...</strong>
+            </div>
+          </div>
+        </section>
+
+        <div class="prose" style="margin-top: 32px;">
+          <h2>How EMI and prepayment math work</h2>
+          <p>
+            Equated Monthly Installment uses the standard reducing-balance formula. First, divide
+            the annual interest rate by 12 to get the monthly rate r. Convert tenure in years to
+            total months n. Monthly EMI equals P multiplied by r multiplied by (1 plus r) raised to
+            n, divided by ((1 plus r) raised to n minus 1).
+          </p>
+          <p>
+            Every month, the lender charges interest equal to the remaining loan balance times r.
+            What is left from your EMI reduces the principal. Early in the loan, the balance is
+            large, so interest eats up most of the payment.
+          </p>
+          <p>
+            To model an annual extra prepayment, this calculator simulates the loan month by month.
+            At the end of every twelfth month, it subtracts your extra prepayment directly from the
+            remaining principal while keeping your regular monthly EMI unchanged. That shrinks the
+            balance faster, lowers next month's interest charge, and finishes the loan early.
+          </p>
+
+          <h2>Worked example: Rs 50 lakh loan at 8.5 percent</h2>
+          <p>
+            Consider a Rs 50,00,000 home loan at 8.5 percent annual interest for 20 years (240
+            months). The standard monthly EMI comes to Rs 43,391. If you never prepay, total
+            repayments reach Rs 1,04,13,879. That means interest alone costs Rs 54,13,879, more
+            than the original loan amount.
+          </p>
+          <p>
+            Now add one extra prepayment of Rs 1,00,000 at the end of every year, roughly equal to
+            a modest annual bonus. The regular monthly EMI stays Rs 43,391. Total interest drops to
+            roughly Rs 39,10,000, saving over Rs 15 lakh in interest charges. The loan closes about
+            four and a half years early.
+          </p>
+          <p>
+            Early prepayments pack more punch than late ones. Paying an extra Rs 1,00,000 in year
+            two avoids 8.5 percent compounding for 18 remaining years. Paying that same amount in
+            year 18 only trims a few months off the tail end.
+          </p>
+
+          <h2>Fixed versus floating loans in practice</h2>
+          <p>
+            When your benchmark rate shifts upward on a floating-rate loan, most banks keep the
+            monthly EMI flat and extend the loan tenure quietly. You can end up paying extra years
+            unless you check your annual amortization statement. Making a steady annual prepayment
+            acts as a buffer against those rate resets. Even if rates rise half a percentage point,
+            an extra payment each year pulls the remaining tenure back down toward the original
+            target.
+          </p>
+          <p>
+            Another common mistake is waiting until you have a huge lump sum before acting. Many
+            borrowers hold cash in a low-yield savings account earning 3 percent while paying 8.5
+            percent on the mortgage. Sending smaller, regular prepayments removes that interest
+            spread right away instead of losing ground every month.
+          </p>
+
+          <h2>Caveats before you rush a prepayment</h2>
+          <p>
+            Check your loan contract for prepayment penalties first. In India, floating-rate home
+            loans to individual borrowers carry zero prepayment fees under Reserve Bank of India
+            rules, while fixed-rate loans may charge a small percentage. In the United States and
+            parts of Europe, most consumer mortgages allow extra principal payments, though fixed
+            periods in some countries cap penalty-free prepayments at 5 to 10 percent per year.
+          </p>
+          <p>
+            Keep an emergency fund intact before locking extra cash into house equity. Home equity
+            is hard to spend during a job loss or medical bill. Also compare the after-tax mortgage
+            rate against alternative investments. Paying down an 8.5 percent loan gives a risk-free
+            8.5 percent return, whereas equity funds carry volatility and capital gains taxes.
+          </p>
+          <p>
+            Floating mortgage rates move with central bank policy cycles. Read our coverage of{' '}
+            <a href="/articles/global-central-banks-rate-path-2026/">global central banks and the 2026 rate path</a>{' '}
+            and how higher financing costs reshape housing affordability in{' '}
+            <a href="/articles/ca-global-urban-housing-rent-controls-2026/">urban housing and rent control debates</a>.
+          </p>
+
+          <h2>Frequently asked questions</h2>
+          <h3>Should I ask the bank to cut my EMI or my tenure?</h3>
+          <p>
+            Cutting tenure saves far more interest because your monthly principal repayment keeps
+            climbing. Cutting EMI lowers monthly stress but keeps the debt alive longer, reducing
+            total interest savings.
+          </p>
+          <h3>Is a monthly extra payment better than an annual lump sum?</h3>
+          <p>
+            Yes, slightly. Splitting Rs 1,20,000 into Rs 10,000 per month lowers the principal
+            balance every 30 days instead of waiting until month 12. The gain over a year is small
+            but steady.
+          </p>
+          <h3>What happens if the interest rate is 0 percent?</h3>
+          <p>
+            At 0 percent interest, the monthly EMI simply equals principal divided by total months,
+            and total interest stays zero with or without prepayments.
+          </p>
+          <h3>Should I invest my bonus in SIPs instead of prepaying?</h3>
+          <p>
+            If your loan rate is lower than expected post-tax equity returns and you have a long
+            horizon, investing can win mathematically. You can test equity compounding with our{' '}
+            <a href="/tools/india-sip-inflation-calculator/">India SIP &amp; Inflation Calculator</a>{' '}
+            and read about{' '}
+            <a href="/articles/india-retail-equity-sip-investing-boom/">retail SIP participation in India</a>.
+          </p>
+        </div>
+      </div>
+      <EditorialRail mode="static" />
+    </div>
+  </div>
+
+  <script>
+    function initEmiCalc() {
+      const curEl = document.getElementById('emi-cur') as HTMLSelectElement | null;
+      const ids = ['emi-principal', 'emi-rate', 'emi-years', 'emi-prepay'];
+      const els = ids.map((id) => document.getElementById(id) as HTMLInputElement | null);
+      if (!curEl || els.some((el) => !el)) return;
+
+      const monthlyEl = document.getElementById('emi-monthly')!;
+      const intBaseEl = document.getElementById('emi-int-base')!;
+      const intPrepayEl = document.getElementById('emi-int-prepay')!;
+      const savedEl = document.getElementById('emi-saved')!;
+      const timeSavedEl = document.getElementById('emi-time-saved')!;
+
+      const fmtMoney = (n: number, currency: string) =>
+        new Intl.NumberFormat(currency === 'INR' ? 'en-IN' : 'en-US', {
+          style: 'currency',
+          currency,
+          maximumFractionDigits: 0,
+        }).format(n);
+
+      const applyDefaults = () => {
+        if (curEl.value === 'USD') {
+          els[0]!.value = '400000';
+          els[1]!.value = '6.5';
+          els[2]!.value = '30';
+          els[3]!.value = '6000';
+        } else {
+          els[0]!.value = '5000000';
+          els[1]!.value = '8.5';
+          els[2]!.value = '20';
+          els[3]!.value = '100000';
+        }
+        update();
+      };
+
+      const simulate = (principal: number, monthlyRate: number, emi: number, maxMonths: number, annualPrepay: number) => {
+        let balance = principal;
+        let totalInterest = 0;
+        let months = 0;
+
+        while (balance > 0.01 && months < maxMonths + 12) {
+          months += 1;
+          const interest = balance * monthlyRate;
+          totalInterest += interest;
+          const principalPaid = emi - interest;
+          balance = Math.max(0, balance - principalPaid);
+
+          if (annualPrepay > 0 && balance > 0 && months % 12 === 0) {
+            balance = Math.max(0, balance - annualPrepay);
+          }
+        }
+        return { totalInterest, months };
+      };
+
+      const update = () => {
+        const currency = curEl.value;
+        const principal = Math.max(0, Number(els[0]!.value) || 0);
+        const annualRate = Math.max(0, Number(els[1]!.value) || 0);
+        const years = Math.max(1, Number(els[2]!.value) || 1);
+        const annualPrepay = Math.max(0, Number(els[3]!.value) || 0);
+
+        const totalMonths = Math.round(years * 12);
+        const r = annualRate / 100 / 12;
+
+        let emi = 0;
+        let baseInterest = 0;
+        if (r === 0) {
+          emi = principal / totalMonths;
+          baseInterest = 0;
+        } else {
+          const factor = Math.pow(1 + r, totalMonths);
+          emi = (principal * r * factor) / (factor - 1);
+          baseInterest = emi * totalMonths - principal;
+        }
+
+        const prepayResult = simulate(principal, r, emi, totalMonths, annualPrepay);
+        const interestSaved = Math.max(0, baseInterest - prepayResult.totalInterest);
+        const monthsSaved = Math.max(0, totalMonths - prepayResult.months);
+
+        monthlyEl.textContent = fmtMoney(emi, currency);
+        intBaseEl.textContent = fmtMoney(baseInterest, currency);
+        intPrepayEl.textContent = fmtMoney(prepayResult.totalInterest, currency);
+        savedEl.textContent = fmtMoney(interestSaved, currency);
+
+        if (monthsSaved === 0) {
+          timeSavedEl.textContent = '0 months saved (increase annual prepayment to shorten tenure).';
+        } else {
+          const yrsSaved = Math.floor(monthsSaved / 12);
+          const remMonths = monthsSaved % 12;
+          const parts = [];
+          if (yrsSaved > 0) parts.push(`${yrsSaved} yr${yrsSaved === 1 ? '' : 's'}`);
+          if (remMonths > 0) parts.push(`${remMonths} mo${remMonths === 1 ? '' : 's'}`);
+          timeSavedEl.textContent = `${parts.join(' ')} (${monthsSaved} months) shaved off your ${years}-year loan.`;
+        }
+      };
+
+      curEl.addEventListener('change', applyDefaults);
+      els.forEach((el) => el!.addEventListener('input', update));
+      update();
+    }
+    document.addEventListener('astro:page-load', initEmiCalc);
+  </script>
+</BaseLayout>

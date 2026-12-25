@@ -19,6 +19,13 @@ tags:
   - "Sports Economics"
   - "ICC"
   - "Broadcasting"
+sources:
+  - label: "International Olympic Committee (IOC)"
+    url: "https://olympics.com/ioc"
+  - label: "World Health Organization Physical Activity Data"
+    url: "https://www.who.int/"
+  - label: "Statista / World Bank Global Sports Economy Context"
+    url: "https://data.worldbank.org/"
 ---
 
 Hosting a five-day Test match in New Zealand or South Africa can cost a cricket board half a million dollars before a single ball is bowled. Turf staff prepare a square for ten days, floodlights burn when overcast skies roll in, and broadcast trucks sit parked for forty hours of live television that domestic advertisers barely watch on a Tuesday morning.
