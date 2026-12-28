@@ -1,0 +1,74 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EditorialRail from '../components/EditorialRail.astro';
+---
+
+<BaseLayout
+  title="SnailDrop — No-Login File & Note Transfer | Aerosigil"
+  description="SnailDrop is a free browser utility published by Aerosigil at snaildrop.aerosigil.com for moving files, notes, and code between devices without creating an account."
+  keywords={[
+    'SnailDrop',
+    'file transfer without login',
+    'online text sharing',
+    'browser file compressor',
+    'Aerosigil utilities',
+  ]}
+>
+  <div class="container static-page">
+    <div class="static-layout">
+      <article class="static-main">
+        <span class="kicker">Utility</span>
+        <h1>SnailDrop</h1>
+
+        <p>
+          <a href="https://snaildrop.aerosigil.com/">SnailDrop</a> is a small browser tool we built
+          and run at <code>snaildrop.aerosigil.com</code>. It sits outside the newsroom on purpose.
+          Articles live here on Aerosigil; quick file and text drops live there.
+        </p>
+
+        <p>
+          We made it for one annoying everyday problem: moving a PDF, screenshot, or block of code
+          from a phone to a college lab PC, library screen, or office laptop. Signing into personal
+          email, WhatsApp Web, or Google Drive on a shared computer takes too long and leaves your
+          account sitting open if you forget to log out.
+        </p>
+
+        <h2>How it works</h2>
+        <p>
+          You pick a short custom ID—or roll a random one—paste your text or attach files, and
+          save. Open <a href="https://snaildrop.aerosigil.com/">snaildrop.aerosigil.com</a> on the
+          other device, type that same ID, and grab what you sent. No account, no email check, no
+          app install.
+        </p>
+
+        <p>
+          If you want to lock a drop, add a password before saving. Drops expire automatically on
+          a timer instead of piling up in a permanent drive you have to clean later.
+        </p>
+
+        <h2>Built-in file compressor</h2>
+        <p>
+          SnailDrop also ships a local{' '}
+          <a href="https://snaildrop.aerosigil.com/compressor">file compressor</a>. It shrinks
+          images and PDFs right inside your browser tab before anything gets uploaded, which helps
+          on slow campus Wi-Fi or strict upload size limits.
+        </p>
+
+        <h2>Open the tool</h2>
+        <p>
+          You can look up an existing drop on the{' '}
+          <a href="https://snaildrop.aerosigil.com/">SnailDrop home page</a> or jump straight to{' '}
+          <a href="https://snaildrop.aerosigil.com/create">Create a drop</a> to send something
+          new.
+        </p>
+
+        <p>
+          For editorial notes about this site, see our <a href="/about/">About</a> page. If a drop
+          link breaks or you spot an issue on either site, send a message via{' '}
+          <a href="/contact/">Contact</a>.
+        </p>
+      </article>
+      <EditorialRail mode="static" />
+    </div>
+  </div>
+</BaseLayout>
