@@ -21,8 +21,8 @@ tags:
   - "Patent Cliff"
   - "Supply Chain"
 sources:
-  - label: "International Energy Agency (IEA) Reports"
-    url: "https://www.iea.org/"
+  - label: "U.S. Food and Drug Administration (FDA)"
+    url: "https://www.fda.gov/"
   - label: "World Health Organization (WHO)"
     url: "https://www.who.int/"
   - label: "Bank for International Settlements (BIS)"

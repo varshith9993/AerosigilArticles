@@ -25,8 +25,8 @@ sources:
     url: "https://data.worldbank.org/"
   - label: "International Monetary Fund (IMF) Finance & Development"
     url: "https://www.imf.org/en/Publications/fandd"
-  - label: "International Energy Agency (IEA)"
-    url: "https://www.iea.org/"
+  - label: "Bank for International Settlements (BIS)"
+    url: "https://www.bis.org/"
 ---
 
 At 1:00 p.m. Eastern Time on a Wednesday in New York, Wall Street bond screens freeze for thirty seconds. The US Treasury drops three lines of numbers for a forty-billion-dollar sale of ten-year notes. In less than a blink, trading bots check the final rate against pre-sale quotes. Home loan rates, firm debt costs, and dollar rates jump or fall across the globe.

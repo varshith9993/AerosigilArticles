@@ -4,8 +4,8 @@ import EditorialRail from '../components/EditorialRail.astro';
 ---
 
 <BaseLayout
-  title="SnailDrop — No-Login File & Note Transfer | Aerosigil"
-  description="SnailDrop is a free browser utility published by Aerosigil at snaildrop.aerosigil.com for moving files, notes, and code between devices without creating an account."
+  title="SnailDrop: No-Login File & Note Transfer | Aerosigil"
+  description="SnailDrop is a separate browser utility run by the Aerosigil team at snaildrop.aerosigil.com for moving files, notes, and code between devices with no login."
   keywords={[
     'SnailDrop',
     'file transfer without login',
@@ -21,51 +21,122 @@ import EditorialRail from '../components/EditorialRail.astro';
         <h1>SnailDrop</h1>
 
         <p>
-          <a href="https://snaildrop.aerosigil.com/">SnailDrop</a> is a small browser tool we built
-          and run at <code>snaildrop.aerosigil.com</code>. It sits outside the newsroom on purpose.
-          Articles live here on Aerosigil; quick file and text drops live there.
+          <a href="https://snaildrop.aerosigil.com/">SnailDrop</a> is a separate browser utility
+          built and run by the Aerosigil team at <code>snaildrop.aerosigil.com</code>. It lives on
+          its own subdomain outside the newsroom. Reported articles stay here on Aerosigil; quick
+          file drops and text handoffs happen over there.
         </p>
 
         <p>
-          We made it for one annoying everyday problem: moving a PDF, screenshot, or block of code
-          from a phone to a college lab PC, library screen, or office laptop. Signing into personal
-          email, WhatsApp Web, or Google Drive on a shared computer takes too long and leaves your
-          account sitting open if you forget to log out.
+          We built SnailDrop for one everyday annoyance. You want to move a PDF, screenshot, or
+          code snippet from your phone to a college lab PC, library desk, or office laptop. Logging
+          into personal email, WhatsApp Web, or Google Drive on a shared machine takes too long.
+          Worse, it leaves your inbox open if you walk away and forget to sign out.
         </p>
 
-        <h2>How it works</h2>
+        <h2>How custom drop IDs work</h2>
         <p>
-          You pick a short custom ID—or roll a random one—paste your text or attach files, and
-          save. Open <a href="https://snaildrop.aerosigil.com/">snaildrop.aerosigil.com</a> on the
-          other device, type that same ID, and grab what you sent. No account, no email check, no
-          app install.
-        </p>
-
-        <p>
-          If you want to lock a drop, add a password before saving. Drops expire automatically on
-          a timer instead of piling up in a permanent drive you have to clean later.
-        </p>
-
-        <h2>Built-in file compressor</h2>
-        <p>
-          SnailDrop also ships a local{' '}
-          <a href="https://snaildrop.aerosigil.com/compressor">file compressor</a>. It shrinks
-          images and PDFs right inside your browser tab before anything gets uploaded, which helps
-          on slow campus Wi-Fi or strict upload size limits.
-        </p>
-
-        <h2>Open the tool</h2>
-        <p>
-          You can look up an existing drop on the{' '}
-          <a href="https://snaildrop.aerosigil.com/">SnailDrop home page</a> or jump straight to{' '}
-          <a href="https://snaildrop.aerosigil.com/create">Create a drop</a> to send something
-          new.
+          Open <a href="https://snaildrop.aerosigil.com/create">Create a drop</a> on the first
+          device. Pick a short custom ID up to 64 characters long, or let the page generate one for
+          you. Letters, numbers, and symbols all work. IDs are case-sensitive, so treat capital
+          and lowercase letters as separate names.
         </p>
 
         <p>
-          For editorial notes about this site, see our <a href="/about/">About</a> page. If a drop
-          link breaks or you spot an issue on either site, send a message via{' '}
-          <a href="/contact/">Contact</a>.
+          Paste your text or attach files, then save. On the second device, visit{' '}
+          <a href="https://snaildrop.aerosigil.com/">snaildrop.aerosigil.com</a> and type that exact
+          ID into the lookup box. Your files and notes appear right away. No account, no email
+          verification, and no app install sit in the way.
+        </p>
+
+        <p>
+          Text notes support multiple pages inside one drop. On the free tier, you can store up to
+          10 pages with 5,000 characters on each page. That works well for keeping a rough outline,
+          terminal commands, and a short link list apart inside a single ID.
+        </p>
+
+        <h2>File limits and automatic expiry</h2>
+        <p>
+          Free drops accept up to 10 files with a combined cap of 70 MB per drop. That covers most
+          class slides, lab reports, resumes, photos, and short clips. Optional paid plans (Prime
+          and Elite) expand capacity up to 30 files and 750 MB total, plus longer storage windows.
+        </p>
+
+        <p>
+          Every drop carries an automatic expiry timer. Free drops stay online for up to one month,
+          and paid plans allow up to three months. Once that timer ends, the server purges the text
+          and attached files permanently. You never have to dig through an old cloud folder later to
+          delete temporary handoffs.
+        </p>
+
+        <h2>Separate view and edit passwords</h2>
+        <p>
+          Simple links stay convenient, yet open IDs can be guessed if you pick a weak name. Before
+          saving, you can add two independent passwords protected with SHA-256 hashing. A view
+          password hides the contents from anyone who stumbles onto the ID. An edit password stops
+          other readers from changing or wiping your drop even when they are allowed to view it.
+        </p>
+
+        <p>
+          This split comes in handy for group projects and classrooms. You can hand the view
+          password to a study group or client while keeping the edit password to yourself.
+        </p>
+
+        <h2>Private in-browser file compressor</h2>
+        <p>
+          Slow campus Wi-Fi and strict portal size caps turn simple uploads into a chore. To solve
+          that, SnailDrop includes a client-side{' '}
+          <a href="https://snaildrop.aerosigil.com/compressor">file compressor</a>. It handles JPG,
+          PNG, WebP, SVG, PDF, Word (DOCX), PowerPoint (PPTX), Excel (XLSX), and TXT files up to
+          50 MB on the free plan.
+        </p>
+
+        <p>
+          Compression runs locally inside your browser tab. Your file never touches a remote server
+          during shrinking. After the tool reduces the file size, you can download the smaller copy
+          straight to your device or attach it to a new drop in one click. Files can also be pulled
+          in from your device, a direct URL, Dropbox, Google Drive, or OneDrive.
+        </p>
+
+        <h2>Good habits on shared computers</h2>
+        <p>
+          Shared machines always carry extra risk. Pick an ID nobody would guess instead of words
+          like <code>test</code> or <code>notes1</code>. Add a view password before uploading any
+          ID card scan, invoice, or private form. Set the shortest expiry time that still covers
+          your handoff. When you finish downloading on a lab PC, close the browser tab right away.
+        </p>
+
+        <h2>Frequently asked questions</h2>
+
+        <h3>Do I need an account to download a drop?</h3>
+        <p>
+          No. Anyone with the exact case-sensitive drop ID can open it from a browser. If the
+          sender added a view password, the browser asks for that password first.
+        </p>
+
+        <h3>Are SnailDrop and Aerosigil the same website?</h3>
+        <p>
+          Both sites are maintained by the Aerosigil team, yet they run as separate apps.
+          Aerosigil publishes reported articles, explainers, and{' '}
+          <a href="/tools/">interactive research calculators</a>. SnailDrop handles temporary file
+          and text transfers on its own subdomain.
+        </p>
+
+        <h3>What happens when a drop expires?</h3>
+        <p>
+          When the expiry window runs out, the drop text and uploaded files are deleted
+          permanently. Keep a local backup of anything you need long term.
+        </p>
+
+        <h3>Where can I report a bug or dead link?</h3>
+        <p>
+          Start a transfer on the <a href="https://snaildrop.aerosigil.com/">SnailDrop home page</a>,
+          go straight to <a href="https://snaildrop.aerosigil.com/create">Create a drop</a>, or
+          shrink files first in the{' '}
+          <a href="https://snaildrop.aerosigil.com/compressor">in-browser compressor</a>. For
+          background on the main publication, visit our <a href="/about/">About</a> page. If you
+          spot a broken link or problem on either site, send a note through our{' '}
+          <a href="/contact/">Contact</a> page.
         </p>
       </article>
       <EditorialRail mode="static" />
